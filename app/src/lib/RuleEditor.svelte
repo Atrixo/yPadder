@@ -88,7 +88,7 @@
       {:else if matches?.length}
         {#each matches as i, order}
           {#if rules[i]}
-            <span class:winner={!order}>{order ? tr`Überstimmt` : tr`Gewinnt`} · {tr`Regel ${i + 1}`} → {name(rules[i].profile)}</span>
+            <span class={{ winner: !order }}>{order ? tr`Überstimmt` : tr`Gewinnt`} · {tr`Regel ${i + 1}`} → {name(rules[i].profile)}</span>
           {/if}
         {/each}
       {:else if matches}
@@ -102,8 +102,8 @@
     <small>{tr`Keine passenden Fenster geöffnet.`}</small>
   {/if}
   {#each rules as rule, i (rule)}
-    {@const hidden = blocked.flatMap((first, n) => first === i ? [n + 1] : [])}
-    <fieldset class:warning={hidden.length > 0 || blocked[i] >= 0 || impossible(rule)} disabled={saving}>
+    {const hidden = $derived(blocked.flatMap((first, n) => first === i ? [n + 1] : []))}
+    <fieldset class={{ warning: hidden.length > 0 || blocked[i] >= 0 || impossible(rule) }} disabled={saving}>
       <div class="tools">
         <label class="active"><input type="checkbox" bind:checked={rule.enabled} aria-label={tr`Regel aktiv`} />{tr`Regel ${i + 1}`}</label>
         <button class="btn small" disabled={i === 0} aria-label={tr`Regel nach oben`} onclick={() => move(i, -1)}>↑</button>

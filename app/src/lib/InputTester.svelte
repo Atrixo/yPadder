@@ -128,7 +128,7 @@
       {/if}
     </dd>
     <dt>Windows</dt>
-    <dd class:error={failed(sample)}>
+    <dd class={{ error: failed(sample) }}>
       {#if delivery && (delivery.submitted || delivery.cursorAttempts)}
         {#if delivery.submitted}<div>SendInput · {tr`${delivery.accepted} von ${delivery.submitted} angenommen`}</div>{/if}
         {#if delivery.cursorAttempts}<div>SetCursorPos · {tr`${delivery.cursorMoves} von ${delivery.cursorAttempts} angenommen`}</div>{/if}

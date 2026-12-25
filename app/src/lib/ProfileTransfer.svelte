@@ -97,7 +97,7 @@
     onclose()
   }
 }}>
-  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="share-title" use:trap>
+  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="share-title" {@attach trap}>
     <header>
       <h2 id="share-title">{file ? tr`Profil importieren` : tr`Profil teilen …`}</h2>
       <p>{file ? file.name : source.name}</p>
@@ -125,7 +125,7 @@
     {#if loading}<p role="status">{tr`Profil wird geprüft …`}</p>{/if}
     {#if error}<p role="alert">{error}</p>{/if}
     {#if preview}
-      {@const p = preview.profile}
+      {const p = $derived(preview.profile)}
       {#if preview.warnings.length}
         <div class="warnings">
           {#each preview.warnings as warning}<p>{warning}</p>{/each}

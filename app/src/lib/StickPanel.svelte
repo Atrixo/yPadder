@@ -95,15 +95,15 @@
 <section class="panel">
   {#if part === 'assign'}
     <div class="seg" role="radiogroup" aria-label={tr`Stick-Modus`}>
-      <button role="radio" aria-checked={!draft.mouse} class:on={!draft.mouse} onclick={() => setMode(false)}>{tr`Richtungen`}</button>
-      <button role="radio" aria-checked={!!draft.mouse} class:on={!!draft.mouse} onclick={() => setMode(true)}>{tr`Maus`}</button>
+      <button role="radio" aria-checked={!draft.mouse} class={{ on: !draft.mouse }} onclick={() => setMode(false)}>{tr`Richtungen`}</button>
+      <button role="radio" aria-checked={!!draft.mouse} class={{ on: !!draft.mouse }} onclick={() => setMode(true)}>{tr`Maus`}</button>
     </div>
     {#if draft.mouse}
       <div class="group">
         <span class="t">{tr`Maus`}</span>
         <div class="seg small" role="radiogroup" aria-label={tr`Art der Mausbewegung`}>
-          <button role="radio" aria-checked={!draft.mouse.spring} class:on={!draft.mouse.spring} title={tr`Der Stick schiebt den Zeiger, wie eine Maus`} onclick={() => setSpring(false)}>{tr`Bewegen`}</button>
-          <button role="radio" aria-checked={!!draft.mouse.spring} class:on={!!draft.mouse.spring} title={tr`Der Zeiger folgt der Stick-Stellung und springt beim Loslassen in die Mitte`} onclick={() => setSpring(true)}>{tr`Spring`}</button>
+          <button role="radio" aria-checked={!draft.mouse.spring} class={{ on: !draft.mouse.spring }} title={tr`Der Stick schiebt den Zeiger, wie eine Maus`} onclick={() => setSpring(false)}>{tr`Bewegen`}</button>
+          <button role="radio" aria-checked={!!draft.mouse.spring} class={{ on: !!draft.mouse.spring }} title={tr`Der Zeiger folgt der Stick-Stellung und springt beim Loslassen in die Mitte`} onclick={() => setSpring(true)}>{tr`Spring`}</button>
         </div>
         {#if draft.mouse.spring}
         <label class="slider" title={tr`Wie weit der Zeiger bei vollem Ausschlag von der Mitte entfernt ist`}>
@@ -114,8 +114,8 @@
         <div class="row">
           <span>{tr`Mitte von`}</span>
           <div class="seg small" role="radiogroup" aria-label={tr`Bezugsfläche`}>
-            <button role="radio" aria-checked={!draft.mouse.spring_window} class:on={!draft.mouse.spring_window} onclick={() => setArea(false)}>{tr`Bildschirm`}</button>
-            <button role="radio" aria-checked={!!draft.mouse.spring_window} class:on={!!draft.mouse.spring_window} onclick={() => setArea(true)}>{tr`Fenster`}</button>
+            <button role="radio" aria-checked={!draft.mouse.spring_window} class={{ on: !draft.mouse.spring_window }} onclick={() => setArea(false)}>{tr`Bildschirm`}</button>
+            <button role="radio" aria-checked={!!draft.mouse.spring_window} class={{ on: !!draft.mouse.spring_window }} onclick={() => setArea(true)}>{tr`Fenster`}</button>
           </div>
         </div>
         <p class="note">{tr`Der Zeiger steht in der Mitte des Bildschirms bzw. des aktiven Fensters und folgt dem Stick. Lässt du los, springt er zurück. Die Reichweite bezieht sich auf die kürzere Seite.`}</p>
@@ -163,9 +163,9 @@
       />
       <div class="chips">
         {#each PRESETS as [name, e] (name)}
-          <button class="chip" class:on={preset === name} aria-pressed={preset === name} onclick={() => setPower(e)}>{name}</button>
+          <button class={['chip', { on: preset === name }]} aria-pressed={preset === name} onclick={() => setPower(e)}>{name}</button>
         {/each}
-        <button class="chip" class:on={!!draft.curve_points} aria-pressed={!!draft.curve_points} onclick={custom}>{tr`Eigene`}</button>
+        <button class={['chip', { on: !!draft.curve_points }]} aria-pressed={!!draft.curve_points} onclick={custom}>{tr`Eigene`}</button>
       </div>
       {#if !draft.curve_points}
         <label class="slider">
@@ -194,8 +194,8 @@
       </label>
       <span class="sub">{tr`Form`}</span>
       <div class="seg small" role="radiogroup" aria-label={tr`Form der Deadzone`}>
-        <button role="radio" aria-checked={draft.shape === 'radial'} class:on={draft.shape === 'radial'} onclick={() => { draft.shape = 'radial'; void commit() }}>{tr`Kreis`}</button>
-        <button role="radio" aria-checked={draft.shape === 'axial'} class:on={draft.shape === 'axial'} onclick={() => { draft.shape = 'axial'; void commit() }}>{tr`Achsen`}</button>
+        <button role="radio" aria-checked={draft.shape === 'radial'} class={{ on: draft.shape === 'radial' }} onclick={() => { draft.shape = 'radial'; void commit() }}>{tr`Kreis`}</button>
+        <button role="radio" aria-checked={draft.shape === 'axial'} class={{ on: draft.shape === 'axial' }} onclick={() => { draft.shape = 'axial'; void commit() }}>{tr`Achsen`}</button>
       </div>
     </div>
     {#if !draft.mouse}

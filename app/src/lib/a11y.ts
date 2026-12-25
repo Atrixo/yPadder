@@ -25,10 +25,8 @@ export function trap(node: HTMLElement) {
     }
   }
   node.addEventListener('keydown', onKey)
-  return {
-    destroy() {
-      node.removeEventListener('keydown', onKey)
-      if (previous && document.contains(previous)) previous.focus()
-    },
+  return () => {
+    node.removeEventListener('keydown', onKey)
+    if (previous && document.contains(previous)) previous.focus()
   }
 }

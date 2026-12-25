@@ -70,7 +70,7 @@
     {#each filtered as group}
       <h3>{tr`Ebene ${group.i + 1}`} · {group.title}</h3>
       {#each group.items as row}
-        {@const b = row.binding}
+        {const b = $derived(row.binding)}
         <button class="result" onclick={() => onselect(b.control, group.i)}>
           <span>{sourceLabel(b, fam)} · {triggerName(b.trigger)}{row.inherited ? ' · ' + tr`Übernimmt von der Basis` : ''}</span>
           <b>{bindingLabel(profile, b, fam)}</b>

@@ -144,7 +144,7 @@
 <svelte:window onclick={outside} onkeydown={onKey} onresize={() => open && close(false)} />
 
 <div class="menu" bind:this={root}>
-  <button class="btn small trigger" class:iconic={!!icon} class:primary bind:this={trigger} aria-haspopup="menu" aria-expanded={open} aria-label={ariaLabel} onclick={toggle}
+  <button class={['btn small trigger', { iconic: !!icon, primary }]} bind:this={trigger} aria-haspopup="menu" aria-expanded={open} aria-label={ariaLabel} onclick={toggle}
     >{#if icon}<Icon name={icon} size={16} />{:else}{label} <span class="caret" aria-hidden="true">▾</span>{/if}</button
   >
   {#if open}

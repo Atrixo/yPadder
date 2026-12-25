@@ -261,7 +261,7 @@
   </div>
   <div class="seg tabs" role="tablist" aria-label={tr`Bereiche`}>
     {#each TABS as [id, label] (id)}
-      <button role="tab" aria-selected={tab === id} class:on={tab === id} onclick={() => (tab = id)}>{label}</button>
+      <button role="tab" aria-selected={tab === id} class={{ on: tab === id }} onclick={() => (tab = id)}>{label}</button>
     {/each}
   </div>
 
@@ -276,7 +276,7 @@
         <input type="checkbox" bind:checked={settings.autostart} onchange={save} />
         <span><b>{tr`Mit Windows starten`}</b><small>{tr`yPadder startet minimiert im Tray.`}</small></span>
       </label>
-      <label class="toggle sub" id="admin" class:off={!settings.autostart}>
+      <label class={['toggle sub', { off: !settings.autostart }]} id="admin">
         <input type="checkbox" bind:checked={settings.autostartElevated} onchange={save} disabled={!settings.autostart} />
         <span
           ><b>{tr`Mit Administratorrechten starten`}</b><small
@@ -343,7 +343,7 @@
         <span class="label">{tr`Design`}</span>
         <div class="seg" role="radiogroup" aria-label={tr`Design`}>
           {#each THEMES as [id, label] (id)}
-            <button role="radio" aria-checked={theme === id} class:on={theme === id} onclick={() => pickTheme(id)}>{label}</button>
+            <button role="radio" aria-checked={theme === id} class={{ on: theme === id }} onclick={() => pickTheme(id)}>{label}</button>
           {/each}
         </div>
       </div>
@@ -351,7 +351,7 @@
         <span class="label">{tr`Sprache`}</span>
         <div class="seg" role="radiogroup" aria-label={tr`Sprache`}>
           {#each LANGS as [id, label] (id)}
-            <button role="radio" aria-checked={language === id} class:on={language === id} onclick={() => pickLanguage(id)}>{label}</button>
+            <button role="radio" aria-checked={language === id} class={{ on: language === id }} onclick={() => pickLanguage(id)}>{label}</button>
           {/each}
         </div>
         <small class="muted">{tr`Die Oberfläche wird neu geladen, um die Sprache zu wechseln.`}</small>
@@ -374,7 +374,7 @@
         <p class="paused">{tr`Gerade pausiert (Profil fixiert)`} <button class="link" onclick={onunlock}>{tr`Fortsetzen`}</button></p>
       {/if}
 
-      <div class="deps" class:off={!settings.autoProfiles}>
+      <div class={['deps', { off: !settings.autoProfiles }]}>
       <label class="slider" title={tr`So lange muss ein Programm im Vordergrund sein, bevor gewechselt wird`}>
         <span>{tr`Wechsel nach`}</span>
         <input type="range" min="0" max="3000" step="100" bind:value={settings.switchDelayMs} onchange={save} />
@@ -406,7 +406,7 @@
         </span>
         <div class="apps">
           {#each recent as exe (exe)}
-            {@const rule = ruleFor(exe)}
+            {const rule = $derived(ruleFor(exe))}
             <div class="app">
               <span class="exe">{exe}</span>
               {#if rule}
@@ -454,13 +454,12 @@
         <input type="checkbox" bind:checked={settings.panic.enabled} onchange={save} />
         <span><b>{tr`Notfall-Schalter`}</b><small>{tr`Schaltet das Mapping aus, lässt alle Tasten los und trennt virtuelle Pads. Ein erneuter Druck verbindet die Pads nicht wieder.`}</small></span>
       </label>
-      <div class="field" class:off={!settings.panic.enabled}>
+      <div class={['field', { off: !settings.panic.enabled }]}>
         <span class="label">{tr`Tastenkombination am Controller (gleichzeitig halten)`}</span>
         <div class="recent">
           {#each PANIC_BUTTONS as id (id)}
             <button
-              class="kbd pick"
-              class:sel={settings.panic.buttons.includes(id)}
+              class={['kbd pick', { sel: settings.panic.buttons.includes(id) }]}
               aria-pressed={settings.panic.buttons.includes(id)}
               title={controlName(id, fam)}
               disabled={!settings.panic.enabled}
@@ -469,15 +468,15 @@
           {/each}
         </div>
       </div>
-      <label class="slider" class:off={!settings.panic.enabled}>
+      <label class={['slider', { off: !settings.panic.enabled }]}>
         <span>{tr`Haltezeit`}</span>
         <input type="range" min="200" max="3000" step="100" bind:value={settings.panic.holdMs} onchange={save} disabled={!settings.panic.enabled} />
         <output>{(settings.panic.holdMs / 1000).toLocaleString(lang, { minimumFractionDigits: 1 })} s</output>
       </label>
-      <div class="field" class:off={!settings.panic.enabled}>
+      <div class={['field', { off: !settings.panic.enabled }]}>
         <span class="label">{tr`Tastenkürzel auf der Tastatur`}</span>
         <div class="hotkey">
-          <span class="kbd" class:rec={recording}>{recording ? tr`Kombination drücken … (Esc bricht ab)` : settings.panic.hotkey ? showKey(settings.panic.hotkey) : tr`Keins`}</span>
+          <span class={['kbd', { rec: recording }]}>{recording ? tr`Kombination drücken … (Esc bricht ab)` : settings.panic.hotkey ? showKey(settings.panic.hotkey) : tr`Keins`}</span>
           <button class="btn small" onclick={recordHotkey} disabled={!settings.panic.enabled || recording}>{tr`Aufnehmen`}</button>
           {#if settings.panic.hotkey}<button class="link" onclick={clearHotkey}>{tr`entfernen`}</button>{/if}
         </div>

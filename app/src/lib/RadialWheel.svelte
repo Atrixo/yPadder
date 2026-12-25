@@ -17,9 +17,9 @@
 <svg viewBox="-202 -202 404 404" role="group" aria-label={menu.name}>
   <circle r="200" fill="#141826" fill-opacity="0.88" />
   {#each menu.labels as label, i}
-    {@const pos = point(step * i, 137)}
+    {const pos = $derived(point(step * i, 137))}
     <g role="button" aria-label={tr`Sektor ${i + 1} · ${label}`} aria-pressed={i === menu.selected}
-      tabindex={onselect ? 0 : -1} class:editable={!!onselect} class:active={i === menu.selected}
+      tabindex={onselect ? 0 : -1} class={{ editable: !!onselect, active: i === menu.selected }}
       onclick={() => onselect?.(i)}
       onkeydown={(e) => {
         if (e.key === 'Enter' || e.key === ' ') {

@@ -62,7 +62,7 @@
 <div class="backdrop" role="presentation" onkeydown={(e) => {
   if (e.key === 'Escape' && !busy) onclose()
 }}>
-  <div role="dialog" aria-modal="true" aria-labelledby="xp-title" use:trap>
+  <div role="dialog" aria-modal="true" aria-labelledby="xp-title" {@attach trap}>
     <header>
       <h2 id="xp-title">{file ? tr`Xpadder-Profil importieren` : tr`Xpadder-Profil exportieren`}</h2>
       <p>{file ? file.name : source.name + '.xpadderprofile'}</p>

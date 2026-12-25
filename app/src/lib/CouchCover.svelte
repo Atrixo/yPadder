@@ -41,7 +41,7 @@
     {/each}
   </svg>
   {#if cover}
-    <img src={cover} class:icon={!game?.cover} alt="" onerror={() => (cover = null)} />
+    <img src={cover} class={{ icon: !game?.cover }} alt="" onerror={() => (cover = null)} />
   {:else}
     <span>{initials}</span>
   {/if}

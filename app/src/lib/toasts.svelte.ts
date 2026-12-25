@@ -46,14 +46,12 @@ export function autoDismiss(node: HTMLElement, t: Toast) {
   node.addEventListener('pointerenter', pause)
   node.addEventListener('pointerleave', resume)
   resume()
-  return {
-    destroy() {
-      clearTimeout(timer)
-      node.removeEventListener('focusin', pause)
-      node.removeEventListener('focusout', resume)
-      node.removeEventListener('pointerenter', pause)
-      node.removeEventListener('pointerleave', resume)
-    },
+  return () => {
+    clearTimeout(timer)
+    node.removeEventListener('focusin', pause)
+    node.removeEventListener('focusout', resume)
+    node.removeEventListener('pointerenter', pause)
+    node.removeEventListener('pointerleave', resume)
   }
 }
 

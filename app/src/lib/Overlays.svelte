@@ -17,12 +17,12 @@
 
 {#if pending.current}
   <div class="backdrop" role="presentation" onclick={(e) => e.target === e.currentTarget && answer(false)}>
-    <div class="dialog" role="alertdialog" aria-modal="true" aria-labelledby="confirm-title" use:trap>
+    <div class="dialog" role="alertdialog" aria-modal="true" aria-labelledby="confirm-title" {@attach trap}>
       <h3 id="confirm-title">{pending.current.title}</h3>
       <p>{pending.current.text}</p>
       <div class="actions">
         <button class="btn" data-autofocus onclick={() => answer(false)}>{pending.current.cancel}</button>
-        <button class="btn" class:danger={pending.current.danger} class:primary={!pending.current.danger} onclick={() => answer(true)}>{pending.current.action}</button>
+        <button class={['btn', { danger: pending.current.danger, primary: !pending.current.danger }]} onclick={() => answer(true)}>{pending.current.action}</button>
       </div>
     </div>
   </div>
@@ -30,7 +30,7 @@
 
 <div class="toasts" aria-live="polite">
   {#each toasts as t (t.id)}
-    <div class="toast" class:error={t.kind === 'error'} role={t.kind === 'error' ? 'alert' : 'status'} use:autoDismiss={t}>
+    <div class={['toast', { error: t.kind === 'error' }]} role={t.kind === 'error' ? 'alert' : 'status'} {@attach (node) => autoDismiss(node, t)}>
       <span class="icon" aria-hidden="true">{t.kind === 'error' ? '!' : '✓'}</span>
       <span class="text">{t.text}</span>
       {#if t.action}

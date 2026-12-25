@@ -104,7 +104,7 @@
     {:else}
       <ol>
         {#each steps as name, i}
-          <li class:current={step === i} class:done={step > i} aria-current={step === i ? 'step' : undefined}>
+          <li class={{ current: step === i, done: step > i }} aria-current={step === i ? 'step' : undefined}>
             <b>{step > i ? '✓' : i + 1}</b> {name}
           </li>
         {/each}
@@ -115,9 +115,9 @@
       <p>{tr`Drücke jede verfügbare Taste einmal. Ein Häkchen bestätigt die Eingabe. Nicht vorhandene oder von Windows belegte Tasten kannst du überspringen.`}</p>
       <div class="buttons">
         {#each buttons as button}
-          {@const id = `button.${snake(button)}`}
-          {@const seen = status.buttons.includes(button)}
-          <div class:seen class:held={live.buttons.includes(button)} title={button === 'Guide' ? 'Guide' : controlName(id, device.family)}>
+          {const id = $derived(`button.${snake(button)}`)}
+          {const seen = $derived(status.buttons.includes(button))}
+          <div class={{ seen, held: live.buttons.includes(button) }} title={button === 'Guide' ? 'Guide' : controlName(id, device.family)}>
             {button === 'Guide' ? 'Guide' : badgeName(id, device.family)} {seen ? '✓' : ''}
           </div>
         {/each}
@@ -148,9 +148,9 @@
     {#if preview || stage === 'range' || stage === 'rest'}
       <div class="panels">
         {#each sticks as [x, y], i}
-          {@const stick = values?.sticks[i]}
-          {@const corrected = status.corrected}
-          {@const trigger = values?.triggers[i]}
+          {const stick = $derived(values?.sticks[i])}
+          {const corrected = $derived(status.corrected)}
+          {const trigger = $derived(values?.triggers[i])}
           <div class="panel">
             <h4>{i === 0 ? tr`Linker Stick` : tr`Rechter Stick`}</h4>
             <div class="meter">
@@ -181,7 +181,7 @@
             {#if stick && stage !== 'rest'}
               <div class="bounds">
                 {#each stick.outer as extent, j}
-                  <span class:ok={extent >= 0.65}>{['←', '→', '↓', '↑'][j]} {percent(extent)}</span>
+                  <span class={{ ok: extent >= 0.65 }}>{['←', '→', '↓', '↑'][j]} {percent(extent)}</span>
                 {/each}
               </div>
             {/if}

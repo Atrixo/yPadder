@@ -77,7 +77,7 @@
       <AimPanel {profile} {ongyro} />
     {/key}
     <p class="note">{tr`Miss den Gyro-Ruhepunkt unter Einstellungen → Kalibrierung. Wähle „Außer solange gehalten“ für eine Pausentaste.`}</p>
-    <div class="opts" class:off={!g.enabled}>
+    <div class={['opts', { off: !g.enabled }]}>
     {#if !g.aim?.calibrated}
     <label class="slider">
       <span>{tr`Empfindlichkeit`}</span>
@@ -113,8 +113,8 @@
     <div class="field">
       <span class="label">{tr`Waagerecht durch`}</span>
       <div class="seg" role="radiogroup" aria-label={tr`Waagerechte Achse`}>
-        <button role="radio" aria-checked={g.horizontal === 'yaw'} class:on={g.horizontal === 'yaw'} onclick={() => ((g.horizontal = 'yaw'), commitG())}>{tr`Drehen`}</button>
-        <button role="radio" aria-checked={g.horizontal === 'roll'} class:on={g.horizontal === 'roll'} onclick={() => ((g.horizontal = 'roll'), commitG())}>{tr`Seitlich neigen`}</button>
+        <button role="radio" aria-checked={g.horizontal === 'yaw'} class={{ on: g.horizontal === 'yaw' }} onclick={() => ((g.horizontal = 'yaw'), commitG())}>{tr`Drehen`}</button>
+        <button role="radio" aria-checked={g.horizontal === 'roll'} class={{ on: g.horizontal === 'roll' }} onclick={() => ((g.horizontal = 'roll'), commitG())}>{tr`Seitlich neigen`}</button>
       </div>
     </div>
     <div class="checks">
@@ -138,7 +138,7 @@
       <span><b>{tr`Touchpad als Trackpad`}</b><small>{tr`Mit einem Finger den Zeiger bewegen wie am Laptop.`}</small></span>
     </label>
     {/if}
-    <div class="pad" class:zones={t.gestures} aria-label={tr`Live-Touchpad`}>
+    <div class={['pad', { zones: t.gestures }]} aria-label={tr`Live-Touchpad`}>
       {#each live.touch as [down, x, y], i (i)}
         {#if down}<span class="finger" style:left={`calc(${x} * (100% - 22px))`} style:top={`calc(${y} * (100% - 22px))`}>{i + 1}</span>{/if}
       {/each}
@@ -147,14 +147,14 @@
       <p class="note">{tr`Tippe in eines der drei Felder oder wische mit einem Finger mindestens 22 % der Fläche in eine Richtung.`}</p>
       <div class="gestures">
         {#each gestures as id}
-          {@const assigned = layerSummary(profile, id, layer) ?? (profile.layers[layer]?.transparent ? layerSummary(profile, id, 0) : null)}
+          {const assigned = $derived(layerSummary(profile, id, layer) ?? (profile.layers[layer]?.transparent ? layerSummary(profile, id, 0) : null))}
           <button class="btn" onclick={() => onselect(id)}>
             <span>{controlName(id, fam)}</span><strong>{assigned ?? '+'}</strong>
           </button>
         {/each}
       </div>
     {:else}
-    <div class="opts" class:off={!t.enabled}>
+    <div class={['opts', { off: !t.enabled }]}>
     <label class="slider">
       <span>{tr`Empfindlichkeit`}</span>
       <output>{t.speed.toLocaleString(lang)} px</output>

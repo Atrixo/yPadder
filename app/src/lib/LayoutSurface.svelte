@@ -51,18 +51,18 @@
   }
 </script>
 
-<svg bind:this={root} xmlns="http://www.w3.org/2000/svg" class:editing width={editing ? '100%' : 512} height={editing ? 'auto' : 256} viewBox="0 0 512 256">
+<svg bind:this={root} xmlns="http://www.w3.org/2000/svg" class={{ editing }} width={editing ? '100%' : 512} height={editing ? 'auto' : 256} viewBox="0 0 512 256">
   {#if image}
     <image href={image} width="512" height="256" />
   {:else}
     <path d="M75 50 Q256 31 437 50 C499 60 501 197 474 226 Q444 251 395 203 L370 225 H143 L119 203 Q68 251 38 226 C11 199 13 60 75 50Z" fill="var(--surface-2)" stroke="var(--border-strong)" />
   {/if}
   {#each Object.entries(layout.points) as [target, point] (target)}
-    {@const id = targetId(target)}
-    {@const active = editing ? selected === target : selected === id || (id === 'touchpad' && selected === 'button.touchpad')}
-    {@const label = targetName(target, live.family ?? null)}
-    {@const badge = point.name && point.name.length <= 3 ? point.name : targetName(target, live.family ?? null, true)}
-    <g transform="translate({point.x} {point.y})" class:active class:on={highlighted(target, live)}
+    {const id = $derived(targetId(target))}
+    {const active = $derived(editing ? selected === target : selected === id || (id === 'touchpad' && selected === 'button.touchpad'))}
+    {const label = $derived(targetName(target, live.family ?? null))}
+    {const badge = $derived(point.name && point.name.length <= 3 ? point.name : targetName(target, live.family ?? null, true))}
+    <g transform="translate({point.x} {point.y})" class={{ active, on: highlighted(target, live) }}
       role="button" aria-disabled={!editing && !id} aria-label={point.name ? point.name + ' · ' + label : label}
       aria-pressed={active} tabindex={editing && active ? 0 : -1}
       data-pad={editing ? undefined : id} data-layout={editing ? target : undefined}
@@ -70,7 +70,7 @@
       onclick={() => (editing || id) && onselect(editing ? target : id)} onkeydown={(e) => key(e, target)}>
       <title>{point.name ? point.name + ' · ' + label : label}</title>
       <rect class="shape" x="1" y="1" width="28" height="28" rx="8" />
-      <text class:small={badge.length === 3} x="15" y="19" text-anchor="middle">{badge}</text>
+      <text class={{ small: badge.length === 3 }} x="15" y="19" text-anchor="middle">{badge}</text>
     </g>
   {/each}
 </svg>

@@ -30,8 +30,8 @@
 
 <div class="players">
   {#each rows as row (row.key)}
-    {@const player = players.find((p) => p.key === row.key)}
-    {@const missing = player && !profiles.some((p) => p.id === player.profile)}
+    {const player = $derived(players.find((p) => p.key === row.key))}
+    {const missing = $derived(player && !profiles.some((p) => p.id === player.profile))}
     <div class="row">
       <div>
         <strong>{row.name}</strong>
