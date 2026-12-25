@@ -18,7 +18,7 @@
   <header>
     <a class="brand" href="./"><img src="icon.png" width="36" height="36" alt="">yPadder</a>
     <nav aria-label="Main">
-      <a href="#tour">Tour</a>
+      <a href="#tour">Demo</a>
       <a href="https://github.com/Atrixo/yPadder/blob/main/docs/Guide.md">Guide</a>
       <a href="https://github.com/Atrixo/yPadder">GitHub <span aria-hidden="true">↗</span></a>
     </nav>
@@ -37,20 +37,28 @@
           <a href="https://github.com/Atrixo/yPadder/releases/download/v2.1.0/yPadder_2.1.0_x64_en-US.msi">MSI</a>
           <a href="https://github.com/Atrixo/yPadder/releases/download/v2.1.0/yPadder_2.1.0_x64-portable.zip">Portable ZIP</a>
         </div>
-        <small>Requires WebView2. Packages are unsigned.<br><a href="https://github.com/Atrixo/yPadder/blob/main/docs/Guide.md#setup">How to verify</a> · <a href="https://github.com/Atrixo/yPadder/releases/download/v2.1.0/SHA256SUMS.txt">SHA-256 checksums</a></small>
+        <small>Requires WebView2. Packages are unsigned.<br><a href="https://github.com/Atrixo/yPadder/blob/main/docs/Guide.md#setup">How to verify</a> · <a href="https://github.com/Atrixo/yPadder/releases/download/v2.1.0/SHA256SUMS.txt">SHA-256 checksums</a> · <a href="https://github.com/Atrixo/scoop-bucket">Install with Scoop</a></small>
       </div>
       <img class="controller" src="controller.svg" width="640" height="580" alt="Example layout with the left stick mapped to WASD and A mapped to Space">
     </section>
     <section id="tour" aria-labelledby="tour-title">
       <h2 id="tour-title">Build your first profile</h2>
       <fieldset>
-        <legend>Choose a screenshot</legend>
-        <input type="radio" name="tour" id="templates" checked>
+        <legend>Choose the video or a screenshot</legend>
+        <input type="radio" name="tour" id="demo" checked>
+        <label for="demo"><span>30s demo</span></label>
+        <input type="radio" name="tour" id="templates">
         <label for="templates">01 <span>Templates</span></label>
         <input type="radio" name="tour" id="editor">
         <label for="editor">02 <span>Editor</span></label>
         <input type="radio" name="tour" id="diagnostics">
         <label for="diagnostics">03 <span>Diagnostics</span></label>
+        <figure class="demo">
+          <figcaption>See how to move with the left stick, jump with A and fine-tune your aim.</figcaption>
+          <video controls playsinline preload="none" poster="yPadder-demo.webp" width="1920" height="1080" src="yPadder-demo.mp4" aria-label="Create a controller profile in yPadder, 30 seconds with simulated input">
+            <a href="yPadder-demo.mp4">Watch the 30-second demo (MP4)</a>
+          </video>
+        </figure>
         <figure class="templates">
           <figcaption>Choose a template, review the controls and save a copy. Already have a layout? <a href="https://github.com/Atrixo/yPadder/blob/main/docs/Guide.md#custom-layouts-and-xpadder">Import an Xpadder profile</a>.</figcaption>
           <a href="https://raw.githubusercontent.com/Atrixo/yPadder/main/docs/media/templates.png"><img src="https://raw.githubusercontent.com/Atrixo/yPadder/main/docs/media/templates.png" width="1344" height="832" alt="Racing template showing steering, throttle and brake bindings"></a>
@@ -64,7 +72,7 @@
           <a href="https://raw.githubusercontent.com/Atrixo/yPadder/main/docs/media/diagnostics.png"><img src="https://raw.githubusercontent.com/Atrixo/yPadder/main/docs/media/diagnostics.png" width="1120" height="992" alt="Diagnostics with the active profile, stick values and measured button states"></a>
         </figure>
       </fieldset>
-      <small>Screenshots use simulated controller input. <a href="https://github.com/Atrixo/yPadder/blob/main/docs/Compatibility.md">Check hardware compatibility</a>.</small>
+      <small>The demo and screenshots use simulated controller input. <a href="https://github.com/Atrixo/yPadder/blob/main/docs/Compatibility.md">Check hardware compatibility</a>.</small>
     </section>
     <section class="details" aria-label="Using yPadder">
       <article>

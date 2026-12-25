@@ -67,6 +67,7 @@ p { color: var(--subtle); margin: 0; text-wrap: pretty }
 }
 .primary:hover { background: white }
 small { color: #afafc9; font-size: 14px }
+.hero small a { white-space: nowrap }
 #tour { text-align: center; padding: 60px 0 0; border-top: 1px solid var(--line) }
 h2 { font-size: clamp(32px, 3.8vw, 48px) }
 fieldset { position: relative; margin: 34px auto 18px; width: min(100%, 990px); padding: 0; min-width: 0; border: 0 }
@@ -84,9 +85,9 @@ label:hover, input:checked + label { border-color: var(--cyan); color: var(--cya
 input:checked + label span { color: white }
 input:focus-visible + label { outline: 3px solid var(--cyan); outline-offset: 2px }
 figure { margin: 0; display: none }
-#templates:checked ~ .templates, #editor:checked ~ .editor, #diagnostics:checked ~ .diagnostics { display: block }
+#demo:checked ~ .demo, #templates:checked ~ .templates, #editor:checked ~ .editor, #diagnostics:checked ~ .diagnostics { display: block }
 figcaption { margin: 25px auto 32px; max-width: 68ch; color: var(--subtle); font-size: 18px }
-figure img {
+figure img, figure video {
   display: block;
   width: 100%;
   height: auto;
@@ -118,12 +119,15 @@ kbd { font: inherit; color: white }
   label { padding: 8px 10px; font-size: 0 }
   label span { font-size: 15px; margin: 0 }
   figcaption { font-size: 16px }
-  figure img { border-radius: 7px }
+  figure img, figure video { border-radius: 7px }
   footer { align-items: flex-start; flex-direction: column; gap: 22px }
+}
+@media (max-width: 480px) {
+  label { padding-inline: 5px }
+  label span { font-size: clamp(12px, 3.5vw, 15px) }
 }
 @media (max-width: 395px) {
   .primary { flex-basis: 100%; justify-content: center }
   nav { gap: 11px }
   .downloads { justify-content: center }
-  label { padding-inline: 5px }
 }
