@@ -44,13 +44,11 @@ pub struct Document {
 
 pub fn decode(bytes: &[u8]) -> Result<(String, Encoding), Error> {
     if let Some(rest) = bytes.strip_prefix(&BOM) {
-        if rest.len() % 2 != 0 {
+        let (pairs, remainder) = rest.as_chunks::<2>();
+        if !remainder.is_empty() {
             return Err(Error::InvalidUtf16);
         }
-        let units: Vec<u16> = rest
-            .chunks_exact(2)
-            .map(|c| u16::from_le_bytes([c[0], c[1]]))
-            .collect();
+        let units: Vec<u16> = pairs.iter().copied().map(u16::from_le_bytes).collect();
         let text = String::from_utf16(&units).map_err(|_| Error::InvalidUtf16)?;
         Ok((text, Encoding::Utf16Le))
     } else {
