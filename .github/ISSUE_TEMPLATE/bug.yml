@@ -1,0 +1,36 @@
+name: Bug report
+description: Report a reproducible problem with the app or an update
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "For vulnerabilities use [private reporting](https://github.com/Atrixo/yPadder/security/advisories/new). Remove personal paths, identifiers and private profile content."
+  - type: input
+    id: version
+    attributes:
+      label: yPadder version, installer type and Windows build
+      placeholder: 2.1.0, portable, Windows 11
+    validations:
+      required: true
+  - type: input
+    id: controller
+    attributes:
+      label: Controller, connection and other mapping software
+      placeholder: Xbox Wireless Controller, USB, Steam Input off
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Start with a blank profile if possible. Mention the active layer and trigger.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Optional redacted diagnostics or screenshots

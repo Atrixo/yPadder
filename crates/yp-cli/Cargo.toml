@@ -1,0 +1,23 @@
+[package]
+name = "yp-cli"
+description = "Run yPadder profiles from the command line"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "ypadder"
+path = "src/main.rs"
+
+[dependencies]
+ctrlc = "3.5"
+yp-engine.workspace = true
+yp-formats.workspace = true
+yp-input.workspace = true
+yp-model.workspace = true
+yp-output.workspace = true
+
+[lints]
+workspace = true

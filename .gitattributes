@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.xpadderprofile -text whitespace=cr-at-eol
+*.xpaddercontroller -text whitespace=cr-at-eol
+*.ini -text whitespace=cr-at-eol
+*.png binary
+*.ico binary
+*.icns binary
+*.gif binary

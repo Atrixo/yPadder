@@ -1,0 +1,40 @@
+[package]
+name = "yp-input"
+description = "Read controller input through SDL3 and XInput"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[features]
+default = ["sdl"]
+sdl = ["dep:sdl3-sys", "dep:windows-sys"]
+
+[dependencies]
+thiserror.workspace = true
+yp-model.workspace = true
+sdl3-sys = { version = "0.7.2", optional = true, default-features = false, features = [
+  "build-from-source-static",
+  "no-default-subsystems",
+  "sdl-joystick",
+  "sdl-hidapi",
+  "sdl-haptic",
+  "sdl-sensor",
+] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", optional = true, features = [
+  "Win32_Devices_DeviceAndDriverInstallation",
+  "Win32_Devices_Properties",
+  "Win32_Foundation",
+] }
+
+[dev-dependencies]
+crossterm = "0.29"
+
+[[example]]
+name = "monitor"
+
+[lints]
+workspace = true

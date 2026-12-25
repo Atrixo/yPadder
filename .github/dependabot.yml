@@ -1,0 +1,20 @@
+version: 2
+updates:
+  - package-ecosystem: cargo
+    directory: "/"
+    schedule:
+      interval: weekly
+    groups:
+      rust-compatible:
+        update-types: [minor, patch]
+  - package-ecosystem: npm
+    directory: "/app"
+    schedule:
+      interval: weekly
+    groups:
+      frontend-compatible:
+        update-types: [minor, patch]
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly

@@ -1,0 +1,26 @@
+<svg viewBox="0 0 640 580" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+<defs>
+<linearGradient id="rim" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f0ebff"/><stop offset=".45" stop-color="#997aff"/><stop offset="1" stop-color="#4deaff"/></linearGradient>
+<linearGradient id="body" x1="0" x2=".8" y1="0" y2="1"><stop stop-color="#6e62bf"/><stop offset=".5" stop-color="#292851"/><stop offset="1" stop-color="#19192e"/></linearGradient>
+<linearGradient id="cap" x1="0" x2=".2" y1="0" y2="1"><stop stop-color="#655ca5"/><stop offset="1" stop-color="#22203d"/></linearGradient>
+<filter id="shadow" x="-60%" y="-50%" width="220%" height="250%"><feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#08051f" flood-opacity=".82"/></filter>
+<filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="8"/></filter>
+<path id="shell" d="M182 168 Q320 149 458 168 Q519 176 541 250 C559 310 580 401 548 425 C505 457 461 405 415 351 Q320 340 225 351 C179 405 135 457 92 425 C60 401 81 310 99 250 Q121 176 182 168 Z"/>
+<g id="knob"><circle r="45" fill="#14132a" stroke="#9584e3" stroke-width="2"/><circle r="36" fill="#070818" cy="2"/><circle r="36" fill="url(#cap)" stroke="url(#rim)" stroke-width="2" cy="-6"/><circle r="27" fill="#0b0d2f" opacity=".38" stroke="#a795fd" cy="-6"/></g>
+<g id="dot"><circle r="17" cy="4" fill="#0f1026"/><circle r="17" fill="url(#cap)" stroke="url(#rim)" stroke-width="1.5"/></g>
+<g id="key"><rect width="56" height="56" rx="13" fill="#383170" stroke="#927dff" stroke-width="2"/><rect width="56" height="50" rx="12" y="-3" fill="url(#cap)" stroke="#d1c9ff" stroke-width="2"/></g>
+</defs>
+<g fill="none" stroke="#9282ff" opacity=".38"><circle cx="320" cy="295" r="220"/><circle cx="320" cy="295" r="244" stroke-width="4" stroke-dasharray="2 12"/><circle cx="320" cy="295" r="275" stroke-dasharray="300 180 130 500"/></g>
+<g transform="rotate(-12 320 295)">
+<g filter="url(#shadow)"><use href="#shell" transform="translate(0,20)" fill="#13122b" stroke="#7961fd" stroke-width="3"/><use href="#shell" fill="url(#body)" stroke="url(#rim)" stroke-width="4"/></g>
+<path d="M244 166 Q320 157 396 166 L382 190 Q320 183 258 190Z" fill="#0f1226"/><path d="M262 178 Q320 172 378 178" stroke="#4feaff" fill="none" stroke-width="5" stroke-linecap="round"/>
+<use href="#knob" x="170" y="249"/><use href="#knob" x="389" y="309"/>
+<g fill="#191936" stroke="#b8a9ff" stroke-width="2"><path d="M235 267 h20 v25 h25 v20 h-25 v25 h-20 v-25 h-25 v-20 h25z" stroke-linejoin="round"/><rect x="270" y="219" width="32" height="13" rx="6"/><rect x="338" y="219" width="32" height="13" rx="6"/></g>
+<use href="#dot" x="468" y="203"/><use href="#dot" x="428" y="243"/><use href="#dot" x="508" y="243"/><circle cx="468" cy="283" r="24" fill="#37dfff" filter="url(#soft)"/><circle cx="468" cy="283" r="18" fill="#5cf1ff" stroke="#c5ffff" stroke-width="2"/>
+<g font-size="17" font-weight="750" fill="white" text-anchor="middle"><text x="468" y="209">Y</text><text x="428" y="249">X</text><text x="508" y="249">B</text><text x="468" y="289" fill="#092137">A</text></g>
+</g>
+<g fill="none" stroke="#64eeff" stroke-width="3"><path d="M165 282 L133 250 V177"/><path d="M462 267 V338 L514 390 V429"/></g>
+<g fill="#64eeff"><circle cx="165" cy="282" r="7"/><circle cx="133" cy="177" r="5"/><circle cx="514" cy="429" r="5"/></g>
+<g transform="translate(42 50)" font-weight="700" font-size="27" text-anchor="middle" fill="#f3f1ff"><use href="#key" x="64"/><use href="#key" y="65"/><use href="#key" x="64" y="65"/><use href="#key" x="128" y="65"/><text x="92" y="31">W</text><text x="28" y="96">A</text><text x="92" y="96">S</text><text x="156" y="96">D</text></g>
+<g transform="translate(425 433)"><rect width="175" height="60" rx="14" fill="#167e9e" stroke="#64f4ff" stroke-width="2"/><rect width="175" height="54" y="-3" rx="14" fill="#70f1ff" stroke="#dbffff" stroke-width="2"/><text x="87" y="33" text-anchor="middle" fill="#0c2442" font-size="25" font-weight="730">Space</text></g>
+</svg>

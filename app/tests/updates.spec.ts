@@ -1,0 +1,55 @@
+import { expect, test } from './german'
+import { mockTauri } from './tauri'
+
+test('Update-Abfrage ist freiwillig und installiert erst nach Bestätigung', async ({ page }) => {
+  await mockTauri(page)
+  await page.goto('/')
+  await page.getByRole('button', { name: 'Einstellungen', exact: true }).click()
+  const check = page.getByRole('button', {name:'Jetzt prüfen', exact: true})
+  await expect(check).toBeVisible()
+  expect(await page.evaluate(() => window.calls.filter((c) => c.cmd === 'check_update'))).toHaveLength(0)
+  await check.click()
+  await expect(page.getByText('Du verwendest die aktuelle Version.')).toBeVisible()
+  await page.evaluate(() => { window.updatePackage = { version: '2.0.0', size: 4194304, portable: true } })
+  await expect(page.getByLabel(/angemeldete GitHub CLI/)).toBeHidden()
+  await page.getByRole('button', { name: 'Erweitert' }).click()
+  await page.getByLabel(/angemeldete GitHub CLI/).check()
+  await page.getByLabel(/Beim Start und alle 24 Stunden/).check()
+  await expect(page.getByText(/Version 2.0.0 verfügbar/)).toBeVisible()
+  const install = page.getByRole('button', { name: 'Update installieren', exact: true })
+  await install.click()
+  const dialog = page.getByRole('alertdialog')
+  await dialog.getByRole('button', { name: 'Abbrechen' }).click()
+  expect(await page.evaluate(() => window.calls.some((c) => c.cmd === 'install_update'))).toBe(false)
+  await install.click()
+  await dialog.getByRole('button', { name: 'Update installieren' }).click()
+  await expect(page.getByText(/Update installiert/).first()).toBeVisible()
+  expect(await page.evaluate(() => window.calls.find((c) => c.cmd === 'install_update')?.args)).toEqual({version:'2.0.0',auth:true})
+  await page.clock.install()
+  await page.reload()
+  await expect.poll(() => page.evaluate(() => window.calls.filter((c) => c.cmd === 'check_update').map((c) => c.args))).toEqual([{auth:true}])
+  await page.clock.fastForward(86_400_000)
+  const checks = () => page.evaluate(() => window.calls.filter((c) => c.cmd === 'check_update').length)
+  await expect.poll(checks).toBe(2)
+  await page.getByRole('button', { name: 'Einstellungen', exact: true }).click()
+  await page.getByLabel(/Beim Start und alle 24 Stunden/).uncheck()
+  await page.clock.fastForward(86_400_000)
+  expect(await checks()).toBe(2)
+})
+
+test('Bei gesperrtem Speicher bleibt die automatische Prüfung aus', async ({ page }) => {
+  await mockTauri(page)
+  await page.goto('/')
+  await page.getByRole('button', { name: 'Einstellungen', exact: true }).click()
+  await page.evaluate(() => {
+    const original = Storage.prototype.setItem
+    Storage.prototype.setItem = function (key, value) {
+      if (key === 'ypadder.autoUpdates') throw new Error('restricted')
+      original.call(this, key, value)
+    }
+  })
+  await page.getByLabel(/Beim Start und alle 24 Stunden/).click()
+  await expect(page.getByText('Die Update-Einstellungen konnten nicht gespeichert werden.')).toBeVisible()
+  await expect(page.getByLabel(/Beim Start und alle 24 Stunden/)).not.toBeChecked()
+  expect(await page.evaluate(() => window.calls.some((c) => c.cmd === 'check_update'))).toBe(false)
+})

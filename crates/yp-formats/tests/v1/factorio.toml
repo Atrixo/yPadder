@@ -1,0 +1,103 @@
+format = "ypadder-profile"
+version = 1
+name = "Factorio"
+
+[sticks.left]
+inner_deadzone = 0.25
+outer_deadzone = 0.98
+anti_deadzone = 0.0
+shape = "radial"
+diagonal_overlap = 45.0
+curve = 2.0
+
+[sticks.right]
+inner_deadzone = 0.15
+outer_deadzone = 0.98
+anti_deadzone = 0.0
+shape = "radial"
+diagonal_overlap = 45.0
+curve = 1.8
+
+[sticks.right.mouse]
+speed = 1100
+accel_ms = 70
+precision_button = "button.right_stick"
+precision_scale = 0.35
+spring_range = 0.5
+
+[triggers]
+left_threshold = 0.1
+right_threshold = 0.1
+
+[timing]
+tap_ms = 250
+double_tap_ms = 250
+pulse_ms = 50
+
+[[binding]]
+control = "button.south"
+outputs = ["key:KeyE"]
+
+[[binding]]
+control = "button.east"
+outputs = ["key:KeyQ"]
+
+[[binding]]
+control = "button.west"
+outputs = ["key:KeyR"]
+
+[[binding]]
+control = "button.left_shoulder"
+outputs = ["wheel:down"]
+
+[[binding]]
+control = "button.right_shoulder"
+outputs = ["wheel:up"]
+
+[[binding]]
+control = "button.back"
+outputs = ["key:KeyM"]
+
+[[binding]]
+control = "button.start"
+outputs = ["key:Escape"]
+
+[[binding]]
+control = "button.dpad_up"
+outputs = ["key:Digit1"]
+
+[[binding]]
+control = "button.dpad_down"
+outputs = ["key:Digit3"]
+
+[[binding]]
+control = "button.dpad_left"
+outputs = ["key:Digit4"]
+
+[[binding]]
+control = "button.dpad_right"
+outputs = ["key:Digit2"]
+
+[[binding]]
+control = "stick.left.up"
+outputs = ["key:KeyW"]
+
+[[binding]]
+control = "stick.left.right"
+outputs = ["key:KeyD"]
+
+[[binding]]
+control = "stick.left.down"
+outputs = ["key:KeyS"]
+
+[[binding]]
+control = "stick.left.left"
+outputs = ["key:KeyA"]
+
+[[binding]]
+control = "trigger.left"
+outputs = ["mouse:right"]
+
+[[binding]]
+control = "trigger.right"
+outputs = ["mouse:left"]

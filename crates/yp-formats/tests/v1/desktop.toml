@@ -1,0 +1,136 @@
+format = "ypadder-profile"
+version = 1
+name = "Desktop"
+
+[[radial]]
+name = "Radialmenü 1"
+activation = "button.right_shoulder"
+stick = "right"
+
+[[radial.sectors]]
+label = ""
+outputs = []
+
+[[radial.sectors]]
+label = ""
+outputs = []
+
+[[radial.sectors]]
+label = ""
+outputs = []
+
+[[radial.sectors]]
+label = ""
+outputs = []
+
+[[radial.sectors]]
+label = ""
+outputs = []
+
+[sticks.left]
+inner_deadzone = 0.15
+outer_deadzone = 0.98
+anti_deadzone = 0.0
+shape = "radial"
+diagonal_overlap = 45.0
+curve = 1.8
+
+[sticks.left.mouse]
+speed = 1400
+accel_ms = 180
+precision_button = "button.right_shoulder"
+precision_scale = 0.35
+spring_range = 0.5
+
+[sticks.right]
+inner_deadzone = 0.25
+outer_deadzone = 0.98
+anti_deadzone = 0.0
+shape = "radial"
+diagonal_overlap = 45.0
+curve = 2.0
+
+[triggers]
+left_threshold = 0.1
+right_threshold = 0.1
+
+[timing]
+tap_ms = 250
+double_tap_ms = 250
+pulse_ms = 50
+
+[[binding]]
+control = "button.south"
+outputs = ["mouse:left"]
+
+[[binding]]
+control = "button.east"
+outputs = ["mouse:right"]
+
+[[binding]]
+control = "button.west"
+outputs = ["key:Enter"]
+
+[[binding]]
+control = "button.north"
+outputs = ["key:Escape"]
+
+[[binding]]
+control = "button.left_shoulder"
+outputs = ["key:BrowserBack"]
+
+[[binding]]
+control = "button.back"
+outputs = ["action:keyboard"]
+
+[[binding]]
+control = "button.start"
+outputs = ["key:MetaLeft"]
+
+[[binding]]
+control = "button.left_stick"
+outputs = ["mouse:middle"]
+
+[[binding]]
+control = "button.right_stick"
+outputs = ["key:ContextMenu"]
+
+[[binding]]
+control = "button.dpad_up"
+outputs = ["key:ArrowUp"]
+
+[[binding]]
+control = "button.dpad_down"
+outputs = ["key:ArrowDown"]
+
+[[binding]]
+control = "button.dpad_left"
+outputs = ["key:ArrowLeft"]
+
+[[binding]]
+control = "button.dpad_right"
+outputs = ["key:ArrowRight"]
+
+[[binding]]
+control = "stick.right.up"
+outputs = ["wheel:up"]
+
+[[binding]]
+control = "stick.right.right"
+outputs = ["wheel:right"]
+
+[[binding]]
+control = "stick.right.down"
+outputs = ["wheel:down"]
+
+[[binding]]
+control = "stick.right.left"
+outputs = ["wheel:left"]
+
+[[binding]]
+control = "trigger.left"
+outputs = ["mouse:right"]
+
+[[binding]]
+control = "trigger.right"
+outputs = ["mouse:left"]

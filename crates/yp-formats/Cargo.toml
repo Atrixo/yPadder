@@ -1,0 +1,20 @@
+[package]
+name = "yp-formats"
+description = "Native profile storage and Xpadder file import and export"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+serde.workspace = true
+thiserror.workspace = true
+toml = "1.1"
+yp-model.workspace = true
+
+[dev-dependencies]
+pretty_assertions.workspace = true
+
+[lints]
+workspace = true

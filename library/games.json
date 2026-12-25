@@ -1,0 +1,3970 @@
+{
+  "version": 1,
+  "revision": 2,
+  "profiles": [
+    {
+      "id": "minecraft-java",
+      "section": "game",
+      "title": {
+        "de": "Minecraft Java Edition",
+        "en": "Minecraft Java Edition"
+      },
+      "summary": {
+        "de": "Baue Blöcke mit dem rechten Trigger ab und platziere sie mit dem linken. Wechsle den Platz in der Schnellleiste über die Schultertasten.",
+        "en": "Break blocks with the right trigger and place them with the left. Cycle hotbar slots with the shoulder buttons."
+      },
+      "mouse": {
+        "side": "right",
+        "speed": 1500,
+        "accel_ms": 35,
+        "curve": 1.55,
+        "precision_button": null,
+        "action": {
+          "de": "Umsehen",
+          "en": "Look around"
+        }
+      },
+      "featured": true,
+      "bindings": [
+        {
+          "control": "stick.left.up",
+          "outputs": [
+            "key:KeyW"
+          ],
+          "action": {
+            "de": "Vorwärts",
+            "en": "Move forward"
+          }
+        },
+        {
+          "control": "stick.left.down",
+          "outputs": [
+            "key:KeyS"
+          ],
+          "action": {
+            "de": "Rückwärts",
+            "en": "Move back"
+          }
+        },
+        {
+          "control": "stick.left.left",
+          "outputs": [
+            "key:KeyA"
+          ],
+          "action": {
+            "de": "Nach links",
+            "en": "Move left"
+          }
+        },
+        {
+          "control": "stick.left.right",
+          "outputs": [
+            "key:KeyD"
+          ],
+          "action": {
+            "de": "Nach rechts",
+            "en": "Move right"
+          }
+        },
+        {
+          "control": "trigger.right",
+          "outputs": [
+            "mouse:left"
+          ],
+          "action": {
+            "de": "Abbauen / angreifen",
+            "en": "Break / attack"
+          }
+        },
+        {
+          "control": "trigger.left",
+          "outputs": [
+            "mouse:right"
+          ],
+          "action": {
+            "de": "Platzieren / benutzen",
+            "en": "Place / use"
+          }
+        },
+        {
+          "control": "button.south",
+          "outputs": [
+            "key:Space"
+          ],
+          "action": {
+            "de": "Springen",
+            "en": "Jump"
+          }
+        },
+        {
+          "control": "button.east",
+          "outputs": [
+            "key:ShiftLeft"
+          ],
+          "action": {
+            "de": "Schleichen",
+            "en": "Sneak"
+          }
+        },
+        {
+          "control": "button.west",
+          "outputs": [
+            "mouse:middle"
+          ],
+          "action": {
+            "de": "Block auswählen",
+            "en": "Pick block"
+          }
+        },
+        {
+          "control": "button.north",
+          "outputs": [
+            "key:KeyE"
+          ],
+          "action": {
+            "de": "Inventar",
+            "en": "Inventory"
+          }
+        },
+        {
+          "control": "button.left_stick",
+          "outputs": [
+            "key:ControlLeft"
+          ],
+          "action": {
+            "de": "Sprinten",
+            "en": "Sprint"
+          }
+        },
+        {
+          "control": "button.right_stick",
+          "outputs": [
+            "key:F5"
+          ],
+          "action": {
+            "de": "Perspektive wechseln",
+            "en": "Switch perspective"
+          }
+        },
+        {
+          "control": "button.left_shoulder",
+          "outputs": [
+            "wheel:up"
+          ],
+          "action": {
+            "de": "Voriger Platz",
+            "en": "Previous slot"
+          }
+        },
+        {
+          "control": "button.right_shoulder",
+          "outputs": [
+            "wheel:down"
+          ],
+          "action": {
+            "de": "Nächster Platz",
+            "en": "Next slot"
+          }
+        },
+        {
+          "control": "button.dpad_up",
+          "outputs": [
+            "key:Digit1"
+          ],
+          "action": {
+            "de": "Schnellzugriff 1",
+            "en": "Slot 1"
+          }
+        },
+        {
+          "control": "button.dpad_right",
+          "outputs": [
+            "key:Digit2"
+          ],
+          "action": {
+            "de": "Schnellzugriff 2",
+            "en": "Slot 2"
+          }
+        },
+        {
+          "control": "button.dpad_down",
+          "outputs": [
+            "key:Digit3"
+          ],
+          "action": {
+            "de": "Schnellzugriff 3",
+            "en": "Slot 3"
+          }
+        },
+        {
+          "control": "button.dpad_left",
+          "outputs": [
+            "key:Digit4"
+          ],
+          "action": {
+            "de": "Schnellzugriff 4",
+            "en": "Slot 4"
+          }
+        },
+        {
+          "control": "button.back",
+          "outputs": [
+            "key:Tab"
+          ],
+          "action": {
+            "de": "Spielerliste",
+            "en": "Player list"
+          }
+        },
+        {
+          "control": "button.start",
+          "outputs": [
+            "key:Escape"
+          ],
+          "action": {
+            "de": "Pause / Menü",
+            "en": "Pause / menu"
+          }
+        }
+      ],
+      "details": {
+        "app_id": 0,
+        "game_version": {
+          "de": "PC · Build offen",
+          "en": "PC · build unverified"
+        },
+        "layout": "QWERTZ / QWERTY",
+        "scheme": "action",
+        "device": {
+          "de": "Standardpad · simuliert",
+          "en": "Standard pad · simulated"
+        },
+        "tested": false,
+        "protocol": "",
+        "settings": {
+          "de": "Tasten im Spiel mit der Vorschau abgleichen.",
+          "en": "Check the in-game bindings against the preview."
+        }
+      }
+    },
+    {
+      "id": "stardew",
+      "section": "game",
+      "title": {
+        "de": "Stardew Valley",
+        "en": "Stardew Valley"
+      },
+      "summary": {
+        "de": "Der rechte Stick bewegt den Mauszeiger. Über die Aktionstasten erreichst du Werkzeuge, Tagebuch und Inventar.",
+        "en": "Move the cursor with the right stick. Use the face buttons for tools, journal and inventory."
+      },
+      "mouse": {
+        "side": "right",
+        "speed": 1050,
+        "accel_ms": 100,
+        "curve": 1.7,
+        "precision_button": "button.right_stick",
+        "action": {
+          "de": "Mauszeiger bewegen",
+          "en": "Move cursor"
+        }
+      },
+      "featured": true,
+      "bindings": [
+        {
+          "control": "stick.left.up",
+          "outputs": [
+            "key:KeyW"
+          ],
+          "action": {
+            "de": "Nach oben",
+            "en": "Move up"
+          }
+        },
+        {
+          "control": "stick.left.down",
+          "outputs": [
+            "key:KeyS"
+          ],
+          "action": {
+            "de": "Nach unten",
+            "en": "Move down"
+          }
+        },
+        {
+          "control": "stick.left.left",
+          "outputs": [
+            "key:KeyA"
+          ],
+          "action": {
+            "de": "Nach links",
+            "en": "Move left"
+          }
+        },
+        {
+          "control": "stick.left.right",
+          "outputs": [
+            "key:KeyD"
+          ],
+          "action": {
+            "de": "Nach rechts",
+            "en": "Move right"
+          }
+        },
+        {
+          "control": "button.south",
+          "outputs": [
+            "key:KeyX"
+          ],
+          "action": {
+            "de": "Ansprechen / prüfen",
+            "en": "Talk / check"
+          }
+        },
+        {
+          "control": "button.west",
+          "outputs": [
+            "key:KeyC"
+          ],
+          "action": {
+            "de": "Werkzeug benutzen",
+            "en": "Use tool"
+          }
+        },
+        {
+          "control": "button.east",
+          "outputs": [
+            "key:KeyF"
+          ],
+          "action": {
+            "de": "Tagebuch",
+            "en": "Journal"
+          }
+        },
+        {
+          "control": "button.north",
+          "outputs": [
+            "key:KeyE"
+          ],
+          "action": {
+            "de": "Inventar",
+            "en": "Inventory"
+          }
+        },
+        {
+          "control": "trigger.right",
+          "outputs": [
+            "mouse:left"
+          ],
+          "action": {
+            "de": "Benutzen / auswählen",
+            "en": "Use / select"
+          }
+        },
+        {
+          "control": "trigger.left",
+          "outputs": [
+            "mouse:right"
+          ],
+          "action": {
+            "de": "Interagieren",
+            "en": "Interact"
+          }
+        },
+        {
+          "control": "button.left_stick",
+          "outputs": [
+            "key:Tab"
+          ],
+          "action": {
+            "de": "Werkzeugleiste wechseln",
+            "en": "Shift toolbar"
+          }
+        },
+        {
+          "control": "button.left_shoulder",
+          "outputs": [
+            "wheel:up"
+          ],
+          "action": {
+            "de": "Voriger Platz",
+            "en": "Previous slot"
+          }
+        },
+        {
+          "control": "button.right_shoulder",
+          "outputs": [
+            "wheel:down"
+          ],
+          "action": {
+            "de": "Nächster Platz",
+            "en": "Next slot"
+          }
+        },
+        {
+          "control": "button.dpad_up",
+          "outputs": [
+            "key:Digit1"
+          ],
+          "action": {
+            "de": "Schnellzugriff 1",
+            "en": "Slot 1"
+          }
+        },
+        {
+          "control": "button.dpad_right",
+          "outputs": [
+            "key:Digit2"
+          ],
+          "action": {
+            "de": "Schnellzugriff 2",
+            "en": "Slot 2"
+          }
+        },
+        {
+          "control": "button.dpad_down",
+          "outputs": [
+            "key:Digit3"
+          ],
+          "action": {
+            "de": "Schnellzugriff 3",
+            "en": "Slot 3"
+          }
+        },
+        {
+          "control": "button.dpad_left",
+          "outputs": [
+            "key:Digit4"
+          ],
+          "action": {
+            "de": "Schnellzugriff 4",
+            "en": "Slot 4"
+          }
+        },
+        {
+          "control": "button.back",
+          "outputs": [
+            "key:KeyM"
+          ],
+          "action": {
+            "de": "Karte",
+            "en": "Map"
+          }
+        },
+        {
+          "control": "button.start",
+          "outputs": [
+            "key:Escape"
+          ],
+          "action": {
+            "de": "Pause / Menü",
+            "en": "Pause / menu"
+          }
+        }
+      ],
+      "details": {
+        "app_id": 413150,
+        "game_version": {
+          "de": "PC · Build offen",
+          "en": "PC · build unverified"
+        },
+        "layout": "QWERTZ / QWERTY",
+        "scheme": "cursor",
+        "device": {
+          "de": "Standardpad · simuliert",
+          "en": "Standard pad · simulated"
+        },
+        "tested": false,
+        "protocol": "",
+        "settings": {
+          "de": "Tasten im Spiel mit der Vorschau abgleichen.",
+          "en": "Check the in-game bindings against the preview."
+        }
+      }
+    },
+    {
+      "id": "terraria",
+      "section": "game",
+      "title": {
+        "de": "Terraria",
+        "en": "Terraria"
+      },
+      "summary": {
+        "de": "Bewege den Mauszeiger mit dem rechten Stick und baue mit dem rechten Trigger. Der linke Stick schaltet beim Drücken den intelligenten Cursor um.",
+        "en": "Aim with the right stick and build with the right trigger. Click the left stick to toggle Smart Cursor."
+      },
+      "mouse": {
+        "side": "right",
+        "speed": 1150,
+        "accel_ms": 80,
+        "curve": 1.65,
+        "precision_button": "button.right_stick",
+        "action": {
+          "de": "Mauszeiger bewegen",
+          "en": "Move cursor"
+        }
+      },
+      "featured": true,
+      "bindings": [
+        {
+          "control": "stick.left.up",
+          "outputs": [
+            "key:KeyW"
+          ],
+          "action": {
+            "de": "Nach oben",
+            "en": "Move up"
+          }
+        },
+        {
+          "control": "stick.left.down",
+          "outputs": [
+            "key:KeyS"
+          ],
+          "action": {
+            "de": "Nach unten",
+            "en": "Move down"
+          }
+        },
+        {
+          "control": "stick.left.left",
+          "outputs": [
+            "key:KeyA"
+          ],
+          "action": {
+            "de": "Nach links",
+            "en": "Move left"
+          }
+        },
+        {
+          "control": "stick.left.right",
+          "outputs": [
+            "key:KeyD"
+          ],
+          "action": {
+            "de": "Nach rechts",
+            "en": "Move right"
+          }
+        },
+        {
+          "control": "trigger.right",
+          "outputs": [
+            "mouse:left"
+          ],
+          "action": {
+            "de": "Benutzen / angreifen",
+            "en": "Use / attack"
+          }
+        },
+        {
+          "control": "trigger.left",
+          "outputs": [
+            "mouse:right"
+          ],
+          "action": {
+            "de": "Interagieren",
+            "en": "Interact"
+          }
+        },
+        {
+          "control": "button.south",
+          "outputs": [
+            "key:Space"
+          ],
+          "action": {
+            "de": "Springen",
+            "en": "Jump"
+          }
+        },
+        {
+          "control": "button.east",
+          "outputs": [
+            "key:KeyE"
+          ],
+          "action": {
+            "de": "Enterhaken",
+            "en": "Grapple"
+          }
+        },
+        {
+          "control": "button.west",
+          "outputs": [
+            "key:KeyH"
+          ],
+          "action": {
+            "de": "Schnellheilung",
+            "en": "Quick heal"
+          }
+        },
+        {
+          "control": "button.north",
+          "outputs": [
+            "key:ShiftLeft"
+          ],
+          "action": {
+            "de": "Automatische Auswahl",
+            "en": "Auto select"
+          }
+        },
+        {
+          "control": "button.left_stick",
+          "outputs": [
+            "key:ControlLeft"
+          ],
+          "action": {
+            "de": "Intelligenter Cursor",
+            "en": "Smart cursor"
+          }
+        },
+        {
+          "control": "button.left_shoulder",
+          "outputs": [
+            "wheel:up"
+          ],
+          "action": {
+            "de": "Voriger Platz",
+            "en": "Previous slot"
+          }
+        },
+        {
+          "control": "button.right_shoulder",
+          "outputs": [
+            "wheel:down"
+          ],
+          "action": {
+            "de": "Nächster Platz",
+            "en": "Next slot"
+          }
+        },
+        {
+          "control": "button.dpad_up",
+          "outputs": [
+            "key:Digit1"
+          ],
+          "action": {
+            "de": "Schnellzugriff 1",
+            "en": "Slot 1"
+          }
+        },
+        {
+          "control": "button.dpad_right",
+          "outputs": [
+            "key:Digit2"
+          ],
+          "action": {
+            "de": "Schnellzugriff 2",
+            "en": "Slot 2"
+          }
+        },
+        {
+          "control": "button.dpad_down",
+          "outputs": [
+            "key:Digit3"
+          ],
+          "action": {
+            "de": "Schnellzugriff 3",
+            "en": "Slot 3"
+          }
+        },
+        {
+          "control": "button.dpad_left",
+          "outputs": [
+            "key:Digit4"
+          ],
+          "action": {
+            "de": "Schnellzugriff 4",
+            "en": "Slot 4"
+          }
+        },
+        {
+          "control": "button.back",
+          "outputs": [
+            "key:KeyM"
+          ],
+          "action": {
+            "de": "Karte",
+            "en": "Map"
+          }
+        },
+        {
+          "control": "button.start",
+          "outputs": [
+            "key:Escape"
+          ],
+          "action": {
+            "de": "Inventar / Menü",
+            "en": "Inventory / menu"
+          }
+        }
+      ],
+      "details": {
+        "app_id": 105600,
+        "game_version": {
+          "de": "PC · Build offen",
+          "en": "PC · build unverified"
+        },
+        "layout": "QWERTZ / QWERTY",
+        "scheme": "cursor",
+        "device": {
+          "de": "Standardpad · simuliert",
+          "en": "Standard pad · simulated"
+        },
+        "tested": false,
+        "protocol": "",
+        "settings": {
+          "de": "Tasten im Spiel mit der Vorschau abgleichen.",
+          "en": "Check the in-game bindings against the preview."
+        }
+      }
+    },
+    {
+      "id": "portal-2",
+      "section": "game",
+      "title": {
+        "de": "Portal 2",
+        "en": "Portal 2"
+      },
+      "summary": {
+        "de": "Platziere Portale mit den Triggern. Die Schultertasten steuern den Zoom, die obere Aktionstaste markiert im Koop-Modus ein Ziel.",
+        "en": "Place portals with the triggers. Use the shoulder buttons for zoom and the top face button to ping a target in co-op."
+      },
+      "mouse": {
+        "side": "right",
+        "speed": 1350,
+        "accel_ms": 35,
+        "curve": 1.55,
+        "precision_button": null,
+        "action": {
+          "de": "Umsehen",
+          "en": "Look around"
+        }
+      },
+      "bindings": [
+        {
+          "control": "stick.left.up",
+          "outputs": [
+            "key:KeyW"
+          ],
+          "action": {
+            "de": "Nach oben",
+            "en": "Move up"
+          }
+        },
+        {
+          "control": "stick.left.down",
+          "outputs": [
+            "key:KeyS"
+          ],
+          "action": {
+            "de": "Nach unten",
+            "en": "Move down"
+          }
+        },
+        {
+          "control": "stick.left.left",
+          "outputs": [
+            "key:KeyA"
+          ],
+          "action": {
+            "de": "Nach links",
+            "en": "Move left"
+          }
+        },
+        {
+          "control": "stick.left.right",
+          "outputs": [
+            "key:KeyD"
+          ],
+          "action": {
+            "de": "Nach rechts",
+            "en": "Move right"
+          }
+        },
+        {
+          "control": "trigger.right",
+          "outputs": [
+            "mouse:left"
+          ],
+          "action": {
+            "de": "Blaues Portal",
+            "en": "Blue portal"
+          }
+        },
+        {
+          "control": "trigger.left",
+          "outputs": [
+            "mouse:right"
+          ],
+          "action": {
+            "de": "Oranges Portal",
+            "en": "Orange portal"
+          }
+        },
+        {
+          "control": "button.south",
+          "outputs": [
+            "key:Space"
+          ],
+          "action": {
+            "de": "Springen",
+            "en": "Jump"
+          }
+        },
+        {
+          "control": "button.east",
+          "outputs": [
+            "key:ControlLeft"
+          ],
+          "action": {
+            "de": "Ducken",
+            "en": "Crouch"
+          }
+        },
+        {
+          "control": "button.west",
+          "outputs": [
+            "key:KeyE"
+          ],
+          "action": {
+            "de": "Interagieren",
+            "en": "Interact"
+          }
+        },
+        {
+          "control": "button.north",
+          "outputs": [
+            "key:KeyF"
+          ],
+          "action": {
+            "de": "Koop-Markierung",
+            "en": "Co-op ping"
+          }
+        },
+        {
+          "control": "button.right_stick",
+          "outputs": [
+            "mouse:middle"
+          ],
+          "action": {
+            "de": "Zoom umschalten",
+            "en": "Toggle zoom"
+          }
+        },
+        {
+          "control": "button.left_shoulder",
+          "outputs": [
+            "wheel:down"
+          ],
+          "action": {
+            "de": "Verkleinern",
+            "en": "Zoom out"
+          }
+        },
+        {
+          "control": "button.right_shoulder",
+          "outputs": [
+            "wheel:up"
+          ],
+          "action": {
+            "de": "Vergrößern",
+            "en": "Zoom in"
+          }
+        },
+        {
+          "control": "button.start",
+          "outputs": [
+            "key:Escape"
+          ],
+          "action": {
+            "de": "Pause / Menü",
+            "en": "Pause / menu"
+          }
+        }
+      ],
+      "details": {
+        "app_id": 620,
+        "game_version": {
+          "de": "PC · Build offen",
+          "en": "PC · build unverified"
+        },
+        "layout": "QWERTZ / QWERTY",
+        "scheme": "fps",
+        "device": {
+          "de": "Standardpad · simuliert",
+          "en": "Standard pad · simulated"
+        },
+        "tested": false,
+        "protocol": "",
+        "settings": {
+          "de": "Tasten im Spiel mit der Vorschau abgleichen.",
+          "en": "Check the in-game bindings against the preview."
+        }
+      }
+    },
+    {
+      "id": "valheim",
+      "section": "game",
+      "title": {
+        "de": "Valheim",
+        "en": "Valheim"
+      },
+      "summary": {
+        "de": "Greife mit dem rechten Trigger an und blocke mit dem linken. Wähle die ersten vier Inventarplätze am Steuerkreuz.",
+        "en": "Attack with the right trigger and block with the left. Use the D-pad to select the first four item slots."
+      },
+      "mouse": {
+        "side": "right",
+        "speed": 1450,
+        "accel_ms": 35,
+        "curve": 1.55,
+        "precision_button": null,
+        "action": {
+          "de": "Umsehen",
+          "en": "Look around"
+        }
+      },
+      "bindings": [
+        {
+          "control": "stick.left.up",
+          "outputs": [
+            "key:KeyW"
+          ],
+          "action": {
+            "de": "Nach oben",
+            "en": "Move up"
+          }
+        },
+        {
+          "control": "stick.left.down",
+          "outputs": [
+            "key:KeyS"
+          ],
+          "action": {
+            "de": "Nach unten",
+            "en": "Move down"
+          }
+        },
+        {
+          "control": "stick.left.left",
+          "outputs": [
+            "key:KeyA"
+          ],
+          "action": {
+            "de": "Nach links",
+            "en": "Move left"
+          }
+        },
+        {
+          "control": "stick.left.right",
+          "outputs": [
+            "key:KeyD"
+          ],
+          "action": {
+            "de": "Nach rechts",
+            "en": "Move right"
+          }
+        },
+        {
+          "control": "button.south",
+          "outputs": [
+            "key:Space"
+          ],
+          "action": {
+            "de": "Springen",
+            "en": "Jump"
+          }
+        },
+        {
+          "control": "button.west",
+          "outputs": [
+            "key:KeyE"
+          ],
+          "action": {
+            "de": "Interagieren",
+            "en": "Interact"
+          }
+        },
+        {
+          "control": "trigger.right",
+          "outputs": [
+            "mouse:left"
+          ],
+          "action": {
+            "de": "Angreifen",
+            "en": "Attack"
+          }
+        },
+        {
+          "control": "trigger.left",
+          "outputs": [
+            "mouse:right"
+          ],
+          "action": {
+            "de": "Blocken",
+            "en": "Block"
+          }
+        },
+        {
+          "control": "button.east",
+          "outputs": [
+            "mouse:middle"
+          ],
+          "action": {
+            "de": "Zweiter Angriff",
+            "en": "Secondary attack"
+          }
+        },
+        {
+          "control": "button.north",
+          "outputs": [
+            "key:Tab"
+          ],
+          "action": {
+            "de": "Inventar",
+            "en": "Inventory"
+          }
+        },
+        {
+          "control": "button.left_stick",
+          "outputs": [
+            "key:ShiftLeft"
+          ],
+          "action": {
+            "de": "Sprinten",
+            "en": "Sprint"
+          }
+        },
+        {
+          "control": "button.right_stick",
+          "outputs": [
+            "key:KeyR"
+          ],
+          "action": {
+            "de": "Waffe einstecken",
+            "en": "Holster weapon"
+          }
+        },
+        {
+          "control": "button.dpad_up",
+          "outputs": [
+            "key:Digit1"
+          ],
+          "action": {
+            "de": "Schnellzugriff 1",
+            "en": "Slot 1"
+          }
+        },
+        {
+          "control": "button.dpad_right",
+          "outputs": [
+            "key:Digit2"
+          ],
+          "action": {
+            "de": "Schnellzugriff 2",
+            "en": "Slot 2"
+          }
+        },
+        {
+          "control": "button.dpad_down",
+          "outputs": [
+            "key:Digit3"
+          ],
+          "action": {
+            "de": "Schnellzugriff 3",
+            "en": "Slot 3"
+          }
+        },
+        {
+          "control": "button.dpad_left",
+          "outputs": [
+            "key:Digit4"
+          ],
+          "action": {
+            "de": "Schnellzugriff 4",
+            "en": "Slot 4"
+          }
+        },
+        {
+          "control": "button.left_shoulder",
+          "outputs": [
+            "wheel:down"
+          ],
+          "action": {
+            "de": "Verkleinern",
+            "en": "Zoom out"
+          }
+        },
+        {
+          "control": "button.right_shoulder",
+          "outputs": [
+            "wheel:up"
+          ],
+          "action": {
+            "de": "Vergrößern",
+            "en": "Zoom in"
+          }
+        },
+        {
+          "control": "button.back",
+          "outputs": [
+            "key:KeyM"
+          ],
+          "action": {
+            "de": "Karte",
+            "en": "Map"
+          }
+        },
+        {
+          "control": "button.start",
+          "outputs": [
+            "key:Escape"
+          ],
+          "action": {
+            "de": "Pause / Menü",
+            "en": "Pause / menu"
+          }
+        }
+      ],
+      "details": {
+        "app_id": 892970,
+        "game_version": {
+          "de": "PC · Build offen",
+          "en": "PC · build unverified"
+        },
+        "layout": "QWERTZ / QWERTY",
+        "scheme": "action",
+        "device": {
+          "de": "Standardpad · simuliert",
+          "en": "Standard pad · simulated"
+        },
+        "tested": false,
+        "protocol": "",
+        "settings": {
+          "de": "Tasten im Spiel mit der Vorschau abgleichen.",
+          "en": "Check the in-game bindings against the preview."
+        }
+      }
+    },
+    {
+      "id": "factorio",
+      "section": "game",
+      "title": {
+        "de": "Factorio",
+        "en": "Factorio"
+      },
+      "summary": {
+        "de": "Platziere Gebäude mit dem rechten Trigger und drehe sie mit der linken Aktionstaste. Der rechte Stick führt den Mauszeiger.",
+        "en": "Place structures with the right trigger and rotate them with the left face button. The right stick moves the cursor."
+      },
+      "mouse": {
+        "side": "right",
+        "speed": 1100,
+        "accel_ms": 70,
+        "curve": 1.8,
+        "precision_button": "button.right_stick",
+        "action": {
+          "de": "Mauszeiger bewegen",
+          "en": "Move cursor"
+        }
+      },
+      "bindings": [
+        {
+          "control": "stick.left.up",
+          "outputs": [
+            "key:KeyW"
+          ],
+          "action": {
+            "de": "Nach oben",
+            "en": "Move up"
+          }
+        },
+        {
+          "control": "stick.left.down",
+          "outputs": [
+            "key:KeyS"
+          ],
+          "action": {
+            "de": "Nach unten",
+            "en": "Move down"
+          }
+        },
+        {
+          "control": "stick.left.left",
+          "outputs": [
+            "key:KeyA"
+          ],
+          "action": {
+            "de": "Nach links",
+            "en": "Move left"
+          }
+        },
+        {
+          "control": "stick.left.right",
+          "outputs": [
+            "key:KeyD"
+          ],
+          "action": {
+            "de": "Nach rechts",
+            "en": "Move right"
+          }
+        },
+        {
+          "control": "trigger.right",
+          "outputs": [
+            "mouse:left"
+          ],
+          "action": {
+            "de": "Bauen / öffnen",
+            "en": "Build / open"
+          }
+        },
+        {
+          "control": "trigger.left",
+          "outputs": [
+            "mouse:right"
+          ],
+          "action": {
+            "de": "Abbauen",
+            "en": "Mine"
+          }
+        },
+        {
+          "control": "button.south",
+          "outputs": [
+            "key:KeyE"
+          ],
+          "action": {
+            "de": "Inventar",
+            "en": "Inventory"
+          }
+        },
+        {
+          "control": "button.east",
+          "outputs": [
+            "key:KeyQ"
+          ],
+          "action": {
+            "de": "Pipette / ablegen",
+            "en": "Pipette / clear cursor"
+          }
+        },
+        {
+          "control": "button.west",
+          "outputs": [
+            "key:KeyR"
+          ],
+          "action": {
+            "de": "Drehen",
+            "en": "Rotate"
+          }
+        },
+        {
+          "control": "button.dpad_up",
+          "outputs": [
+            "key:Digit1"
+          ],
+          "action": {
+            "de": "Schnellzugriff 1",
+            "en": "Slot 1"
+          }
+        },
+        {
+          "control": "button.dpad_right",
+          "outputs": [
+            "key:Digit2"
+          ],
+          "action": {
+            "de": "Schnellzugriff 2",
+            "en": "Slot 2"
+          }
+        },
+        {
+          "control": "button.dpad_down",
+          "outputs": [
+            "key:Digit3"
+          ],
+          "action": {
+            "de": "Schnellzugriff 3",
+            "en": "Slot 3"
+          }
+        },
+        {
+          "control": "button.dpad_left",
+          "outputs": [
+            "key:Digit4"
+          ],
+          "action": {
+            "de": "Schnellzugriff 4",
+            "en": "Slot 4"
+          }
+        },
+        {
+          "control": "button.left_shoulder",
+          "outputs": [
+            "wheel:down"
+          ],
+          "action": {
+            "de": "Verkleinern",
+            "en": "Zoom out"
+          }
+        },
+        {
+          "control": "button.right_shoulder",
+          "outputs": [
+            "wheel:up"
+          ],
+          "action": {
+            "de": "Vergrößern",
+            "en": "Zoom in"
+          }
+        },
+        {
+          "control": "button.back",
+          "outputs": [
+            "key:KeyM"
+          ],
+          "action": {
+            "de": "Karte",
+            "en": "Map"
+          }
+        },
+        {
+          "control": "button.start",
+          "outputs": [
+            "key:Escape"
+          ],
+          "action": {
+            "de": "Pause / Menü",
+            "en": "Pause / menu"
+          }
+        }
+      ],
+      "details": {
+        "app_id": 427520,
+        "game_version": {
+          "de": "PC · Build offen",
+          "en": "PC · build unverified"
+        },
+        "layout": "QWERTZ / QWERTY",
+        "scheme": "cursor",
+        "device": {
+          "de": "Standardpad · simuliert",
+          "en": "Standard pad · simulated"
+        },
+        "tested": false,
+        "protocol": "",
+        "settings": {
+          "de": "Tasten im Spiel mit der Vorschau abgleichen.",
+          "en": "Check the in-game bindings against the preview."
+        }
+      }
+    },
+    {
+      "id": "half-life-2",
+      "section": "game",
+      "title": {
+        "de": "Half-Life 2",
+        "en": "Half-Life 2"
+      },
+      "summary": {
+        "de": "Die Trigger steuern die beiden Feuermodi. Halte den linken Stick gedrückt, um zu sprinten.",
+        "en": "Use the triggers for primary and secondary fire. Hold the left stick button to sprint."
+      },
+      "mouse": {
+        "side": "right",
+        "speed": 1700,
+        "accel_ms": 35,
+        "curve": 1.55,
+        "precision_button": null,
+        "action": {
+          "de": "Umsehen",
+          "en": "Look around"
+        }
+      },
+      "bindings": [
+        {
+          "control": "stick.left.up",
+          "outputs": [
+            "key:KeyW"
+          ],
+          "action": {
+            "de": "Nach oben",
+            "en": "Move up"
+          }
+        },
+        {
+          "control": "stick.left.down",
+          "outputs": [
+            "key:KeyS"
+          ],
+          "action": {
+            "de": "Nach unten",
+            "en": "Move down"
+          }
+        },
+        {
+          "control": "stick.left.left",
+          "outputs": [
+            "key:KeyA"
+          ],
+          "action": {
+            "de": "Nach links",
+            "en": "Move left"
+          }
+        },
+        {
+          "control": "stick.left.right",
+          "outputs": [
+            "key:KeyD"
+          ],
+          "action": {
+            "de": "Nach rechts",
+            "en": "Move right"
+          }
+        },
+        {
+          "control": "trigger.right",
+          "outputs": [
+            "mouse:left"
+          ],
+          "action": {
+            "de": "Primärfeuer",
+            "en": "Primary fire"
+          }
+        },
+        {
+          "control": "trigger.left",
+          "outputs": [
+            "mouse:right"
+          ],
+          "action": {
+            "de": "Sekundärfeuer",
+            "en": "Secondary fire"
+          }
+        },
+        {
+          "control": "button.south",
+          "outputs": [
+            "key:Space"
+          ],
+          "action": {
+            "de": "Springen",
+            "en": "Jump"
+          }
+        },
+        {
+          "control": "button.east",
+          "outputs": [
+            "key:ControlLeft"
+          ],
+          "action": {
+            "de": "Ducken",
+            "en": "Crouch"
+          }
+        },
+        {
+          "control": "button.west",
+          "outputs": [
+            "key:KeyE"
+          ],
+          "action": {
+            "de": "Interagieren",
+            "en": "Interact"
+          }
+        },
+        {
+          "control": "button.north",
+          "outputs": [
+            "key:KeyR"
+          ],
+          "action": {
+            "de": "Nachladen",
+            "en": "Reload"
+          }
+        },
+        {
+          "control": "button.right_stick",
+          "outputs": [
+            "key:KeyF"
+          ],
+          "action": {
+            "de": "Taschenlampe",
+            "en": "Flashlight"
+          }
+        },
+        {
+          "control": "button.left_stick",
+          "outputs": [
+            "key:ShiftLeft"
+          ],
+          "action": {
+            "de": "Sprinten",
+            "en": "Sprint"
+          }
+        },
+        {
+          "control": "button.left_shoulder",
+          "outputs": [
+            "wheel:up"
+          ],
+          "action": {
+            "de": "Vorige Waffe",
+            "en": "Previous weapon"
+          }
+        },
+        {
+          "control": "button.right_shoulder",
+          "outputs": [
+            "wheel:down"
+          ],
+          "action": {
+            "de": "Nächste Waffe",
+            "en": "Next weapon"
+          }
+        },
+        {
+          "control": "button.dpad_up",
+          "outputs": [
+            "key:Digit1"
+          ],
+          "action": {
+            "de": "Schnellzugriff 1",
+            "en": "Slot 1"
+          }
+        },
+        {
+          "control": "button.dpad_right",
+          "outputs": [
+            "key:Digit2"
+          ],
+          "action": {
+            "de": "Schnellzugriff 2",
+            "en": "Slot 2"
+          }
+        },
+        {
+          "control": "button.dpad_down",
+          "outputs": [
+            "key:Digit3"
+          ],
+          "action": {
+            "de": "Schnellzugriff 3",
+            "en": "Slot 3"
+          }
+        },
+        {
+          "control": "button.dpad_left",
+          "outputs": [
+            "key:Digit4"
+          ],
+          "action": {
+            "de": "Schnellzugriff 4",
+            "en": "Slot 4"
+          }
+        },
+        {
+          "control": "button.start",
+          "outputs": [
+            "key:Escape"
+          ],
+          "action": {
+            "de": "Pause / Menü",
+            "en": "Pause / menu"
+          }
+        }
+      ],
+      "details": {
+        "app_id": 220,
+        "game_version": {
+          "de": "PC · Build offen",
+          "en": "PC · build unverified"
+        },
+        "layout": "QWERTZ / QWERTY",
+        "scheme": "fps",
+        "device": {
+          "de": "Standardpad · simuliert",
+          "en": "Standard pad · simulated"
+        },
+        "tested": false,
+        "protocol": "",
+        "settings": {
+          "de": "Tasten im Spiel mit der Vorschau abgleichen.",
+          "en": "Check the in-game bindings against the preview."
+        }
+      }
+    },
+    {
+      "id": "portal",
+      "section": "game",
+      "title": {
+        "de": "Portal",
+        "en": "Portal"
+      },
+      "summary": {
+        "de": "Portale über die Trigger setzen. Mit X Würfel aufnehmen.",
+        "en": "Place portals with the triggers. Use X to pick up cubes."
+      },
+      "details": {
+        "app_id": 400,
+        "game_version": {
+          "de": "PC · Build offen",
+          "en": "PC · build unverified"
+        },
+        "layout": "QWERTZ / QWERTY",
+        "scheme": "fps",
+        "device": {
+          "de": "Standardpad · simuliert",
+          "en": "Standard pad · simulated"
+        },
+        "tested": false,
+        "protocol": "",
+        "settings": {
+          "de": "Tasten im Spiel mit der Vorschau abgleichen.",
+          "en": "Check the in-game bindings against the preview."
+        }
+      },
+      "featured": false,
+      "bindings": [
+        {
+          "control": "stick.left.up",
+          "outputs": [
+            "key:KeyW"
+          ],
+          "action": {
+            "de": "Vorwärts",
+            "en": "Move forward"
+          }
+        },
+        {
+          "control": "stick.left.down",
+          "outputs": [
+            "key:KeyS"
+          ],
+          "action": {
+            "de": "Rückwärts",
+            "en": "Move back"
+          }
+        },
+        {
+          "control": "stick.left.left",
+          "outputs": [
+            "key:KeyA"
+          ],
+          "action": {
+            "de": "Nach links",
+            "en": "Move left"
+          }
+        },
+        {
+          "control": "stick.left.right",
+          "outputs": [
+            "key:KeyD"
+          ],
+          "action": {
+            "de": "Nach rechts",
+            "en": "Move right"
+          }
+        },
+        {
+          "control": "trigger.right",
+          "outputs": [
+            "mouse:left"
+          ],
+          "action": {
+            "de": "Blaues Portal",
+            "en": "Blue portal"
+          }
+        },
+        {
+          "control": "trigger.left",
+          "outputs": [
+            "mouse:right"
+          ],
+          "action": {
+            "de": "Oranges Portal",
+            "en": "Orange portal"
+          }
+        },
+        {
+          "control": "button.south",
+          "outputs": [
+            "key:Space"
+          ],
+          "action": {
+            "de": "Springen",
+            "en": "Jump"
+          }
+        },
+        {
+          "control": "button.east",
+          "outputs": [
+            "key:ControlLeft"
+          ],
+          "action": {
+            "de": "Ducken",
+            "en": "Crouch"
+          }
+        },
+        {
+          "control": "button.west",
+          "outputs": [
+            "key:KeyE"
+          ],
+          "action": {
+            "de": "Würfel tragen",
+            "en": "Carry cube"
+          }
+        },
+        {
+          "control": "button.start",
+          "outputs": [
+            "key:Escape"
+          ],
+          "action": {
+            "de": "Menü / zurück",
+            "en": "Menu / back"
+          }
+        }
+      ],
+      "mouse": {
+        "side": "right",
+        "speed": 1180,
+        "accel_ms": 60,
+        "curve": 1.6,
+        "precision_button": null,
+        "action": {
+          "de": "Umsehen",
+          "en": "Look around"
+        }
+      }
+    },
+    {
+      "id": "half-life",
+      "section": "game",
+      "title": {
+        "de": "Half-Life",
+        "en": "Half-Life"
+      },
+      "summary": {
+        "de": "Links laufen, rechts zielen. LB und RB wechseln die Waffe.",
+        "en": "Move with the left stick and aim with the right. Cycle weapons with LB and RB."
+      },
+      "details": {
+        "app_id": 70,
+        "game_version": {
+          "de": "PC · Build offen",
+          "en": "PC · build unverified"
+        },
+        "layout": "QWERTZ / QWERTY",
+        "scheme": "fps",
+        "device": {
+          "de": "Standardpad · simuliert",
+          "en": "Standard pad · simulated"
+        },
+        "tested": false,
+        "protocol": "",
+        "settings": {
+          "de": "Tasten im Spiel mit der Vorschau abgleichen.",
+          "en": "Check the in-game bindings against the preview."
+        }
+      },
+      "featured": false,
+      "bindings": [
+        {
+          "control": "stick.left.up",
+          "outputs": [
+            "key:KeyW"
+          ],
+          "action": {
+            "de": "Vorwärts",
+            "en": "Move forward"
+          }
+        },
+        {
+          "control": "stick.left.down",
+          "outputs": [
+            "key:KeyS"
+          ],
+          "action": {
+            "de": "Rückwärts",
+            "en": "Move back"
+          }
+        },
+        {
+          "control": "stick.left.left",
+          "outputs": [
+            "key:KeyA"
+          ],
+          "action": {
+            "de": "Nach links",
+            "en": "Move left"
+          }
+        },
+        {
+          "control": "stick.left.right",
+          "outputs": [
+            "key:KeyD"
+          ],
+          "action": {
+            "de": "Nach rechts",
+            "en": "Move right"
+          }
+        },
+        {
+          "control": "trigger.right",
+          "outputs": [
+            "mouse:left"
+          ],
+          "action": {
+            "de": "Feuern",
+            "en": "Fire"
+          }
+        },
+        {
+          "control": "trigger.left",
+          "outputs": [
+            "mouse:right"
+          ],
+          "action": {
+            "de": "Sekundärangriff",
+            "en": "Secondary fire"
+          }
+        },
+        {
+          "control": "button.south",
+          "outputs": [
+            "key:Space"
+          ],
+          "action": {
+            "de": "Springen",
+            "en": "Jump"
+          }
+        },
+        {
+          "control": "button.east",
+          "outputs": [
+            "key:ControlLeft"
+          ],
+          "action": {
+            "de": "Ducken",
+            "en": "Crouch"
+          }
+        },
+        {
+          "control": "button.west",
+          "outputs": [
+            "key:KeyE"
+          ],
+          "action": {
+            "de": "Benutzen",
+            "en": "Use"
+          }
+        },
+        {
+          "control": "button.north",
+          "outputs": [
+            "key:KeyR"
+          ],
+          "action": {
+            "de": "Nachladen",
+            "en": "Reload"
+          }
+        },
+        {
+          "control": "button.left_shoulder",
+          "outputs": [
+            "wheel:up"
+          ],
+          "action": {
+            "de": "Vorige Waffe",
+            "en": "Previous weapon"
+          }
+        },
+        {
+          "control": "button.right_shoulder",
+          "outputs": [
+            "wheel:down"
+          ],
+          "action": {
+            "de": "Nächste Waffe",
+            "en": "Next weapon"
+          }
+        },
+        {
+          "control": "button.left_stick",
+          "outputs": [
+            "key:ShiftLeft"
+          ],
+          "action": {
+            "de": "Gehen",
+            "en": "Walk"
+          }
+        },
+        {
+          "control": "button.dpad_up",
+          "outputs": [
+            "key:KeyF"
+          ],
+          "action": {
+            "de": "Taschenlampe",
+            "en": "Flashlight"
+          }
+        },
+        {
+          "control": "button.back",
+          "outputs": [
+            "key:Tab"
+          ],
+          "action": {
+            "de": "Punktestand",
+            "en": "Scoreboard"
+          }
+        },
+        {
+          "control": "button.start",
+          "outputs": [
+            "key:Escape"
+          ],
+          "action": {
+            "de": "Menü / zurück",
+            "en": "Menu / back"
+          }
+        }
+      ],
+      "mouse": {
+        "side": "right",
+        "speed": 1300,
+        "accel_ms": 60,
+        "curve": 1.6,
+        "precision_button": null,
+        "action": {
+          "de": "Umsehen",
+          "en": "Look around"
+        }
+      }
+    },
+    {
+      "id": "left-4-dead-2",
+      "section": "game",
+      "title": {
+        "de": "Left 4 Dead 2",
+        "en": "Left 4 Dead 2"
+      },
+      "summary": {
+        "de": "Mit LT wegstoßen. Das Steuerkreuz wählt Ausrüstung.",
+        "en": "Shove with LT. Use the D-pad for equipment."
+      },
+      "details": {
+        "app_id": 550,
+        "game_version": {
+          "de": "PC · Build offen",
+          "en": "PC · build unverified"
+        },
+        "layout": "QWERTZ / QWERTY",
+        "scheme": "fps",
+        "device": {
+          "de": "Standardpad · simuliert",
+          "en": "Standard pad · simulated"
+        },
+        "tested": false,
+        "protocol": "",
+        "settings": {
+          "de": "Tasten im Spiel mit der Vorschau abgleichen.",
+          "en": "Check the in-game bindings against the preview."
+        }
+      },
+      "featured": false,
+      "bindings": [
+        {
+          "control": "stick.left.up",
+          "outputs": [
+            "key:KeyW"
+          ],
+          "action": {
+            "de": "Vorwärts",
+            "en": "Move forward"
+          }
+        },
+        {
+          "control": "stick.left.down",
+          "outputs": [
+            "key:KeyS"
+          ],
+          "action": {
+            "de": "Rückwärts",
+            "en": "Move back"
+          }
+        },
+        {
+          "control": "stick.left.left",
+          "outputs": [
+            "key:KeyA"
+          ],
+          "action": {
+            "de": "Nach links",
+            "en": "Move left"
+          }
+        },
+        {
+          "control": "stick.left.right",
+          "outputs": [
+            "key:KeyD"
+          ],
+          "action": {
+            "de": "Nach rechts",
+            "en": "Move right"
+          }
+        },
+        {
+          "control": "trigger.right",
+          "outputs": [
+            "mouse:left"
+          ],
+          "action": {
+            "de": "Feuern",
+            "en": "Fire"
+          }
+        },
+        {
+          "control": "trigger.left",
+          "outputs": [
+            "mouse:right"
+          ],
+          "action": {
+            "de": "Wegstoßen",
+            "en": "Shove"
+          }
+        },
+        {
+          "control": "button.south",
+          "outputs": [
+            "key:Space"
+          ],
+          "action": {
+            "de": "Springen",
+            "en": "Jump"
+          }
+        },
+        {
+          "control": "button.east",
+          "outputs": [
+            "key:ControlLeft"
+          ],
+          "action": {
+            "de": "Ducken",
+            "en": "Crouch"
+          }
+        },
+        {
+          "control": "button.west",
+          "outputs": [
+            "key:KeyE"
+          ],
+          "action": {
+            "de": "Benutzen",
+            "en": "Use"
+          }
+        },
+        {
+          "control": "button.north",
+          "outputs": [
+            "key:KeyR"
+          ],
+          "action": {
+            "de": "Nachladen",
+            "en": "Reload"
+          }
+        },
+        {
+          "control": "button.left_shoulder",
+          "outputs": [
+            "wheel:up"
+          ],
+          "action": {
+            "de": "Vorige Waffe",
+            "en": "Previous weapon"
+          }
+        },
+        {
+          "control": "button.right_shoulder",
+          "outputs": [
+            "wheel:down"
+          ],
+          "action": {
+            "de": "Nächste Waffe",
+            "en": "Next weapon"
+          }
+        },
+        {
+          "control": "button.dpad_up",
+          "outputs": [
+            "key:KeyF"
+          ],
+          "action": {
+            "de": "Taschenlampe",
+            "en": "Flashlight"
+          }
+        },
+        {
+          "control": "button.dpad_down",
+          "outputs": [
+            "key:Digit4"
+          ],
+          "action": {
+            "de": "Heilgegenstand",
+            "en": "Health kit"
+          }
+        },
+        {
+          "control": "button.dpad_left",
+          "outputs": [
+            "key:Digit3"
+          ],
+          "action": {
+            "de": "Wurfgegenstand",
+            "en": "Throwable"
+          }
+        },
+        {
+          "control": "button.dpad_right",
+          "outputs": [
+            "key:Digit5"
+          ],
+          "action": {
+            "de": "Medikamente",
+            "en": "Medication"
+          }
+        },
+        {
+          "control": "button.back",
+          "outputs": [
+            "key:Tab"
+          ],
+          "action": {
+            "de": "Teamübersicht",
+            "en": "Team overview"
+          }
+        },
+        {
+          "control": "button.start",
+          "outputs": [
+            "key:Escape"
+          ],
+          "action": {
+            "de": "Menü / zurück",
+            "en": "Menu / back"
+          }
+        }
+      ],
+      "mouse": {
+        "side": "right",
+        "speed": 1300,
+        "accel_ms": 60,
+        "curve": 1.6,
+        "precision_button": null,
+        "action": {
+          "de": "Umsehen",
+          "en": "Look around"
+        }
+      }
+    },
+    {
+      "id": "garrys-mod",
+      "section": "game",
+      "title": {
+        "de": "Garry’s Mod",
+        "en": "Garry’s Mod"
+      },
+      "summary": {
+        "de": "Y für das Objektmenü halten. Die Trigger bedienen die Physikkanone.",
+        "en": "Hold Y for the spawn menu. The triggers operate the physics gun."
+      },
+      "details": {
+        "app_id": 4000,
+        "game_version": {
+          "de": "PC · Build offen",
+          "en": "PC · build unverified"
+        },
+        "layout": "QWERTZ / QWERTY",
+        "scheme": "fps",
+        "device": {
+          "de": "Standardpad · simuliert",
+          "en": "Standard pad · simulated"
+        },
+        "tested": false,
+        "protocol": "",
+        "settings": {
+          "de": "Tasten im Spiel mit der Vorschau abgleichen.",
+          "en": "Check the in-game bindings against the preview."
+        }
+      },
+      "featured": false,
+      "bindings": [
+        {
+          "control": "stick.left.up",
+          "outputs": [
+            "key:KeyW"
+          ],
+          "action": {
+            "de": "Vorwärts",
+            "en": "Move forward"
+          }
+        },
+        {
+          "control": "stick.left.down",
+          "outputs": [
+            "key:KeyS"
+          ],
+          "action": {
+            "de": "Rückwärts",
+            "en": "Move back"
+          }
+        },
+        {
+          "control": "stick.left.left",
+          "outputs": [
+            "key:KeyA"
+          ],
+          "action": {
+            "de": "Nach links",
+            "en": "Move left"
+          }
+        },
+        {
+          "control": "stick.left.right",
+          "outputs": [
+            "key:KeyD"
+          ],
+          "action": {
+            "de": "Nach rechts",
+            "en": "Move right"
+          }
+        },
+        {
+          "control": "trigger.right",
+          "outputs": [
+            "mouse:left"
+          ],
+          "action": {
+            "de": "Objekt halten",
+            "en": "Grab prop"
+          }
+        },
+        {
+          "control": "trigger.left",
+          "outputs": [
+            "mouse:right"
+          ],
+          "action": {
+            "de": "Fixieren",
+            "en": "Freeze"
+          }
+        },
+        {
+          "control": "button.south",
+          "outputs": [
+            "key:Space"
+          ],
+          "action": {
+            "de": "Springen",
+            "en": "Jump"
+          }
+        },
+        {
+          "control": "button.east",
+          "outputs": [
+            "key:ControlLeft"
+          ],
+          "action": {
+            "de": "Ducken",
+            "en": "Crouch"
+          }
+        },
+        {
+          "control": "button.west",
+          "outputs": [
+            "key:KeyE"
+          ],
+          "action": {
+            "de": "Benutzen",
+            "en": "Use"
+          }
+        },
+        {
+          "control": "button.north",
+          "outputs": [
+            "key:KeyQ"
+          ],
+          "action": {
+            "de": "Objektmenü",
+            "en": "Spawn menu"
+          }
+        },
+        {
+          "control": "button.left_shoulder",
+          "outputs": [
+            "wheel:up"
+          ],
+          "action": {
+            "de": "Vorige Waffe",
+            "en": "Previous weapon"
+          }
+        },
+        {
+          "control": "button.right_shoulder",
+          "outputs": [
+            "wheel:down"
+          ],
+          "action": {
+            "de": "Nächste Waffe",
+            "en": "Next weapon"
+          }
+        },
+        {
+          "control": "button.right_stick",
+          "outputs": [
+            "key:KeyR"
+          ],
+          "action": {
+            "de": "Neu laden / lösen",
+            "en": "Reload / unfreeze"
+          }
+        },
+        {
+          "control": "button.back",
+          "outputs": [
+            "key:KeyC"
+          ],
+          "action": {
+            "de": "Kontextmenü",
+            "en": "Context menu"
+          }
+        },
+        {
+          "control": "button.left_stick",
+          "outputs": [
+            "key:ShiftLeft"
+          ],
+          "action": {
+            "de": "Sprinten",
+            "en": "Sprint"
+          }
+        },
+        {
+          "control": "button.start",
+          "outputs": [
+            "key:Escape"
+          ],
+          "action": {
+            "de": "Menü / zurück",
+            "en": "Menu / back"
+          }
+        }
+      ],
+      "mouse": {
+        "side": "right",
+        "speed": 1300,
+        "accel_ms": 60,
+        "curve": 1.6,
+        "precision_button": null,
+        "action": {
+          "de": "Umsehen",
+          "en": "Look around"
+        }
+      }
+    },
+    {
+      "id": "subnautica",
+      "section": "game",
+      "title": {
+        "de": "Subnautica",
+        "en": "Subnautica"
+      },
+      "summary": {
+        "de": "A und B bestimmen die Tauchtiefe. Y öffnet den PDA.",
+        "en": "Use A and B to change diving depth. Y opens the PDA."
+      },
+      "details": {
+        "app_id": 264710,
+        "game_version": {
+          "de": "PC · Build offen",
+          "en": "PC · build unverified"
+        },
+        "layout": "QWERTZ / QWERTY",
+        "scheme": "action",
+        "device": {
+          "de": "Standardpad · simuliert",
+          "en": "Standard pad · simulated"
+        },
+        "tested": false,
+        "protocol": "",
+        "settings": {
+          "de": "Tasten im Spiel mit der Vorschau abgleichen.",
+          "en": "Check the in-game bindings against the preview."
+        }
+      },
+      "featured": false,
+      "bindings": [
+        {
+          "control": "stick.left.up",
+          "outputs": [
+            "key:KeyW"
+          ],
+          "action": {
+            "de": "Vorwärts",
+            "en": "Move forward"
+          }
+        },
+        {
+          "control": "stick.left.down",
+          "outputs": [
+            "key:KeyS"
+          ],
+          "action": {
+            "de": "Rückwärts",
+            "en": "Move back"
+          }
+        },
+        {
+          "control": "stick.left.left",
+          "outputs": [
+            "key:KeyA"
+          ],
+          "action": {
+            "de": "Nach links",
+            "en": "Move left"
+          }
+        },
+        {
+          "control": "stick.left.right",
+          "outputs": [
+            "key:KeyD"
+          ],
+          "action": {
+            "de": "Nach rechts",
+            "en": "Move right"
+          }
+        },
+        {
+          "control": "button.south",
+          "outputs": [
+            "key:Space"
+          ],
+          "action": {
+            "de": "Auftauchen",
+            "en": "Ascend"
+          }
+        },
+        {
+          "control": "button.east",
+          "outputs": [
+            "key:KeyC"
+          ],
+          "action": {
+            "de": "Abtauchen",
+            "en": "Descend"
+          }
+        },
+        {
+          "control": "button.north",
+          "outputs": [
+            "key:Tab"
+          ],
+          "action": {
+            "de": "PDA",
+            "en": "PDA"
+          }
+        },
+        {
+          "control": "button.west",
+          "outputs": [
+            "key:KeyE"
+          ],
+          "action": {
+            "de": "Verlassen",
+            "en": "Exit"
+          }
+        },
+        {
+          "control": "trigger.right",
+          "outputs": [
+            "mouse:right"
+          ],
+          "action": {
+            "de": "Werkzeug benutzen",
+            "en": "Use tool"
+          }
+        },
+        {
+          "control": "trigger.left",
+          "outputs": [
+            "mouse:left"
+          ],
+          "action": {
+            "de": "Interagieren",
+            "en": "Interact"
+          }
+        },
+        {
+          "control": "button.left_shoulder",
+          "outputs": [
+            "wheel:down"
+          ],
+          "action": {
+            "de": "Werkzeug zurück",
+            "en": "Previous tool"
+          }
+        },
+        {
+          "control": "button.right_shoulder",
+          "outputs": [
+            "wheel:up"
+          ],
+          "action": {
+            "de": "Werkzeug vor",
+            "en": "Next tool"
+          }
+        },
+        {
+          "control": "button.left_stick",
+          "outputs": [
+            "key:ShiftLeft"
+          ],
+          "action": {
+            "de": "Sprinten",
+            "en": "Sprint"
+          }
+        },
+        {
+          "control": "button.dpad_up",
+          "outputs": [
+            "key:Digit1"
+          ],
+          "action": {
+            "de": "Platz 1",
+            "en": "Slot 1"
+          }
+        },
+        {
+          "control": "button.dpad_right",
+          "outputs": [
+            "key:Digit2"
+          ],
+          "action": {
+            "de": "Platz 2",
+            "en": "Slot 2"
+          }
+        },
+        {
+          "control": "button.dpad_down",
+          "outputs": [
+            "key:Digit3"
+          ],
+          "action": {
+            "de": "Platz 3",
+            "en": "Slot 3"
+          }
+        },
+        {
+          "control": "button.dpad_left",
+          "outputs": [
+            "key:Digit4"
+          ],
+          "action": {
+            "de": "Platz 4",
+            "en": "Slot 4"
+          }
+        },
+        {
+          "control": "button.start",
+          "outputs": [
+            "key:Escape"
+          ],
+          "action": {
+            "de": "Menü / zurück",
+            "en": "Menu / back"
+          }
+        }
+      ],
+      "mouse": {
+        "side": "right",
+        "speed": 1300,
+        "accel_ms": 60,
+        "curve": 1.6,
+        "precision_button": null,
+        "action": {
+          "de": "Umsehen",
+          "en": "Look around"
+        }
+      }
+    },
+    {
+      "id": "the-forest",
+      "section": "game",
+      "title": {
+        "de": "The Forest",
+        "en": "The Forest"
+      },
+      "summary": {
+        "de": "Y öffnet das Inventar. Mit der Ansichtstaste liest du das Handbuch.",
+        "en": "Y opens inventory. Use View for the survival guide."
+      },
+      "details": {
+        "app_id": 242760,
+        "game_version": {
+          "de": "PC · Build offen",
+          "en": "PC · build unverified"
+        },
+        "layout": "QWERTZ / QWERTY",
+        "scheme": "action",
+        "device": {
+          "de": "Standardpad · simuliert",
+          "en": "Standard pad · simulated"
+        },
+        "tested": false,
+        "protocol": "",
+        "settings": {
+          "de": "Tasten im Spiel mit der Vorschau abgleichen.",
+          "en": "Check the in-game bindings against the preview."
+        }
+      },
+      "featured": false,
+      "bindings": [
+        {
+          "control": "stick.left.up",
+          "outputs": [
+            "key:KeyW"
+          ],
+          "action": {
+            "de": "Vorwärts",
+            "en": "Move forward"
+          }
+        },
+        {
+          "control": "stick.left.down",
+          "outputs": [
+            "key:KeyS"
+          ],
+          "action": {
+            "de": "Rückwärts",
+            "en": "Move back"
+          }
+        },
+        {
+          "control": "stick.left.left",
+          "outputs": [
+            "key:KeyA"
+          ],
+          "action": {
+            "de": "Nach links",
+            "en": "Move left"
+          }
+        },
+        {
+          "control": "stick.left.right",
+          "outputs": [
+            "key:KeyD"
+          ],
+          "action": {
+            "de": "Nach rechts",
+            "en": "Move right"
+          }
+        },
+        {
+          "control": "trigger.right",
+          "outputs": [
+            "mouse:left"
+          ],
+          "action": {
+            "de": "Feuern",
+            "en": "Fire"
+          }
+        },
+        {
+          "control": "trigger.left",
+          "outputs": [
+            "mouse:right"
+          ],
+          "action": {
+            "de": "Blocken",
+            "en": "Block"
+          }
+        },
+        {
+          "control": "button.south",
+          "outputs": [
+            "key:Space"
+          ],
+          "action": {
+            "de": "Springen",
+            "en": "Jump"
+          }
+        },
+        {
+          "control": "button.east",
+          "outputs": [
+            "key:ControlLeft"
+          ],
+          "action": {
+            "de": "Ducken",
+            "en": "Crouch"
+          }
+        },
+        {
+          "control": "button.west",
+          "outputs": [
+            "key:KeyE"
+          ],
+          "action": {
+            "de": "Benutzen",
+            "en": "Use"
+          }
+        },
+        {
+          "control": "button.north",
+          "outputs": [
+            "key:KeyI"
+          ],
+          "action": {
+            "de": "Inventar",
+            "en": "Inventory"
+          }
+        },
+        {
+          "control": "button.left_shoulder",
+          "outputs": [
+            "key:KeyL"
+          ],
+          "action": {
+            "de": "Feuerzeug",
+            "en": "Lighter"
+          }
+        },
+        {
+          "control": "button.right_shoulder",
+          "outputs": [
+            "key:KeyG"
+          ],
+          "action": {
+            "de": "Fallen lassen",
+            "en": "Drop"
+          }
+        },
+        {
+          "control": "button.back",
+          "outputs": [
+            "key:KeyB"
+          ],
+          "action": {
+            "de": "Überlebenshandbuch",
+            "en": "Survival guide"
+          }
+        },
+        {
+          "control": "button.left_stick",
+          "outputs": [
+            "key:ShiftLeft"
+          ],
+          "action": {
+            "de": "Sprinten",
+            "en": "Sprint"
+          }
+        },
+        {
+          "control": "button.right_stick",
+          "outputs": [
+            "key:KeyR"
+          ],
+          "action": {
+            "de": "Nachladen",
+            "en": "Reload"
+          }
+        },
+        {
+          "control": "button.start",
+          "outputs": [
+            "key:Escape"
+          ],
+          "action": {
+            "de": "Menü / zurück",
+            "en": "Menu / back"
+          }
+        }
+      ],
+      "mouse": {
+        "side": "right",
+        "speed": 1300,
+        "accel_ms": 60,
+        "curve": 1.6,
+        "precision_button": null,
+        "action": {
+          "de": "Umsehen",
+          "en": "Look around"
+        }
+      }
+    },
+    {
+      "id": "risk-of-rain-2",
+      "section": "game",
+      "title": {
+        "de": "Risk of Rain 2",
+        "en": "Risk of Rain 2"
+      },
+      "summary": {
+        "de": "Die Trigger und Schultertasten lösen die vier Fähigkeiten aus.",
+        "en": "Use triggers and bumpers for the four skills."
+      },
+      "details": {
+        "app_id": 632360,
+        "game_version": {
+          "de": "PC · Build offen",
+          "en": "PC · build unverified"
+        },
+        "layout": "QWERTZ / QWERTY",
+        "scheme": "action",
+        "device": {
+          "de": "Standardpad · simuliert",
+          "en": "Standard pad · simulated"
+        },
+        "tested": false,
+        "protocol": "",
+        "settings": {
+          "de": "Tasten im Spiel mit der Vorschau abgleichen.",
+          "en": "Check the in-game bindings against the preview."
+        }
+      },
+      "featured": false,
+      "bindings": [
+        {
+          "control": "stick.left.up",
+          "outputs": [
+            "key:KeyW"
+          ],
+          "action": {
+            "de": "Vorwärts",
+            "en": "Move forward"
+          }
+        },
+        {
+          "control": "stick.left.down",
+          "outputs": [
+            "key:KeyS"
+          ],
+          "action": {
+            "de": "Rückwärts",
+            "en": "Move back"
+          }
+        },
+        {
+          "control": "stick.left.left",
+          "outputs": [
+            "key:KeyA"
+          ],
+          "action": {
+            "de": "Nach links",
+            "en": "Move left"
+          }
+        },
+        {
+          "control": "stick.left.right",
+          "outputs": [
+            "key:KeyD"
+          ],
+          "action": {
+            "de": "Nach rechts",
+            "en": "Move right"
+          }
+        },
+        {
+          "control": "trigger.right",
+          "outputs": [
+            "mouse:left"
+          ],
+          "action": {
+            "de": "Primärfähigkeit",
+            "en": "Primary skill"
+          }
+        },
+        {
+          "control": "trigger.left",
+          "outputs": [
+            "mouse:right"
+          ],
+          "action": {
+            "de": "Sekundärfähigkeit",
+            "en": "Secondary skill"
+          }
+        },
+        {
+          "control": "button.left_shoulder",
+          "outputs": [
+            "key:ShiftLeft"
+          ],
+          "action": {
+            "de": "Hilfsfähigkeit",
+            "en": "Utility skill"
+          }
+        },
+        {
+          "control": "button.right_shoulder",
+          "outputs": [
+            "key:KeyR"
+          ],
+          "action": {
+            "de": "Spezialfähigkeit",
+            "en": "Special skill"
+          }
+        },
+        {
+          "control": "button.south",
+          "outputs": [
+            "key:Space"
+          ],
+          "action": {
+            "de": "Springen",
+            "en": "Jump"
+          }
+        },
+        {
+          "control": "button.west",
+          "outputs": [
+            "key:KeyE"
+          ],
+          "action": {
+            "de": "Interagieren",
+            "en": "Interact"
+          }
+        },
+        {
+          "control": "button.north",
+          "outputs": [
+            "key:KeyQ"
+          ],
+          "action": {
+            "de": "Ausrüstung",
+            "en": "Equipment"
+          }
+        },
+        {
+          "control": "button.left_stick",
+          "outputs": [
+            "key:ControlLeft"
+          ],
+          "action": {
+            "de": "Sprinten",
+            "en": "Sprint"
+          }
+        },
+        {
+          "control": "button.right_stick",
+          "outputs": [
+            "mouse:middle"
+          ],
+          "action": {
+            "de": "Markieren",
+            "en": "Ping"
+          }
+        },
+        {
+          "control": "button.back",
+          "outputs": [
+            "key:Tab"
+          ],
+          "action": {
+            "de": "Gegenstände",
+            "en": "Items"
+          }
+        },
+        {
+          "control": "button.start",
+          "outputs": [
+            "key:Escape"
+          ],
+          "action": {
+            "de": "Menü / zurück",
+            "en": "Menu / back"
+          }
+        }
+      ],
+      "mouse": {
+        "side": "right",
+        "speed": 1540,
+        "accel_ms": 60,
+        "curve": 1.6,
+        "precision_button": null,
+        "action": {
+          "de": "Umsehen",
+          "en": "Look around"
+        }
+      }
+    },
+    {
+      "id": "dont-starve-together",
+      "section": "game",
+      "title": {
+        "de": "Don’t Starve Together",
+        "en": "Don’t Starve Together"
+      },
+      "summary": {
+        "de": "Sammeln und Angreifen liegen auf getrennten Tasten. LB und RB drehen die Kamera.",
+        "en": "Gather and attack on separate buttons. LB and RB turn the camera."
+      },
+      "details": {
+        "app_id": 322330,
+        "game_version": {
+          "de": "PC · Build offen",
+          "en": "PC · build unverified"
+        },
+        "layout": "QWERTZ / QWERTY",
+        "scheme": "cursor",
+        "device": {
+          "de": "Standardpad · simuliert",
+          "en": "Standard pad · simulated"
+        },
+        "tested": false,
+        "protocol": "",
+        "settings": {
+          "de": "Tasten im Spiel mit der Vorschau abgleichen.",
+          "en": "Check the in-game bindings against the preview."
+        }
+      },
+      "featured": false,
+      "bindings": [
+        {
+          "control": "stick.left.up",
+          "outputs": [
+            "key:KeyW"
+          ],
+          "action": {
+            "de": "Vorwärts",
+            "en": "Move forward"
+          }
+        },
+        {
+          "control": "stick.left.down",
+          "outputs": [
+            "key:KeyS"
+          ],
+          "action": {
+            "de": "Rückwärts",
+            "en": "Move back"
+          }
+        },
+        {
+          "control": "stick.left.left",
+          "outputs": [
+            "key:KeyA"
+          ],
+          "action": {
+            "de": "Nach links",
+            "en": "Move left"
+          }
+        },
+        {
+          "control": "stick.left.right",
+          "outputs": [
+            "key:KeyD"
+          ],
+          "action": {
+            "de": "Nach rechts",
+            "en": "Move right"
+          }
+        },
+        {
+          "control": "trigger.right",
+          "outputs": [
+            "mouse:left"
+          ],
+          "action": {
+            "de": "Auswählen",
+            "en": "Select"
+          }
+        },
+        {
+          "control": "trigger.left",
+          "outputs": [
+            "mouse:right"
+          ],
+          "action": {
+            "de": "Aktion",
+            "en": "Action"
+          }
+        },
+        {
+          "control": "button.south",
+          "outputs": [
+            "key:Space"
+          ],
+          "action": {
+            "de": "Sammeln",
+            "en": "Gather"
+          }
+        },
+        {
+          "control": "button.west",
+          "outputs": [
+            "key:KeyF"
+          ],
+          "action": {
+            "de": "Angreifen",
+            "en": "Attack"
+          }
+        },
+        {
+          "control": "button.north",
+          "outputs": [
+            "key:KeyM"
+          ],
+          "action": {
+            "de": "Karte",
+            "en": "Map"
+          }
+        },
+        {
+          "control": "button.left_shoulder",
+          "outputs": [
+            "key:KeyQ"
+          ],
+          "action": {
+            "de": "Kamera links",
+            "en": "Rotate left"
+          }
+        },
+        {
+          "control": "button.right_shoulder",
+          "outputs": [
+            "key:KeyE"
+          ],
+          "action": {
+            "de": "Kamera rechts",
+            "en": "Rotate right"
+          }
+        },
+        {
+          "control": "button.dpad_up",
+          "outputs": [
+            "wheel:up"
+          ],
+          "action": {
+            "de": "Vergrößern",
+            "en": "Zoom in"
+          }
+        },
+        {
+          "control": "button.dpad_down",
+          "outputs": [
+            "wheel:down"
+          ],
+          "action": {
+            "de": "Verkleinern",
+            "en": "Zoom out"
+          }
+        },
+        {
+          "control": "button.back",
+          "outputs": [
+            "key:Tab"
+          ],
+          "action": {
+            "de": "Spieler",
+            "en": "Players"
+          }
+        },
+        {
+          "control": "button.start",
+          "outputs": [
+            "key:Escape"
+          ],
+          "action": {
+            "de": "Menü / zurück",
+            "en": "Menu / back"
+          }
+        }
+      ],
+      "mouse": {
+        "side": "right",
+        "speed": 975,
+        "accel_ms": 60,
+        "curve": 1.6,
+        "precision_button": null,
+        "action": {
+          "de": "Zeiger bewegen",
+          "en": "Move cursor"
+        }
+      }
+    },
+    {
+      "id": "slay-the-spire",
+      "section": "game",
+      "title": {
+        "de": "Slay the Spire",
+        "en": "Slay the Spire"
+      },
+      "summary": {
+        "de": "Karten mit A oder RT ziehen. Y beendet den Zug. Die ersten vier Karten liegen auf dem Steuerkreuz.",
+        "en": "Drag cards with A or RT. Y ends the turn. Use the D-pad for the first four cards."
+      },
+      "details": {
+        "app_id": 646570,
+        "game_version": {
+          "de": "PC · Build offen",
+          "en": "PC · build unverified"
+        },
+        "layout": "QWERTZ / QWERTY",
+        "scheme": "cursor",
+        "device": {
+          "de": "Standardpad · simuliert",
+          "en": "Standard pad · simulated"
+        },
+        "tested": false,
+        "protocol": "",
+        "settings": {
+          "de": "Tasten im Spiel mit der Vorschau abgleichen.",
+          "en": "Check the in-game bindings against the preview."
+        }
+      },
+      "featured": false,
+      "bindings": [
+        {
+          "control": "button.south",
+          "outputs": [
+            "mouse:left"
+          ],
+          "action": {
+            "de": "Karte wählen",
+            "en": "Select card"
+          }
+        },
+        {
+          "control": "button.east",
+          "outputs": [
+            "mouse:right"
+          ],
+          "action": {
+            "de": "Abbrechen",
+            "en": "Cancel"
+          }
+        },
+        {
+          "control": "trigger.right",
+          "outputs": [
+            "mouse:left"
+          ],
+          "action": {
+            "de": "Karte ziehen",
+            "en": "Drag card"
+          }
+        },
+        {
+          "control": "button.north",
+          "outputs": [
+            "key:KeyE"
+          ],
+          "action": {
+            "de": "Zug beenden",
+            "en": "End turn"
+          }
+        },
+        {
+          "control": "button.dpad_left",
+          "outputs": [
+            "key:Digit1"
+          ],
+          "action": {
+            "de": "Karte 1",
+            "en": "Card 1"
+          }
+        },
+        {
+          "control": "button.dpad_up",
+          "outputs": [
+            "key:Digit2"
+          ],
+          "action": {
+            "de": "Karte 2",
+            "en": "Card 2"
+          }
+        },
+        {
+          "control": "button.dpad_right",
+          "outputs": [
+            "key:Digit3"
+          ],
+          "action": {
+            "de": "Karte 3",
+            "en": "Card 3"
+          }
+        },
+        {
+          "control": "button.dpad_down",
+          "outputs": [
+            "key:Digit4"
+          ],
+          "action": {
+            "de": "Karte 4",
+            "en": "Card 4"
+          }
+        },
+        {
+          "control": "button.left_shoulder",
+          "outputs": [
+            "wheel:up"
+          ],
+          "action": {
+            "de": "Hochscrollen",
+            "en": "Scroll up"
+          }
+        },
+        {
+          "control": "button.right_shoulder",
+          "outputs": [
+            "wheel:down"
+          ],
+          "action": {
+            "de": "Herunterscrollen",
+            "en": "Scroll down"
+          }
+        },
+        {
+          "control": "button.start",
+          "outputs": [
+            "key:Escape"
+          ],
+          "action": {
+            "de": "Menü / zurück",
+            "en": "Menu / back"
+          }
+        }
+      ],
+      "mouse": {
+        "side": "right",
+        "speed": 900,
+        "accel_ms": 60,
+        "curve": 1.6,
+        "precision_button": null,
+        "action": {
+          "de": "Zeiger bewegen",
+          "en": "Move cursor"
+        }
+      }
+    },
+    {
+      "id": "vampire-survivors",
+      "section": "game",
+      "title": {
+        "de": "Vampire Survivors",
+        "en": "Vampire Survivors"
+      },
+      "summary": {
+        "de": "Die Angriffe laufen automatisch. Bewege dich mit dem Stick und wähle Verbesserungen mit der Maus.",
+        "en": "Attacks are automatic. Move with the stick and pick upgrades with the mouse."
+      },
+      "details": {
+        "app_id": 1794680,
+        "game_version": {
+          "de": "PC · Build offen",
+          "en": "PC · build unverified"
+        },
+        "layout": "QWERTZ / QWERTY",
+        "scheme": "action",
+        "device": {
+          "de": "Standardpad · simuliert",
+          "en": "Standard pad · simulated"
+        },
+        "tested": false,
+        "protocol": "",
+        "settings": {
+          "de": "Tasten im Spiel mit der Vorschau abgleichen.",
+          "en": "Check the in-game bindings against the preview."
+        }
+      },
+      "featured": false,
+      "bindings": [
+        {
+          "control": "stick.left.up",
+          "outputs": [
+            "key:ArrowUp"
+          ],
+          "action": {
+            "de": "Nach oben",
+            "en": "Up"
+          }
+        },
+        {
+          "control": "stick.left.down",
+          "outputs": [
+            "key:ArrowDown"
+          ],
+          "action": {
+            "de": "Nach unten",
+            "en": "Down"
+          }
+        },
+        {
+          "control": "stick.left.left",
+          "outputs": [
+            "key:ArrowLeft"
+          ],
+          "action": {
+            "de": "Nach links",
+            "en": "Left"
+          }
+        },
+        {
+          "control": "stick.left.right",
+          "outputs": [
+            "key:ArrowRight"
+          ],
+          "action": {
+            "de": "Nach rechts",
+            "en": "Right"
+          }
+        },
+        {
+          "control": "button.south",
+          "outputs": [
+            "mouse:left"
+          ],
+          "action": {
+            "de": "Verbesserung wählen",
+            "en": "Pick upgrade"
+          }
+        },
+        {
+          "control": "button.east",
+          "outputs": [
+            "key:Escape"
+          ],
+          "action": {
+            "de": "Zurück",
+            "en": "Back"
+          }
+        },
+        {
+          "control": "button.dpad_up",
+          "outputs": [
+            "key:ArrowUp"
+          ],
+          "action": {
+            "de": "Menü hoch",
+            "en": "Menu up"
+          }
+        },
+        {
+          "control": "button.dpad_down",
+          "outputs": [
+            "key:ArrowDown"
+          ],
+          "action": {
+            "de": "Menü runter",
+            "en": "Menu down"
+          }
+        },
+        {
+          "control": "trigger.right",
+          "outputs": [
+            "mouse:left"
+          ],
+          "action": {
+            "de": "Auswahl halten",
+            "en": "Hold selection"
+          }
+        },
+        {
+          "control": "button.start",
+          "outputs": [
+            "key:Escape"
+          ],
+          "action": {
+            "de": "Menü / zurück",
+            "en": "Menu / back"
+          }
+        }
+      ],
+      "mouse": {
+        "side": "right",
+        "speed": 900,
+        "accel_ms": 60,
+        "curve": 1.6,
+        "precision_button": null,
+        "action": {
+          "de": "Umsehen",
+          "en": "Look around"
+        }
+      }
+    },
+    {
+      "id": "doom-classic",
+      "section": "game",
+      "title": {
+        "de": "DOOM (1993)",
+        "en": "DOOM (1993)"
+      },
+      "summary": {
+        "de": "Für die klassische Tastaturbelegung mit Pfeiltasten zum Drehen. Türen öffnen mit A.",
+        "en": "Classic keyboard layout with arrow keys to turn. A opens doors."
+      },
+      "details": {
+        "app_id": 2280,
+        "game_version": {
+          "de": "1993 · DOS",
+          "en": "1993 · DOS"
+        },
+        "layout": "QWERTZ / QWERTY",
+        "scheme": "classic",
+        "device": {
+          "de": "Standardpad · simuliert",
+          "en": "Standard pad · simulated"
+        },
+        "tested": false,
+        "protocol": "",
+        "settings": {
+          "de": "Tasten im Spiel mit der Vorschau abgleichen.",
+          "en": "Check the in-game bindings against the preview."
+        }
+      },
+      "featured": false,
+      "bindings": [
+        {
+          "control": "stick.left.up",
+          "outputs": [
+            "key:ArrowUp"
+          ],
+          "action": {
+            "de": "Vorwärts",
+            "en": "Forward"
+          }
+        },
+        {
+          "control": "stick.left.down",
+          "outputs": [
+            "key:ArrowDown"
+          ],
+          "action": {
+            "de": "Zurück",
+            "en": "Back"
+          }
+        },
+        {
+          "control": "stick.left.left",
+          "outputs": [
+            "key:ArrowLeft"
+          ],
+          "action": {
+            "de": "Links drehen",
+            "en": "Turn left"
+          }
+        },
+        {
+          "control": "stick.left.right",
+          "outputs": [
+            "key:ArrowRight"
+          ],
+          "action": {
+            "de": "Rechts drehen",
+            "en": "Turn right"
+          }
+        },
+        {
+          "control": "trigger.right",
+          "outputs": [
+            "key:ControlLeft"
+          ],
+          "action": {
+            "de": "Schießen",
+            "en": "Shoot"
+          }
+        },
+        {
+          "control": "button.south",
+          "outputs": [
+            "key:Space"
+          ],
+          "action": {
+            "de": "Benutzen",
+            "en": "Use"
+          }
+        },
+        {
+          "control": "button.north",
+          "outputs": [
+            "key:Tab"
+          ],
+          "action": {
+            "de": "Karte",
+            "en": "Automap"
+          }
+        },
+        {
+          "control": "button.left_stick",
+          "outputs": [
+            "key:ShiftLeft"
+          ],
+          "action": {
+            "de": "Rennen",
+            "en": "Run"
+          }
+        },
+        {
+          "control": "button.dpad_up",
+          "outputs": [
+            "key:Digit1"
+          ],
+          "action": {
+            "de": "Faust",
+            "en": "Fist"
+          }
+        },
+        {
+          "control": "button.dpad_left",
+          "outputs": [
+            "key:Digit2"
+          ],
+          "action": {
+            "de": "Pistole",
+            "en": "Pistol"
+          }
+        },
+        {
+          "control": "button.dpad_right",
+          "outputs": [
+            "key:Digit3"
+          ],
+          "action": {
+            "de": "Schrotflinte",
+            "en": "Shotgun"
+          }
+        },
+        {
+          "control": "button.dpad_down",
+          "outputs": [
+            "key:Digit4"
+          ],
+          "action": {
+            "de": "Maschinengewehr",
+            "en": "Chaingun"
+          }
+        },
+        {
+          "control": "button.start",
+          "outputs": [
+            "key:Escape"
+          ],
+          "action": {
+            "de": "Menü / zurück",
+            "en": "Menu / back"
+          }
+        }
+      ]
+    },
+    {
+      "id": "quake",
+      "section": "game",
+      "title": {
+        "de": "Quake",
+        "en": "Quake"
+      },
+      "summary": {
+        "de": "Klassische Pfeiltastenbelegung. RT schießt, A springt und die Schultertasten wählen Waffen.",
+        "en": "Classic arrow-key layout. RT fires, A jumps and bumpers select weapons."
+      },
+      "details": {
+        "app_id": 2310,
+        "game_version": {
+          "de": "1996 · DOS",
+          "en": "1996 · DOS"
+        },
+        "layout": "QWERTZ / QWERTY",
+        "scheme": "classic",
+        "device": {
+          "de": "Standardpad · simuliert",
+          "en": "Standard pad · simulated"
+        },
+        "tested": false,
+        "protocol": "",
+        "settings": {
+          "de": "Tasten im Spiel mit der Vorschau abgleichen.",
+          "en": "Check the in-game bindings against the preview."
+        }
+      },
+      "featured": false,
+      "bindings": [
+        {
+          "control": "stick.left.up",
+          "outputs": [
+            "key:ArrowUp"
+          ],
+          "action": {
+            "de": "Vorwärts",
+            "en": "Forward"
+          }
+        },
+        {
+          "control": "stick.left.down",
+          "outputs": [
+            "key:ArrowDown"
+          ],
+          "action": {
+            "de": "Zurück",
+            "en": "Back"
+          }
+        },
+        {
+          "control": "stick.left.left",
+          "outputs": [
+            "key:ArrowLeft"
+          ],
+          "action": {
+            "de": "Links drehen",
+            "en": "Turn left"
+          }
+        },
+        {
+          "control": "stick.left.right",
+          "outputs": [
+            "key:ArrowRight"
+          ],
+          "action": {
+            "de": "Rechts drehen",
+            "en": "Turn right"
+          }
+        },
+        {
+          "control": "button.south",
+          "outputs": [
+            "key:Space"
+          ],
+          "action": {
+            "de": "Springen",
+            "en": "Jump"
+          }
+        },
+        {
+          "control": "trigger.right",
+          "outputs": [
+            "key:ControlLeft"
+          ],
+          "action": {
+            "de": "Schießen",
+            "en": "Shoot"
+          }
+        },
+        {
+          "control": "button.left_stick",
+          "outputs": [
+            "key:ShiftLeft"
+          ],
+          "action": {
+            "de": "Rennen",
+            "en": "Run"
+          }
+        },
+        {
+          "control": "button.left_shoulder",
+          "outputs": [
+            "key:Digit2"
+          ],
+          "action": {
+            "de": "Schrotflinte",
+            "en": "Shotgun"
+          }
+        },
+        {
+          "control": "button.right_shoulder",
+          "outputs": [
+            "key:Digit3"
+          ],
+          "action": {
+            "de": "Doppelflinte",
+            "en": "Double shotgun"
+          }
+        },
+        {
+          "control": "button.dpad_up",
+          "outputs": [
+            "key:Digit4"
+          ],
+          "action": {
+            "de": "Nagelpistole",
+            "en": "Nailgun"
+          }
+        },
+        {
+          "control": "button.dpad_down",
+          "outputs": [
+            "key:Digit6"
+          ],
+          "action": {
+            "de": "Granatwerfer",
+            "en": "Grenade launcher"
+          }
+        },
+        {
+          "control": "button.back",
+          "outputs": [
+            "key:Tab"
+          ],
+          "action": {
+            "de": "Punktestand",
+            "en": "Scoreboard"
+          }
+        },
+        {
+          "control": "button.start",
+          "outputs": [
+            "key:Escape"
+          ],
+          "action": {
+            "de": "Menü / zurück",
+            "en": "Menu / back"
+          }
+        }
+      ]
+    },
+    {
+      "id": "brotato",
+      "section": "game",
+      "title": {
+        "de": "Brotato",
+        "en": "Brotato"
+      },
+      "summary": {
+        "de": "Für automatisches Zielen. Bewege die Figur mit dem linken Stick und kaufe im Laden mit RT.",
+        "en": "For auto aim. Move with the left stick and use RT to buy from the shop."
+      },
+      "details": {
+        "app_id": 1942280,
+        "game_version": {
+          "de": "PC · Build offen",
+          "en": "PC · build unverified"
+        },
+        "layout": "QWERTZ / QWERTY",
+        "scheme": "action",
+        "device": {
+          "de": "Standardpad · simuliert",
+          "en": "Standard pad · simulated"
+        },
+        "tested": false,
+        "protocol": "",
+        "settings": {
+          "de": "Tasten im Spiel mit der Vorschau abgleichen.",
+          "en": "Check the in-game bindings against the preview."
+        }
+      },
+      "featured": false,
+      "bindings": [
+        {
+          "control": "stick.left.up",
+          "outputs": [
+            "key:KeyW"
+          ],
+          "action": {
+            "de": "Vorwärts",
+            "en": "Move forward"
+          }
+        },
+        {
+          "control": "stick.left.down",
+          "outputs": [
+            "key:KeyS"
+          ],
+          "action": {
+            "de": "Rückwärts",
+            "en": "Move back"
+          }
+        },
+        {
+          "control": "stick.left.left",
+          "outputs": [
+            "key:KeyA"
+          ],
+          "action": {
+            "de": "Nach links",
+            "en": "Move left"
+          }
+        },
+        {
+          "control": "stick.left.right",
+          "outputs": [
+            "key:KeyD"
+          ],
+          "action": {
+            "de": "Nach rechts",
+            "en": "Move right"
+          }
+        },
+        {
+          "control": "button.south",
+          "outputs": [
+            "mouse:left"
+          ],
+          "action": {
+            "de": "Wählen",
+            "en": "Select"
+          }
+        },
+        {
+          "control": "trigger.right",
+          "outputs": [
+            "mouse:left"
+          ],
+          "action": {
+            "de": "Kaufen",
+            "en": "Buy"
+          }
+        },
+        {
+          "control": "button.east",
+          "outputs": [
+            "key:Escape"
+          ],
+          "action": {
+            "de": "Zurück",
+            "en": "Back"
+          }
+        },
+        {
+          "control": "button.left_shoulder",
+          "outputs": [
+            "wheel:up"
+          ],
+          "action": {
+            "de": "Vorheriger Eintrag",
+            "en": "Previous item"
+          }
+        },
+        {
+          "control": "button.right_shoulder",
+          "outputs": [
+            "wheel:down"
+          ],
+          "action": {
+            "de": "Nächster Eintrag",
+            "en": "Next item"
+          }
+        },
+        {
+          "control": "button.start",
+          "outputs": [
+            "key:Escape"
+          ],
+          "action": {
+            "de": "Menü / zurück",
+            "en": "Menu / back"
+          }
+        }
+      ],
+      "mouse": {
+        "side": "right",
+        "speed": 880,
+        "accel_ms": 60,
+        "curve": 1.6,
+        "precision_button": null,
+        "action": {
+          "de": "Umsehen",
+          "en": "Look around"
+        }
+      }
+    }
+  ]
+}

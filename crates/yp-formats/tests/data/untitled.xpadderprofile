@@ -1,0 +1,22 @@
+;--- Xpadder Profile File ---
+DataType=Profile
+Version=2024.05.01
+
+[Profile Settings]
+KeyTapTime=14
+
+[Set Settings]
+Set1Name=Orbit
+Set2Name=Map
+
+[Assignments]
+Set1Button1Name=Boost
+Set1Button1Slots=Left Shift,Space
+Set1Button2Name=Beacon
+Set1Button2Slots=B
+Set1Stick1UpSlots=W
+Set1Stick1RightSlots=D
+Set1Stick1DownSlots=S
+Set1Stick1LeftSlots=A
+Set2TriggerLeftSlots=Mouse Wheel Down
+Set2TriggerRightSlots=Mouse Wheel Up

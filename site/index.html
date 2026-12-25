@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0d19">
+  <meta name="description" content="Use your controller in Windows games and apps. Map sticks and buttons to keys and mouse movements, import Xpadder profiles and preview inputs.">
+  <meta property="og:title" content="yPadder · Controller mapping for Windows">
+  <meta property="og:description" content="Turn your controller into a keyboard and mouse for Windows games and desktop apps.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/Atrixo/yPadder/main/docs/media/social.png">
+  <meta property="og:image:alt" content="yPadder maps a controller stick to WASD and the A button to Space.">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>yPadder · Controller mapping for Windows</title>
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="./"><img src="icon.png" width="36" height="36" alt="">yPadder</a>
+    <nav aria-label="Main">
+      <a href="#tour">Tour</a>
+      <a href="https://github.com/Atrixo/yPadder/blob/main/docs/Guide.md">Guide</a>
+      <a href="https://github.com/Atrixo/yPadder">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="headline">
+      <div>
+        <a class="eyebrow" href="https://github.com/Atrixo/yPadder/releases/tag/v2.1.0">v2.1.0 <span>·</span> Windows x64</a>
+        <h1 id="headline">Keyboard games.<br><em>Controller in hand.</em></h1>
+        <p>Map your sticks and buttons to keys, mouse movement and clicks. Give each game its own layout and switch profiles when you change windows.</p>
+        <div class="downloads">
+          <a class="primary" href="https://github.com/Atrixo/yPadder/releases/download/v2.1.0/yPadder_2.1.0_x64-setup.exe">
+            <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Download EXE
+          </a>
+          <a href="https://github.com/Atrixo/yPadder/releases/download/v2.1.0/yPadder_2.1.0_x64_en-US.msi">MSI</a>
+          <a href="https://github.com/Atrixo/yPadder/releases/download/v2.1.0/yPadder_2.1.0_x64-portable.zip">Portable ZIP</a>
+        </div>
+        <small>Requires WebView2. Packages are unsigned.<br><a href="https://github.com/Atrixo/yPadder/blob/main/docs/Guide.md#setup">How to verify</a> · <a href="https://github.com/Atrixo/yPadder/releases/download/v2.1.0/SHA256SUMS.txt">SHA-256 checksums</a></small>
+      </div>
+      <img class="controller" src="controller.svg" width="640" height="580" alt="Example layout with the left stick mapped to WASD and A mapped to Space">
+    </section>
+    <section id="tour" aria-labelledby="tour-title">
+      <h2 id="tour-title">Build your first profile</h2>
+      <fieldset>
+        <legend>Choose a screenshot</legend>
+        <input type="radio" name="tour" id="templates" checked>
+        <label for="templates">01 <span>Templates</span></label>
+        <input type="radio" name="tour" id="editor">
+        <label for="editor">02 <span>Editor</span></label>
+        <input type="radio" name="tour" id="diagnostics">
+        <label for="diagnostics">03 <span>Diagnostics</span></label>
+        <figure class="templates">
+          <figcaption>Choose a template, review the controls and save a copy. Already have a layout? <a href="https://github.com/Atrixo/yPadder/blob/main/docs/Guide.md#custom-layouts-and-xpadder">Import an Xpadder profile</a>.</figcaption>
+          <a href="https://raw.githubusercontent.com/Atrixo/yPadder/main/docs/media/templates.png"><img src="https://raw.githubusercontent.com/Atrixo/yPadder/main/docs/media/templates.png" width="1344" height="832" alt="Racing template showing steering, throttle and brake bindings"></a>
+        </figure>
+        <figure class="editor">
+          <figcaption>Select a button and assign a key. For finer pointer control, select the right stick and <a href="https://raw.githubusercontent.com/Atrixo/yPadder/main/docs/media/curves.gif">watch the response curves in action</a>.</figcaption>
+          <a href="https://raw.githubusercontent.com/Atrixo/yPadder/main/docs/media/editor.png"><img src="https://raw.githubusercontent.com/Atrixo/yPadder/main/docs/media/editor.png" width="1344" height="832" alt="Controller diagram with keyboard bindings and a response curve for the right stick"></a>
+        </figure>
+        <figure class="diagnostics">
+          <figcaption>Leave mapping off. Check the raw input, then open the <a href="https://github.com/Atrixo/yPadder/blob/main/docs/Guide.md#quick-start">Input tester</a> to preview what yPadder would send.</figcaption>
+          <a href="https://raw.githubusercontent.com/Atrixo/yPadder/main/docs/media/diagnostics.png"><img src="https://raw.githubusercontent.com/Atrixo/yPadder/main/docs/media/diagnostics.png" width="1120" height="992" alt="Diagnostics with the active profile, stick values and measured button states"></a>
+        </figure>
+      </fieldset>
+      <small>Screenshots use simulated controller input. <a href="https://github.com/Atrixo/yPadder/blob/main/docs/Compatibility.md">Check hardware compatibility</a>.</small>
+    </section>
+    <section class="details" aria-label="Using yPadder">
+      <article>
+        <h3>Switch with your game</h3>
+        <p>Set up an <a href="https://github.com/Atrixo/yPadder/blob/main/docs/Guide.md#automatic-profile-switching">automatic profile</a> for a game, then use the desktop layout when you return to your browser.</p>
+      </article>
+      <article>
+        <h3>Keep your profiles local</h3>
+        <p>Profiles and backups stay on your PC. <a href="https://github.com/Atrixo/yPadder/blob/main/docs/Guide.md#updates">Public updates</a> need no account. Automatic checks are off by default.</p>
+      </article>
+      <article>
+        <h3>Stop output quickly</h3>
+        <p>Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Pause</kbd> or hold View + Menu for one second. Repeating the shortcut turns mapping back on.</p>
+      </article>
+    </section>
+  </main>
+  <footer>
+    <a class="brand" href="./"><img src="icon.png" width="28" height="28" alt="">yPadder</a>
+    <nav aria-label="Project">
+      <a href="https://github.com/Atrixo/yPadder/releases/latest">Latest release</a>
+      <a href="https://github.com/Atrixo/yPadder/issues/new/choose">Report a bug</a>
+      <a href="https://github.com/Atrixo/yPadder#license">License</a>
+      <a href="https://github.com/Atrixo/yPadder/blob/main/docs/Handbuch.md" lang="de">Deutsch</a>
+    </nav>
+  </footer>
+</body>
+</html>

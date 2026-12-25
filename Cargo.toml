@@ -1,0 +1,30 @@
+[workspace]
+resolver = "3"
+members = ["crates/*", "app/src-tauri"]
+
+[workspace.package]
+version = "2.1.0"
+edition = "2024"
+rust-version = "1.90"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/Atrixo/yPadder"
+
+[workspace.dependencies]
+thiserror = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+pretty_assertions = "1"
+yp-model = { path = "crates/yp-model" }
+yp-formats = { path = "crates/yp-formats" }
+yp-input = { path = "crates/yp-input" }
+yp-output = { path = "crates/yp-output" }
+yp-engine = { path = "crates/yp-engine" }
+yp-autoprofile = { path = "crates/yp-autoprofile" }
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true

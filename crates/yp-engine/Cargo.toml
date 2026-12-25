@@ -1,0 +1,14 @@
+[package]
+name = "yp-engine"
+description = "Map controller input to keyboard and mouse events"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+yp-model.workspace = true
+
+[lints]
+workspace = true

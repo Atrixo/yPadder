@@ -1,0 +1,40 @@
+;--- Xpadder Controller File ---
+DataType=Controller
+Version=2024.05.01
+
+[Button Locations]
+Button1Location=420,148
+Button2Location=458,110
+Button5Location=64,36
+DPadUpLocation=142,120
+DPadRightLocation=174,152
+DPadDownLocation=142,184
+DPadLeftLocation=110,152
+Stick1UpLocation=60,56
+Stick1RightLocation=92,88
+Stick1DownLocation=60,120
+Stick1LeftLocation=28,88
+TriggerLeftLocation=24,8
+TriggerRightLocation=456,8
+
+[Access]
+DPadUpAccess=POV
+DPadRightAccess=POV
+DPadDownAccess=POV
+DPadLeftAccess=POV
+Stick1XAccess=Axis X
+Stick1YAccess=Axis Y Inverted
+Stick2XAccess=Axis RX
+Stick2YAccess=Axis RY
+TriggerLeftAccess=Axis Z Full
+
+[Names]
+Button1Name=Boost
+Button2Name=Beacon
+Button5Name=Scan
+Stick1Name=Thrust
+StickLeftName=Port
+TriggerLeftName=Zoom Out
+TriggerRightName=Zoom In
+
+[Image]
