@@ -2,7 +2,7 @@
 
 [![Latest release](https://img.shields.io/github/v/release/Atrixo/yPadder?color=7057e6&label=release)](https://github.com/Atrixo/yPadder/releases/latest)
 [![Windows CI](https://github.com/Atrixo/yPadder/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Atrixo/yPadder/actions/workflows/ci.yml)
-[![Downloads](https://img.shields.io/github/downloads/Atrixo/yPadder/total?color=19667c)](https://github.com/Atrixo/yPadder/releases)
+[![Downloads](https://img.shields.io/github/downloads/Atrixo/yPadder/total?label=downloads&color=19667c)](https://github.com/Atrixo/yPadder/releases)
 [![License choice](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-484080)](#license)
 
 # yPadder
