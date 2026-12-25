@@ -9,7 +9,7 @@
 
 Play a keyboard-only game with your controller. Map the left stick to **WASD**, the right stick to **mouse movement** and **A** to **Space**. Switch back to a desktop layout when you leave the game, or let yPadder switch automatically when a different window takes focus.
 
-[User guide](docs/Guide.md) · [Controller compatibility](docs/Compatibility.md) · [Demo](#see-it-in-action) · [Website](https://atrixo.github.io/yPadder/) · [Deutsch](README.de.md)
+[User guide](docs/Guide.md) · [Controller compatibility](docs/Compatibility.md) · [30-second demo](#see-it-in-action) · [Website](https://atrixo.github.io/yPadder/) · [Deutsch](README.de.md)
 
 ## Download v2.1.0 for Windows x64
 
@@ -21,7 +21,7 @@ Play a keyboard-only game with your controller. Map the left stick to **WASD**, 
 
 Requires the Microsoft Edge WebView2 Runtime. **These packages are unsigned.** Windows may warn on first launch. [Check the SHA-256 hash](docs/Guide.md#setup) against [SHA256SUMS.txt](https://github.com/Atrixo/yPadder/releases/download/v2.1.0/SHA256SUMS.txt) before opening the file. Checksums identify matching files but cannot verify the publisher.
 
-[Release notes](https://github.com/Atrixo/yPadder/releases/tag/v2.1.0) · [Latest release](https://github.com/Atrixo/yPadder/releases/latest) · [Dependency inventory](https://github.com/Atrixo/yPadder/releases/download/v2.1.0/yPadder_2.1.0.cdx.json)
+[Install with Scoop](https://github.com/Atrixo/scoop-bucket) · [Release notes](https://github.com/Atrixo/yPadder/releases/tag/v2.1.0) · [Latest release](https://github.com/Atrixo/yPadder/releases/latest) · [Dependency inventory](https://github.com/Atrixo/yPadder/releases/download/v2.1.0/yPadder_2.1.0.cdx.json)
 
 ## Get started
 
@@ -36,11 +36,13 @@ The interface starts in English by default. Choose **Settings → General → Ap
 
 ## See it in action
 
+[Watch the 30-second demo (MP4)](https://atrixo.github.io/yPadder/yPadder-demo.mp4) to see how to create a profile, check the WASD and Space bindings and fine-tune the right stick.
+
 Select **Right stick → Fine-tuning** to compare Linear, Soft and Very soft. Watch the dot on the graph as the stick moves. A softer curve slows the pointer near the center while keeping full speed at the edge.
 
 ![Right stick response changing as the user selects Soft, Very soft and Linear in yPadder](https://raw.githubusercontent.com/Atrixo/yPadder/main/docs/media/curves.gif)
 
-The recording and screenshots use simulated input in the English browser demo.
+The video, animation and screenshots use simulated input in the English browser demo.
 
 <details>
 <summary>View the full editor, template preview and diagnostics</summary>

@@ -12,7 +12,11 @@ Steuere Spiele und Programme unter Windows mit deinem Controller. Mit der Vorlag
 
 Du benötigst die Microsoft Edge WebView2 Runtime. **Die Pakete sind unsigniert.** Windows kann beim ersten Start warnen. Vergleiche vor dem Öffnen die [SHA-256-Prüfsumme](docs/Handbuch.md#einrichtung) mit [SHA256SUMS.txt](https://github.com/Atrixo/yPadder/releases/download/v2.1.0/SHA256SUMS.txt). Die Prüfsumme bestätigt die Übereinstimmung der Dateien. Sie weist keine Herausgeberidentität nach.
 
+[Installation mit Scoop](https://github.com/Atrixo/scoop-bucket)
+
 ## Erste Schritte
+
+Die [30-Sekunden-Demo (MP4, Englisch)](https://atrixo.github.io/yPadder/yPadder-demo.mp4) zeigt dir mit simulierten Eingaben, wie du ein Profil erstellst, die Belegung für WASD und die Leertaste prüfst und den rechten Stick einstellst.
 
 1. Verbinde den Controller und starte yPadder. Die Oberfläche startet standardmäßig auf Englisch. Wähle **Settings → General → Appearance → Language → Deutsch**.
 2. Schalte **Mapping** aus. Erstelle unter **Vorlagen** ein eigenes Profil oder wähle **Xpadder importieren**.
