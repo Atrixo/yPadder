@@ -7,6 +7,7 @@ mod conflicts;
 mod couch;
 mod diagnostics;
 mod dialog;
+mod digest;
 mod elevation;
 mod layouts;
 mod osk;

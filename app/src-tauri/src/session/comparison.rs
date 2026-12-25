@@ -1,5 +1,5 @@
 use super::*;
-use sha2::{Digest, Sha256};
+use crate::digest::sha256_hex;
 use std::collections::BTreeSet;
 use tauri::State;
 use yp_formats::native::{from_toml, to_toml};
@@ -91,7 +91,7 @@ fn source_mapping(core: &Core, source: &Source) -> Res<Mapping> {
 
 fn fingerprint(m: &Mapping) -> Res<String> {
     let source = serde_json::to_vec(&view(0, "", m, vec![])).map_err(|_| invalid())?;
-    Ok(format!("{:x}", Sha256::digest(source)))
+    Ok(sha256_hex(&source))
 }
 
 #[tauri::command]
