@@ -25,10 +25,6 @@ mod templates;
 mod tray;
 mod updates;
 
-#[cfg(all(test, target_env = "msvc"))]
-#[link(name = "resource", kind = "static", modifiers = "-bundle")]
-unsafe extern "C" {}
-
 use std::sync::{Arc, Mutex, MutexGuard};
 use std::time::Duration;
 
