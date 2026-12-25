@@ -136,9 +136,9 @@
     </div>
     <div class="groups">
       {#each groups as group, i}
-        {@const title = tr`Spieler ${i + 1}`}
-        {@const assigned = ready.filter((d) => group.keys.includes(d.key))}
-        {@const family = assigned.length === 1 ? assigned[0].family : 'xbox'}
+        {const title = $derived(tr`Spieler ${i + 1}`)}
+        {const assigned = $derived(ready.filter((d) => group.keys.includes(d.key)))}
+        {const family = $derived(assigned.length === 1 ? assigned[0].family : 'xbox')}
         <fieldset disabled={frozen} aria-label={title}>
           <div class="top">
             <h4><span class="number">{i + 1}</span> {title}</h4>
@@ -150,10 +150,10 @@
           </div>
           <div class="devices">
             {#each devices as device (device.key)}
-              {@const selected = group.keys.includes(device.key)}
-              {@const owner = groups.findIndex((g) => g.keys.includes(device.key))}
-              {@const used = owner !== -1 && owner !== i}
-              <label class="device" class:selected class:muted={used || !eligible(device)}>
+              {const selected = $derived(group.keys.includes(device.key))}
+              {const owner = $derived(groups.findIndex((g) => g.keys.includes(device.key)))}
+              {const used = $derived(owner !== -1 && owner !== i)}
+              <label class={['device', { selected, muted: used || !eligible(device) }]}>
                 <input type="checkbox" checked={selected} disabled={used || !eligible(device)} onchange={(e) => assign(i, device.key, e.currentTarget.checked)} />
                 <span>
                   <strong>{deviceLabel(device, devices)}</strong>

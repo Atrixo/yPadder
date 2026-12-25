@@ -7,6 +7,7 @@ mod conflicts;
 mod couch;
 mod diagnostics;
 mod dialog;
+mod digest;
 mod elevation;
 mod layouts;
 mod osk;
@@ -23,10 +24,6 @@ mod steam;
 mod templates;
 mod tray;
 mod updates;
-
-#[cfg(all(test, target_env = "msvc"))]
-#[link(name = "resource", kind = "static", modifiers = "-bundle")]
-unsafe extern "C" {}
 
 use std::sync::{Arc, Mutex, MutexGuard};
 use std::time::Duration;

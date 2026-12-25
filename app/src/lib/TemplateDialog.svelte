@@ -105,7 +105,7 @@
     if (!saving) onclose()
   }
 }}>
-  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="template-title" use:trap>
+  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="template-title" {@attach trap}>
     <header>
       <h2 id="template-title">{library ? tr`Profilbibliothek` : tr`Profilvorlagen`}</h2>
       <label class="search">

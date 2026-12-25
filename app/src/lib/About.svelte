@@ -68,7 +68,7 @@
     <h4>{tr`Lizenzen`}</h4>
     <p>{tr`Du kannst yPadder wahlweise unter der MIT-Lizenz oder der Apache-Lizenz 2.0 nutzen.`}</p>
     {#each licenses as license (license.label)}
-      {@const open = expanded === license.label}
+      {const open = $derived(expanded === license.label)}
       <button class="license" aria-expanded={open} onclick={() => (expanded = open ? '' : license.label)}>
         {license.label}<span aria-hidden="true">{open ? '−' : '+'}</span>
       </button>

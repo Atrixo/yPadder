@@ -75,7 +75,7 @@
 </script>
 
 <div class="scrim" role="presentation" onclick={(e) => e.target === e.currentTarget && onclose()} onkeydown={(e) => e.key === 'Escape' && onclose()}>
-  <div class="library" role="dialog" aria-modal="true" aria-label={tr`Steam-Spiele`} use:trap>
+  <div class="library" role="dialog" aria-modal="true" aria-label={tr`Steam-Spiele`} {@attach trap}>
     <header>
       <h2>{tr`Steam-Spiele`}</h2>
       <button class="btn small" disabled={saving || loading} onclick={refresh}>{tr`Aktualisieren`}</button>

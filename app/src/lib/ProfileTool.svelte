@@ -12,7 +12,7 @@
     if (!busy) onclose()
   }
 }}>
-  <div class="dialog" role="dialog" aria-modal="true" aria-label={title} use:trap>
+  <div class="dialog" role="dialog" aria-modal="true" aria-label={title} {@attach trap}>
     <header>
       <h2>{title}</h2>
       <button class="btn small" disabled={busy} onclick={onclose}>{tr`Schließen`}</button>

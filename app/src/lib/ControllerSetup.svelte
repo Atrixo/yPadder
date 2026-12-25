@@ -148,7 +148,7 @@
   if (e.key === 'Escape' && !e.defaultPrevented && !pending.current && !busy) baseline ? stop() : onclose()
 }} />
 <div class="backdrop" role="presentation">
-  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="setup-title" use:trap inert={!!pending.current}>
+  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="setup-title" {@attach trap} inert={!!pending.current}>
     <header>
       <h2 id="setup-title">{tr`Controller einrichten`}</h2>
       <button class="btn small" disabled={busy} onclick={onclose}>{tr`Abbrechen`}</button>

@@ -202,14 +202,15 @@
       <div class="row">
         {#each keys as key, i (i)}
           <button
-            class="key"
+            class={['key', {
+              layout: key.kind === 'layout',
+              sel: row === r && col === i,
+              flash: flash === `${r}-${i}`,
+              on: (key.kind === 'shift' && shift !== 'off') || (key.kind === 'caps' && shift === 'lock') || (key.kind === 'altgr' && altgr) || (key.kind === 'ctrl' && ctrl),
+              lock: (key.kind === 'shift' || key.kind === 'caps') && shift === 'lock',
+              special: key.kind !== 'char',
+            }]}
             title={key.kind === 'layout' ? tr`Tastaturlayout wechseln` : undefined}
-            class:layout={key.kind === 'layout'}
-            class:sel={row === r && col === i}
-            class:flash={flash === `${r}-${i}`}
-            class:on={(key.kind === 'shift' && shift !== 'off') || (key.kind === 'caps' && shift === 'lock') || (key.kind === 'altgr' && altgr) || (key.kind === 'ctrl' && ctrl)}
-            class:lock={(key.kind === 'shift' || key.kind === 'caps') && shift === 'lock'}
-            class:special={key.kind !== 'char'}
             style:flex-grow={width(key)}
             tabindex="-1"
             onmousedown={(e) => e.preventDefault()}

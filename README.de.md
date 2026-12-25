@@ -118,7 +118,7 @@ Zum Teilen exportierst du ein Profil als TOML-Datei und gibst die Datei selbst w
 
 ## Entwicklung
 
-Zum Bauen brauchst du Rust ab 1.90, Node.js 22, WebView2, CMake ab 3.24 und die MSVC-C++-Buildtools. Beim ersten Build wird SDL3 aus dem Quellcode kompiliert.
+Zum Bauen brauchst du Rust ab 1.92, Node.js 22.x ab 22.12, WebView2, CMake ab 3.24 und die MSVC-C++-Buildtools. Beim ersten Build wird SDL3 aus dem Quellcode kompiliert.
 
 Findet CMake keine Visual-Studio-Installation mit C++-Werkzeugen, den Generator vorgeben, z. B. in PowerShell: `$env:CMAKE_GENERATOR = 'Visual Studio 16 2019'`. Ohne SDL3 baut `cargo build --no-default-features -p yp-input` nur das XInput-Backend.
 

@@ -177,7 +177,7 @@
   })
 </script>
 
-<div bind:this={root} class="couch" role="dialog" aria-modal="true" aria-label={tr`Couch-Modus`} use:trap>
+<div bind:this={root} class="couch" role="dialog" aria-modal="true" aria-label={tr`Couch-Modus`} {@attach trap}>
   <header>
     <div class="brand">
       <svg viewBox="0 0 42 42" width="1.55em" height="1.55em" aria-hidden="true">
@@ -188,7 +188,7 @@
       </svg>
       yPadder
     </div>
-    <span class="device" class:connected={!!live.device}><span title={pad}>{pad}</span>{device?.battery ? ' · ' + powerLabel(device) : ''}</span>
+    <span class={['device', { connected: !!live.device }]}><span title={pad}>{pad}</span>{device?.battery ? ' · ' + powerLabel(device) : ''}</span>
     <button class="leave" onclick={() => close()}>{tr`Couch-Modus verlassen`} <kbd>Esc</kbd></button>
   </header>
 
@@ -203,9 +203,9 @@
   </div>
 
   {#if game || detail}
-    {@const title = game?.name ?? detail?.name ?? ''}
+    {const title = $derived(game?.name ?? detail?.name ?? '')}
     <div class="details">
-      <div class="portrait" class:profile={!!detail}>
+      <div class={['portrait', { profile: !!detail }]}>
         <CouchCover name={title} {game} />
       </div>
       <div class="actions">
@@ -262,7 +262,7 @@
       <div class="shelf">
         {#if tab === 0 && warning}<p class="attention">{warning}</p>{/if}
         {#key tab}
-          <div class="tiles" class:games={tab === 0}>
+          <div class={['tiles', { games: tab === 0 }]}>
             {#if tab === 0}
               {#each games as entry (entry.appId)}
                 <button class="tile" data-game={entry.appId} onclick={() => open(entry.appId)}>

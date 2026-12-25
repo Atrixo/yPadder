@@ -1,7 +1,7 @@
+use crate::digest::sha256_hex;
 use reqwest::blocking::Client;
 use semver::Version;
 use serde::{Deserialize, Serialize};
-use sha2::{Digest, Sha256};
 use std::io::{Read, Seek, Write};
 use std::path::{Path, PathBuf};
 use std::process::{Command, Stdio};
@@ -222,7 +222,7 @@ pub(super) fn latest(auth: bool, portable: bool, current: &str) -> Result<Option
 }
 
 fn unpack(data: Vec<u8>, offer: &Offer) -> Result<Vec<u8>> {
-    if data.len() as u64 != offer.size || format!("{:x}", Sha256::digest(&data)) != offer.digest {
+    if data.len() as u64 != offer.size || sha256_hex(&data) != offer.digest {
         return Err(Error::Invalid);
     }
     let exe = if offer.portable {
@@ -309,7 +309,7 @@ mod tests {
                 id: 8,
                 size: data.len() as u64,
                 state: "uploaded".into(),
-                digest: Some(format!("sha256:{:x}", Sha256::digest(data))),
+                digest: Some(format!("sha256:{}", sha256_hex(data))),
             }],
         }
     }
@@ -341,6 +341,16 @@ mod tests {
         let mut r = release(data);
         r.assets[0].digest = None;
         assert!(choose(r, "0.6.0", false).is_err());
+    }
+
+    #[test]
+    fn verifies_an_uppercase_release_digest_with_leading_zeroes() {
+        let data = b"MZtest575";
+        let mut r = release(data);
+        r.assets[0].digest =
+            Some("sha256:000A46C1D9769AB982179531BA997E3440D37A8B0679D048E8FA91944C4C1228".into());
+        let offer = choose(r, "0.6.0", false).unwrap().unwrap();
+        assert_eq!(unpack(data.to_vec(), &offer).unwrap(), data);
     }
 
     #[test]

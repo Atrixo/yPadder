@@ -104,8 +104,7 @@
 
 <svg
   bind:this={svg}
-  class="curve"
-  class:editing={dragging !== null}
+  class={['curve', { editing: dragging !== null }]}
   viewBox="-6 -6 {S + 12} {S + 12}"
   role="img"
   aria-label={tr`Antwortkurve des Sticks`}
@@ -127,8 +126,7 @@
   {/if}
   {#each handles as h, i (i)}
     <circle
-      class="handle"
-      class:active={dragging === i}
+      class={['handle', { active: dragging === i }]}
       cx={h.cx}
       cy={h.cy}
       r="6"

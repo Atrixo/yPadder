@@ -193,7 +193,7 @@
 <aside class="insp">
   <div class="top">
     <div class="head">
-      <div class="badge" class:long={badge.length > 2}>{badge}</div>
+      <div class={['badge', { long: badge.length > 2 }]}>{badge}</div>
       <div class="hmain">
         <div class="title">{controlName(selected, fam)}</div>
         {#if sensor}
@@ -245,8 +245,8 @@
   {:else}
     {#if stick}
       <div class="tabs" role="tablist" aria-label={tr`Stick`}>
-        <button role="tab" aria-selected={stickTab === 'assign'} class:on={stickTab === 'assign'} onclick={() => (stickTab = 'assign')}>{tr`Belegung`}</button>
-        <button role="tab" aria-selected={stickTab === 'tune'} class:on={stickTab === 'tune'} onclick={() => (stickTab = 'tune')}>{tr`Feinabstimmung`}</button>
+        <button role="tab" aria-selected={stickTab === 'assign'} class={{ on: stickTab === 'assign' }} onclick={() => (stickTab = 'assign')}>{tr`Belegung`}</button>
+        <button role="tab" aria-selected={stickTab === 'tune'} class={{ on: stickTab === 'tune' }} onclick={() => (stickTab = 'tune')}>{tr`Feinabstimmung`}</button>
       </div>
       {#if side === 'right' && stickTab === 'assign'}
         <button class="btn" onclick={() => onselect('gyro')}>{tr`Flick Stick und Drehkalibrierung`}</button>
@@ -278,9 +278,9 @@
       {#if stick.mouse && stickTab === 'assign'}<p class="muted">{tr`Der Stick steuert die Maus. Richtungsbelegungen bleiben gespeichert, sind aber pausiert.`}</p>{/if}
     {:else}
     {#each rows as r (r.control)}
-      {@const free = freeTriggers(r.control)}
+      {const free = $derived(freeTriggers(r.control))}
       <section class="group">
-        <div class="gh" class:wrap={sensor === 'touchpad'}>
+        <div class={['gh', { wrap: sensor === 'touchpad' }]}>
           <span class="t">{r.label}</span>
           {#if sensor === 'touchpad'}{@render tools()}{/if}
           <AddMenu
@@ -294,7 +294,7 @@
           />
         </div>
         {#if profile}
-          {@const flow = behaviour(profile, r.control, layer)}
+          {const flow = $derived(behaviour(profile, r.control, layer))}
           {#if flow.length > 1}
             <details class="flow">
               <summary>{tr`So verhält sich die Taste`}</summary>
@@ -305,7 +305,7 @@
           {/if}
         {/if}
         {#each cardsOf(r.control) as b (key(b))}
-          <div class="row" class:capturing={recording.active === key(b)}>
+          <div class={['row', { capturing: recording.active === key(b) }]}>
             <div class="rh">
               {#if b.chord}
                 <span class="pill combo" title={tr`${controlName(b.chord, fam)} halten, dann drücken`}>{buttonName(b.chord, fam)} + {isStick ? r.label : buttonName(r.control, fam)}</span>
@@ -337,9 +337,9 @@
             <TriggerConfig binding={b} onchange={(options) => setOptions(b, options)} />
             <div class="keys">
               {#each b.outputs as o (o.id)}
-                {@const text = rumbleLabel(o.id) ?? layerLabel(profile, o.id) ?? backendLabel(o.label)}
-                {@const mi = macroIndex(o.id)}
-                <span class="kbd chip" class:layerchip={o.id.startsWith('layer:')} class:macrochip={mi !== null}>
+                {const text = $derived(rumbleLabel(o.id) ?? layerLabel(profile, o.id) ?? backendLabel(o.label))}
+                {const mi = $derived(macroIndex(o.id))}
+                <span class={['kbd chip', { layerchip: o.id.startsWith('layer:'), macrochip: mi !== null }]}>
                   {#if mi !== null}
                     <button class="open" title={tr`Makro bearbeiten`} onclick={() => (editing = { index: mi, target: null })}>▶ {text}</button>
                   {:else}
@@ -399,7 +399,7 @@
                   </label>
                 {/if}
                 {#if b.turboHz !== null || b.outputs.some((o) => o.id.startsWith('wheel:'))}
-                  {@const defaultDelay = b.turboHz ? Math.ceil(1000 / b.turboHz) : 400}
+                  {const defaultDelay = $derived(b.turboHz ? Math.ceil(1000 / b.turboHz) : 400)}
                   <label class="ms">
                     {tr`Erste Wiederholung`}
                     <input type="number" min={b.turboHz ? defaultDelay : 1} max="10000" placeholder={String(defaultDelay)}

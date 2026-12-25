@@ -215,7 +215,7 @@
 </script>
 
 <div class="backdrop" role="presentation" onclick={(e) => e.target === e.currentTarget && !dirty && requestClose()}>
-  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="macro-title" use:trap>
+  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="macro-title" {@attach trap}>
     <h2 id="macro-title">{initial ? tr`Makro bearbeiten` : target ? tr`Neues Makro für ${target}` : tr`Neues Makro`}{#if dirty}<span class="dirty" title={tr`Ungespeicherte Änderungen`}> •</span>{/if}</h2>
     <header>
       <input class="name" bind:value={name} placeholder={tr`Name des Makros`} aria-label={tr`Name des Makros`} data-autofocus />
@@ -224,16 +224,19 @@
 
     <div class="seg" role="radiogroup" aria-label={tr`Wiederholung`}>
       {#each REPEATS as [id, label, hint] (id)}
-        <button role="radio" aria-checked={repeat === id} class:on={repeat === id} title={hint} onclick={() => (repeat = id)}>{label}</button>
+        <button role="radio" aria-checked={repeat === id} class={{ on: repeat === id }} title={hint} onclick={() => (repeat = id)}>{label}</button>
       {/each}
     </div>
 
     <div class="steps" role="listbox" aria-label={tr`Schritte`} bind:this={list}>
       {#each rows as r, i (r.uid)}
-        {@const [kind, ...rest] = r.id.split(':')}
+        {const [kind, ...rest] = $derived(r.id.split(':'))}
         <div
-          class="step"
-          class:play={playing === r.uid}
+          class={['step', {
+            play: playing === r.uid,
+            drag: dragging === r.uid,
+            over: over === r.uid && dragging !== r.uid,
+          }]}
           data-uid={r.uid}
           tabindex="0"
           aria-label={`Schritt ${i + 1}: ${stepLabel(r.id)}. Alt+Pfeil hoch oder runter verschiebt ihn.`}
@@ -246,8 +249,6 @@
               remove(r.uid)
             }
           }}
-          class:drag={dragging === r.uid}
-          class:over={over === r.uid && dragging !== r.uid}
           draggable="true"
           role="option"
           aria-selected="false"

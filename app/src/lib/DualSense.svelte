@@ -97,7 +97,7 @@
       <b>{tr`Lichtleiste je Ebene`}</b>
       <div class="layers">
         {#each draft.layers as layer, index}
-          {@const color = draft.preferences.colors[index]}
+          {const color = $derived(draft.preferences.colors[index])}
           <div class="row">
             <label>
               <input type="checkbox" checked={!!color} onchange={(e) => {
@@ -115,7 +115,7 @@
       </div>
       <b>{tr`Triggerwiderstand`}</b>
       {#each ['left', 'right'] as side, i}
-        {@const key = side === 'left' ? 'left' : 'right'}
+        {const key = $derived(side === 'left' ? 'left' : 'right')}
         <label class="force">
           {i === 0 ? 'L2' : 'R2'}
           <input type="range" min="0" max="8" step="1" aria-label={i === 0 ? 'L2' : 'R2'} bind:value={draft.preferences[key]} />

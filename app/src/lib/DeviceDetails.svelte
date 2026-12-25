@@ -26,7 +26,7 @@
 </script>
 
 {#each live.devices as d (d.key)}
-  {@const name = deviceLabel(d, live.devices)}
+  {const name = $derived(deviceLabel(d, live.devices))}
   <div class="hardware" role="group" aria-label={name}>
     <div class="device-head">
       <strong>{name}</strong>
@@ -48,7 +48,7 @@
       {/if}
     </dl>
     {#if d.dualsense && d.instance != null && inTauri}
-      {@const target = d.player?.id ?? profile?.id ?? null}
+      {const target = $derived(d.player?.id ?? profile?.id ?? null)}
       {#key d.instance + '/' + target}
         <DualSense device={d} profile={target} />
       {/key}

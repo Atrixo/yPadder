@@ -64,7 +64,7 @@
     <input type="search" aria-label={tr`Profile suchen`} placeholder={tr`Profile suchen`} bind:value={query} onkeydown={(e) => { if (e.key === 'Escape') query = '' }} />
   {/if}
   {#each groups as group (group.name)}
-    {@const open = !group.name || !!search || !collapsed.includes(group.name)}
+    {const open = $derived(!group.name || !!search || !collapsed.includes(group.name))}
     {#if group.name}
       <button class="folder" aria-expanded={open} title={group.name} onclick={() => {
         if (search) query = ''
@@ -73,7 +73,7 @@
     {/if}
     {#if open}
       {#each group.rows as p (p.id)}
-        <div class="row" class:active={current === p.id}>
+        <div class={['row', { active: current === p.id }]}>
           <button class="prof" title={p.name} onclick={() => onopen(p.id)} ondblclick={() => current === p.id && onrename()}><span class="name">{p.name}</span></button>
           <button class="tool star" aria-label={tr`${p.name} als Favorit`} aria-pressed={!!p.favorite} title={tr`Favorit`} disabled={saving} onclick={() => organize(p, { favorite: !p.favorite })}>{p.favorite ? '★' : '☆'}</button>
           <button class="tool" aria-label={tr`Ordner für ${p.name}`} aria-expanded={editing === p.id} title={tr`Ordner wählen`} disabled={saving} onclick={() => edit(p)}>

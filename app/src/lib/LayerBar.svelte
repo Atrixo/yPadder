@@ -55,10 +55,10 @@
   <div class="chips">
     <span class="label">{tr`Ebene`}</span>
     {#each layers as l, i (i)}
-      <button class="lchip" class:on={selected === i} style:--c={color(i)} onclick={() => onselect(i)}>
-        <span class="cdot" class:live={active === i}></span>{l.name}
+      <button class={['lchip', { on: selected === i }]} style:--c={color(i)} onclick={() => onselect(i)}>
+        <span class={['cdot', { live: active === i }]}></span>{l.name}
         {#if i > 0}
-          {@const acts = activators(i)}
+          {const acts = $derived(activators(i))}
           <span class="via">{acts.length ? acts.map(short).join(', ') : tr`ohne Taste`}</span>
         {/if}
       </button>
@@ -97,7 +97,7 @@
           <option value="toggle">{tr`umschalten (an/aus)`}</option>
           <option value="switch">{tr`wechseln (bleibt)`}</option>
         </select>
-        <button class="btn small" class:primary={!activators(selected).length} onclick={() => onactivate(selected, pickControl, pickMode)}>{tr`Festlegen`}</button>
+        <button class={['btn small', { primary: !activators(selected).length }]} onclick={() => onactivate(selected, pickControl, pickMode)}>{tr`Festlegen`}</button>
       </span>
     </div>
   {/if}

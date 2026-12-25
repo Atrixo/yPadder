@@ -119,8 +119,8 @@
       {#each groups as group}
         <h3>{group.title}</h3>
         {#each group.rows as row}
-          {@const active = selected.has(id(row))}
-          <label class="columns row" class:active>
+          {const active = $derived(selected.has(id(row)))}
+          <label class={['columns row', { active }]}>
             <span><input type="checkbox" checked={active} disabled={saving}
               onchange={() => {
                 const next = new Set(selected)

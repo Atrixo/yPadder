@@ -103,7 +103,7 @@
 }} />
 
 <div class="backdrop" role="presentation">
-  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="layout-title" use:trap>
+  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="layout-title" {@attach trap}>
     <h2 id="layout-title">{tr`Controller-Layout`} · {source.name}</h2>
     <input hidden type="file" accept="image/png,image/jpeg,image/bmp,image/webp" aria-label={tr`Controllerbild`} bind:this={imageFile} onchange={() => file(imageFile, true)} />
     <input hidden type="file" accept=".xpaddercontroller" aria-label={tr`Controllerdatei`} bind:this={controllerFile} onchange={() => file(controllerFile, false)} />
@@ -122,7 +122,7 @@
           {/if}
         </div>
         <div class="editor">
-          <div class="surface" class:busy>
+          <div class={['surface', { busy }]}>
             <LayoutSurface {layout} {live} {selected} onselect={(target) => (selected = target)} onmove={move} />
           </div>
           <div class="fields">

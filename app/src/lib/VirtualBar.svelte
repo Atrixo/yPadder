@@ -23,7 +23,7 @@
 {#if status?.active || status?.busy || padBus.operation}
   <section class="virtual-bar" aria-label={tr`Virtuelle Controller`}>
     <div role="status">
-      <span class="dot" class:running={running && status?.active && !waiting}></span>
+      <span class={['dot', { running: running && status?.active && !waiting }]}></span>
       <strong>{tr`Virtuelle Pads`}</strong>
       {#each status?.slots ?? [] as slot, index}<span class="slot">P{index + 1} → XInput {slot}</span>{/each}
       {#if padBus.offline}

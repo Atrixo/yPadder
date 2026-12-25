@@ -76,7 +76,7 @@
 <div class="backdrop" role="presentation" onkeydown={(e) => {
   if (e.key === 'Escape' && !saving) onclose()
 }}>
-  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="radial-title" use:trap>
+  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="radial-title" {@attach trap}>
     <h2 id="radial-title">{tr`Radialmenüs`} · {profile.name}</h2>
     <div class="row">
       {#if menus.length}

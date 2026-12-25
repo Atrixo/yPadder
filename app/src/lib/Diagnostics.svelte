@@ -56,7 +56,7 @@
     </dl>
     <dl class="buttons">
       {#each buttons as id (id)}
-        <div class:on={pressed.has(id)} title={controlName(id, live.family)}>
+        <div class={{ on: pressed.has(id) }} title={controlName(id, live.family)}>
           <dt>{id === 'button.guide' ? 'Guide' : badgeName(id, live.family)}</dt>
           <dd>{pressed.has(id) ? 1 : 0}</dd>
         </div>
@@ -66,7 +66,7 @@
     <p>{tr`Kein Controller verbunden`}</p>
   {/if}
   <h3>{tr`Ausgabefehler`}</h3>
-  <p class:error={live.outputError}>{live.outputError ?? tr`Keine`}</p>
+  <p class={{ error: live.outputError }}>{live.outputError ?? tr`Keine`}</p>
   <DeviceDetails {profile} />
   {/if}
 </section>

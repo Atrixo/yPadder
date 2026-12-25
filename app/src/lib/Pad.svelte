@@ -175,8 +175,8 @@
   <path class="body" d="M95 82 Q220 52 345 82 Q412 96 422 205 Q428 272 375 274 Q340 276 312 222 L128 222 Q100 276 65 274 Q12 272 18 205 Q28 96 95 82 Z" />
 
   {#each [['Left', 70, live.leftTrigger], ['Right', 290, live.rightTrigger]] as [s, x, value] (s)}
-    {@const id = `trigger.${(s as string).toLowerCase()}`}
-    <g class="ctl" class:sel={selected === id} role="presentation" data-pad={id} onclick={() => onselect(id)}>
+    {const id = $derived(`trigger.${(s as string).toLowerCase()}`)}
+    <g class={['ctl', { sel: selected === id }]} role="presentation" data-pad={id} onclick={() => onselect(id)}>
       <rect class="shape" x={x as number} y="18" width="80" height="22" rx="8" />
       <rect class="fill" x={x as number} y="18" width={80 * (value as number)} height="22" rx="8" />
       <text x={(x as number) + 40} y="33">{shortName(id, live.family)}</text>
@@ -184,45 +184,45 @@
   {/each}
 
   {#each [['LeftShoulder', 'LB', 70], ['RightShoulder', 'RB', 274]] as [b, label, x] (b)}
-    {@const id = `button.${snake(b as string)}`}
-    <g class="ctl" class:sel={selected === id} class:on={pressed(b as string)} role="presentation" data-pad={id} onclick={() => onselect(id)}>
+    {const id = $derived(`button.${snake(b as string)}`)}
+    <g class={['ctl', { sel: selected === id, on: pressed(b as string) }]} role="presentation" data-pad={id} onclick={() => onselect(id)}>
       <rect class="shape" x={x as number} y="50" width="96" height="22" rx="11" />
       <text x={(x as number) + 48} y="65">{shortName(id, live.family) ?? label}</text>
     </g>
   {/each}
 
   {#each [['Left', 122, 136, live.leftStick, 'LeftStick'], ['Right', 272, 196, live.rightStick, 'RightStick']] as [s, cx, cy, v, click] (s)}
-    {@const id = `stick.${(s as string).toLowerCase()}`}
-    {@const p = v as [number, number]}
-    <g class="ctl" class:sel={selected === id || selected === `button.${snake(click as string)}`} class:on={pressed(click as string)} role="presentation" data-pad={id} onclick={() => onselect(id)}>
+    {const id = $derived(`stick.${(s as string).toLowerCase()}`)}
+    {const p = $derived(v as [number, number])}
+    <g class={['ctl', { sel: selected === id || selected === `button.${snake(click as string)}`, on: pressed(click as string) }]} role="presentation" data-pad={id} onclick={() => onselect(id)}>
       <circle class="shape" cx={cx as number} cy={cy as number} r="30" />
       <circle class="dot" cx={(cx as number) + p[0] * 20} cy={(cy as number) - p[1] * 20} r="7" />
     </g>
   {/each}
 
   {#each dpad as d (d.id)}
-    {@const id = `button.${snake(d.id)}`}
-    <g class="ctl" class:sel={selected === id} class:on={pressed(d.id)} role="presentation" data-pad={id} onclick={() => onselect(id)}>
+    {const id = $derived(`button.${snake(d.id)}`)}
+    <g class={['ctl', { sel: selected === id, on: pressed(d.id) }]} role="presentation" data-pad={id} onclick={() => onselect(id)}>
       <rect class="shape" x={d.x} y={d.y} width={d.w} height={d.h} rx="4" />
     </g>
   {/each}
 
   {#if sensors.touchpad}
-    <g class="ctl" class:sel={isSel('touchpad')} class:on={touching() || pressed('Touchpad')} role="presentation" data-pad={'touchpad'} onclick={() => onselect('touchpad')}>
+    <g class={['ctl', { sel: isSel('touchpad'), on: touching() || pressed('Touchpad') }]} role="presentation" data-pad={'touchpad'} onclick={() => onselect('touchpad')}>
       <rect class="shape" x="180" y="78" width="80" height="32" rx="7" />
     </g>
   {/if}
 
   {#each [['Back', 190], ['Start', 228]] as [b, x] (b)}
-    {@const id = `button.${snake(b as string)}`}
-    <g class="ctl" class:sel={selected === id} class:on={pressed(b as string)} role="presentation" data-pad={id} onclick={() => onselect(id)}>
+    {const id = $derived(`button.${snake(b as string)}`)}
+    <g class={['ctl', { sel: selected === id, on: pressed(b as string) }]} role="presentation" data-pad={id} onclick={() => onselect(id)}>
       <rect class="shape" x={x as number} y="118" width="22" height="14" rx="7" />
     </g>
   {/each}
 
   {#each face as f (f.id)}
-    {@const id = `button.${snake(f.id)}`}
-    <g class="ctl" class:sel={selected === id} class:on={pressed(f.id)} role="presentation" data-pad={id} onclick={() => onselect(id)}>
+    {const id = $derived(`button.${snake(f.id)}`)}
+    <g class={['ctl', { sel: selected === id, on: pressed(f.id) }]} role="presentation" data-pad={id} onclick={() => onselect(id)}>
       <circle class="shape" cx={f.cx} cy={f.cy} r="15" />
       <text x={f.cx} y={f.cy + 4}>{shortName(id, live.family) ?? f.label}</text>
     </g>
@@ -235,22 +235,23 @@
     <svg class="full" viewBox="0 0 {W} {H}">
       {#each [['l', left], ['r', right]] as [side, list] (side)}
         {#each list as Callout[] as c, i (c.id)}
-          {@const value = summary(c.id)}
-          {@const x = side === 'l' ? LEFT_X - BOX_W : RIGHT_X}
-          {@const sel = isSel(c.id)}
-          {@const on = c.live()}
-          {@const point = anchor(c)}
+          {const value = $derived(summary(c.id))}
+          {const x = $derived(side === 'l' ? LEFT_X - BOX_W : RIGHT_X)}
+          {const sel = $derived(isSel(c.id))}
+          {const on = $derived(c.live())}
+          {const point = $derived(anchor(c))}
           {#if point}
-            <path class="lead" class:sel class:on d={line(point, i, side as 'l' | 'r')} />
-            <circle class="anchor" class:sel class:on cx={point.x} cy={point.y} r="2.5" />
+            <path class={['lead', { sel, on }]} d={line(point, i, side as 'l' | 'r')} />
+            <circle class={['anchor', { sel, on }]} cx={point.x} cy={point.y} r="2.5" />
           {/if}
           <g
-            class="callout"
-            class:sel
-            class:on
-            class:empty={!value || value.muted}
-            class:blank={!value}
-            class:inherited={value?.inherited}
+            class={['callout', {
+              sel,
+              on,
+              empty: !value || value.muted,
+              blank: !value,
+              inherited: value?.inherited,
+            }]}
             role="button"
             data-callout={c.id}
             tabindex={focusId === c.id ? 0 : -1}
@@ -261,8 +262,8 @@
           >
             <rect class="ring" x={x - 4} y={rowY(i) - 4} width={BOX_W + 8} height={BOX_H + 8} rx="11" />
             <rect class="box" {x} y={rowY(i)} width={BOX_W} height={BOX_H} rx="8" />
-            <text class="name" class:end={side === 'l'} x={side === 'l' ? x + BOX_W - 10 : x + 10} y={rowY(i) + 16}>{nm(c)}</text>
-            <text class="value" class:end={side === 'l'} x={side === 'l' ? x + BOX_W - 10 : x + 10} y={rowY(i) + 34}>{trim(valueText(value))}</text>
+            <text class={['name', { end: side === 'l' }]} x={side === 'l' ? x + BOX_W - 10 : x + 10} y={rowY(i) + 16}>{nm(c)}</text>
+            <text class={['value', { end: side === 'l' }]} x={side === 'l' ? x + BOX_W - 10 : x + 10} y={rowY(i) + 34}>{trim(valueText(value))}</text>
           </g>
         {/each}
       {/each}
@@ -279,14 +280,15 @@
         {#each columns as list, col (col)}
           <div class="col">
             {#each list as c (c.id)}
-              {@const value = summary(c.id)}
+              {const value = $derived(summary(c.id))}
               <button
-                class="item"
-                class:sel={isSel(c.id)}
-                class:on={c.live()}
-                class:empty={!value || value.muted}
-                class:blank={!value}
-                class:inherited={value?.inherited}
+                class={['item', {
+                  sel: isSel(c.id),
+                  on: c.live(),
+                  empty: !value || value.muted,
+                  blank: !value,
+                  inherited: value?.inherited,
+                }]}
                 data-callout={c.id}
                 tabindex={focusId === c.id ? 0 : -1}
                 aria-label={aria(c)}

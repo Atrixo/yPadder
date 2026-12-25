@@ -3,6 +3,7 @@
   import { appVersion, recordUpgrade } from './lib/version'
   import { lang, tr } from './lib/i18n'
   import { onMount, tick } from 'svelte'
+  import { fromAction } from 'svelte/attachments'
   import AddMenu from './lib/AddMenu.svelte'
   import Icon from './lib/Icon.svelte'
   import Inspector from './lib/Inspector.svelte'
@@ -560,17 +561,17 @@
     </div>
   {/if}
   <VirtualBar {enabled} onmapping={setMapping} />
-  <div class="body" class:wide={view === 'settings' || !profile}>
-    <aside class="side" class:navzone={nav.on && nav.zone === 0}>
+  <div class={['body', { wide: view === 'settings' || !profile }]}>
+    <aside class={['side', { navzone: nav.on && nav.zone === 0 }]}>
       <div class="label">{tr`Controller`}</div>
       {#if live.devices.length || pinnedMissing}
         {#each live.devices as d (d.key)}
-          {@const name = deviceLabel(d, live.devices)}
-          {@const pending = !!d.setup?.choices.length}
-          {@const virtualPlayer = padBus.status?.active ? padBus.status.config?.groups.findIndex((g) => g.keys.includes(d.key)) ?? -1 : -1}
-          {@const controls = !pending && (padBus.status?.active ? enabled && virtualPlayer >= 0 : live.multiplayer ? !!d.player?.running : d.active)}
-          <div class="item dev static" class:on={controls} title={preferred || live.multiplayer ? undefined : tr`Automatisch: der zuletzt benutzte Controller steuert`}>
-            <span class="dot" class:ok={controls} class:idle={!controls}></span>
+          {const name = $derived(deviceLabel(d, live.devices))}
+          {const pending = $derived(!!d.setup?.choices.length)}
+          {const virtualPlayer = $derived(padBus.status?.active ? padBus.status.config?.groups.findIndex((g) => g.keys.includes(d.key)) ?? -1 : -1)}
+          {const controls = $derived(!pending && (padBus.status?.active ? enabled && virtualPlayer >= 0 : live.multiplayer ? !!d.player?.running : d.active))}
+          <div class={['item dev static', { on: controls }]} title={preferred || live.multiplayer ? undefined : tr`Automatisch: der zuletzt benutzte Controller steuert`}>
+            <span class={['dot', { ok: controls, idle: !controls }]}></span>
             <span class="dtext">
               <span class="dname">{name}</span>
               {#if pending}
@@ -583,7 +584,7 @@
                 <small>{[FAMILY_LABEL[d.family], d.active ? tr`steuert gerade` : tr`verbunden`].filter(Boolean).join(' · ')}</small>
               {/if}
               {#if d.battery}
-                <small class="battery" class:low={d.battery.level === 'low' || d.battery.level === 'empty'} title={tr`Akkustand`}>
+                <small class={['battery', { low: d.battery.level === 'low' || d.battery.level === 'empty' }]} title={tr`Akkustand`}>
                   {#if d.battery.percent != null}
                     <meter aria-label={tr`Akkustand`} min="0" max="100" low="20" optimum="90" value={d.battery.percent}></meter>
                   {/if}
@@ -591,15 +592,14 @@
                 </small>
               {/if}
               {#if d.setup && d.instance != null}
-                <button class="setup" class:warning={pending || d.setup.needsSetup} disabled={live.calibrating || live.osk} onclick={() => (setup = d.instance!)}>
+                <button class={['setup', { warning: pending || d.setup.needsSetup }]} disabled={live.calibrating || live.osk} onclick={() => (setup = d.instance!)}>
                   {pending ? tr`Jetzt zuordnen` : tr`Einrichten`}
                 </button>
               {/if}
             </span>
             <button
-              class="pinbtn"
+              class={['pinbtn', { pinned: preferredKey === d.key }]}
               disabled={pending}
-              class:pinned={preferredKey === d.key}
               aria-pressed={preferredKey === d.key}
               aria-label={tr`Immer ${name} verwenden`}
               title={live.multiplayer ? tr`Gerät für die Live-Anzeige wählen` : preferredKey === d.key ? tr`Fest gewählt – klicken, um wieder automatisch zu wählen` : tr`Immer diesen Controller verwenden`}
@@ -688,10 +688,10 @@
         </svg>
         {tr`Couch-Modus`}
       </button>
-      <button class="item settings" class:on={view === 'settings'} onclick={() => (view === 'settings' ? (view = 'editor') : openSettings())}><Icon name="settings" size={15} /> {tr`Einstellungen`}</button>
+      <button class={['item settings', { on: view === 'settings' }]} onclick={() => (view === 'settings' ? (view = 'editor') : openSettings())}><Icon name="settings" size={15} /> {tr`Einstellungen`}</button>
     </aside>
 
-    <main class="stage" class:navzone={nav.on && nav.zone === 1}>
+    <main class={['stage', { navzone: nav.on && nav.zone === 1 }]}>
       {#if view === 'settings'}
         <SettingsView
           {enabled}
@@ -782,7 +782,7 @@
             <button class="icon" title={tr`Rückgängig (Strg+Z)`} aria-label={tr`Rückgängig`} disabled={!profile.canUndo} onclick={editor.undo}><Icon name="undo" /></button>
             <button class="icon" title={tr`Wiederholen (Strg+Y)`} aria-label={tr`Wiederholen`} disabled={!profile.canRedo} onclick={editor.redo}><Icon name="redo" /></button>
           </div>
-          <button class="power" disabled={!enabled && waitingForPads()} class:on={enabled} role="switch" aria-checked={enabled} aria-label={tr`Mapping`} onclick={toggle} title={enabled ? tr`Mapping ausschalten (Strg+M)` : tr`Mapping einschalten (Strg+M)`}>
+          <button class={['power', { on: enabled }]} disabled={!enabled && waitingForPads()} role="switch" aria-checked={enabled} aria-label={tr`Mapping`} onclick={toggle} title={enabled ? tr`Mapping ausschalten (Strg+M)` : tr`Mapping einschalten (Strg+M)`}>
             <span class="track"><span class="knob"></span></span>
             <span class="state long" aria-hidden="true">{enabled ? tr`Mapping aktiv` : tr`Mapping aus`}</span>
             <span class="state short" aria-hidden="true">{enabled ? tr`An` : tr`Aus`}</span>
@@ -800,7 +800,7 @@
           onactivate={editor.activate}
           ondeactivate={editor.deactivate}
         />
-        <div class="pad" use:dragBindings={{ profile, layer, transfer: editor.transfer }}>
+        <div class="pad" {@attach fromAction(dragBindings, () => ({ profile, layer, transfer: editor.transfer }))}>
           <Pad
             {layout}
             {live}
@@ -835,7 +835,7 @@
               {tr`Klicke auf eine Taste oder ein Feld, um sie zu belegen.`}
             {/if}
           </span>
-          <span class="saved" class:flash={savedAt > 0} aria-live="polite">{savedAt > 0 ? tr`✓ Gespeichert` : tr`Automatisch gespeichert`}</span>
+          <span class={['saved', { flash: savedAt > 0 }]} aria-live="polite">{savedAt > 0 ? tr`✓ Gespeichert` : tr`Automatisch gespeichert`}</span>
           <button class="keys" onclick={() => (showKeys = true)}><Icon name="keyboard" size={15} /> {tr`Tastenkürzel`}</button>
         </footer>
       {/if}
@@ -883,7 +883,7 @@
 
 {#if showKeys}
   <div class="scrim keysbg" role="presentation" onclick={(e) => e.target === e.currentTarget && (showKeys = false)} onkeydown={(e) => e.key === 'Escape' && (showKeys = false)}>
-    <div class="keysdialog" role="dialog" aria-modal="true" aria-label={tr`Tastenkürzel`} use:trap>
+    <div class="keysdialog" role="dialog" aria-modal="true" aria-label={tr`Tastenkürzel`} {@attach trap}>
       <h3>{tr`Tastenkürzel`}</h3>
       <h4>{tr`Tastatur`}</h4>
       <dl>

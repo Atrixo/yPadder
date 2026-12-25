@@ -67,7 +67,7 @@
               <small>{entry.steamAppId ? `Steam · ${entry.steamAppId}` : entry.rule ? tr`Regel ${entry.rule}` : tr`Standardprofil`}</small>
             {/if}
           </div>
-          <span class:ok={entry.reason === 'switched'} class:bad={entry.reason === 'failed' || entry.reason === 'unavailable'}>{labels[entry.reason]}</span>
+          <span class={{ ok: entry.reason === 'switched', bad: entry.reason === 'failed' || entry.reason === 'unavailable' }}>{labels[entry.reason]}</span>
         </li>
       {/each}
     </ol>

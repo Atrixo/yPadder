@@ -8,6 +8,12 @@ Start with the [user guide](docs/Guide.md) and [test guide](TESTING.md). Use Eng
 - For controller support, include the model, transport, Windows build, driver and Steam Input state. State whether the result comes from a physical device, virtual target, simulation or game.
 - For profile contributions, provide an original layout. Remove private notes, identifiers and personal paths. Include game version, keyboard layout, sensitivity and actions tested. Technical validation and in-game verification are recorded separately.
 
+## Dependency updates
+
+Keep the Rust `tauri` crate and `@tauri-apps/api` on the same major and minor version. Update them together, check the desktop Rust requirement and run `npm run tauri --prefix app -- build`. Dependabot handles their patch releases. It groups Vite with its Svelte plugin and groups TypeScript with the Svelte checker and configuration.
+
+Review TypeScript major upgrades manually. Check that the checker actually analyzes Svelte components and catches a deliberate type error in a temporary copy. Keep the existing compiler until those checks pass without experimental integration.
+
 ## Submit a pull request
 
 1. Fork the repository, create a focused branch and follow the [build instructions](README.md#build-and-test).

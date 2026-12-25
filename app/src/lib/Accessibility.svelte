@@ -101,8 +101,8 @@
 
 <ProfileTool title={tr`Ebenen und Einhandmodus` + ' · ' + profile.name} {onclose} busy={saving}>
   <div class="tabs">
-    <button class="btn small" class:primary={!single} aria-pressed={!single} onclick={() => single = false}>{tr`Ebenenvorschau`}</button>
-    <button class="btn small" class:primary={single} aria-pressed={single} onclick={() => single = true}>{tr`Einhandmodus`}</button>
+    <button class={['btn small', { primary: !single }]} aria-pressed={!single} onclick={() => single = false}>{tr`Ebenenvorschau`}</button>
+    <button class={['btn small', { primary: single }]} aria-pressed={single} onclick={() => single = true}>{tr`Einhandmodus`}</button>
   </div>
   {#if error}<p role="alert">{error}</p>{/if}
   {#if single}
