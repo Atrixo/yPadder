@@ -94,7 +94,7 @@ Back up the whole data folder before upgrading. Installed builds use `%APPDATA%\
 
 ## Build and test
 
-Use Rust 1.90 or later, Node.js 22, CMake 3.24 or later, MSVC C++ build tools and WebView2. The first build compiles SDL3 from source. Run these commands from the repository root.
+Use Rust 1.92 or later, Node.js 22.12 or later in the 22.x series, CMake 3.24 or later, MSVC C++ build tools and WebView2. The first build compiles SDL3 from source. Run these commands from the repository root.
 
 ```powershell
 npm ci --prefix app
