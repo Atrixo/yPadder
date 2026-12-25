@@ -2,7 +2,7 @@
 
 # yPadder
 
-Steuere Spiele und Programme unter Windows mit deinem Controller. Mit der Shooter-Vorlage bewegst du dich per linkem Stick wie mit **WASD**, der rechte Stick übernimmt die Maus und **A** die Leertaste. Beim Fensterwechsel kann yPadder automatisch ein anderes Profil laden.
+Steuere Spiele und Programme unter Windows mit deinem Controller. Mit der Vorlage **Ego-Shooter** bewegst du dich per linkem Stick wie mit **WASD**, der rechte Stick übernimmt die Maus und **A** die Leertaste. Beim Fensterwechsel kann yPadder automatisch ein anderes Profil laden.
 
 [English](README.md) · [Handbuch](docs/Handbuch.md) · [Controller-Kompatibilität](docs/Compatibility.de.md) · [Hardwareprüfung](docs/Hardware.de.md) · [Projektziele](VISION.de.md)
 
@@ -143,13 +143,13 @@ npm run test:ui
 
 ## Weitere Werkzeuge
 
-Ein Xpadder-Profil direkt ausführen (Strg+C beendet, View+Menu 1 s halten pausiert):
+Mit diesem Befehl startest du ein Xpadder-Profil direkt. Strg+C beendet das Programm. Halte View + Menu eine Sekunde lang gedrückt, um zu pausieren.
 
 ```powershell
 cargo run -p yp-cli -- run pfad/zum/profil.xpadderprofile
 ```
 
-Eingabemonitor im Terminal (Achsen, Trigger und Tasten live; `r` schaltet Rumble, `q` beendet):
+Der Eingabemonitor zeigt Achsen, Trigger und Tasten live. Mit `r` schaltest du Rumble um, mit `q` beendest du den Monitor.
 
 ```powershell
 cargo run -p yp-input --example monitor

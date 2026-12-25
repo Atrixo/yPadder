@@ -44,6 +44,7 @@ if (!$Syft) {
     $Syft = 'target/syft/syft.exe'
 }
 $env:SYFT_CHECK_FOR_APP_UPDATE = 'false'
+$env:SYFT_JAVASCRIPT_INCLUDE_DEV_DEPENDENCIES = 'true'
 $sbom = "$out/yPadder_${version}.cdx.json"
 & $Syft scan "dir:$inventory" --source-name yPadder --source-version $version -o "cyclonedx-json=$sbom"
 if ($LASTEXITCODE) { throw 'SBOM generation failed.' }
