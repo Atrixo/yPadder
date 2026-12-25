@@ -4,6 +4,9 @@ updates:
     directory: "/"
     schedule:
       interval: weekly
+    ignore:
+      - dependency-name: tauri
+        update-types: ["version-update:semver-minor", "version-update:semver-major"]
     groups:
       rust-compatible:
         update-types: [minor, patch]
@@ -11,7 +14,16 @@ updates:
     directory: "/app"
     schedule:
       interval: weekly
+    ignore:
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@tauri-apps/api"
+        update-types: ["version-update:semver-minor", "version-update:semver-major"]
     groups:
+      svelte-vite:
+        patterns: ["vite", "@sveltejs/vite-plugin-svelte", "svelte"]
+      svelte-types:
+        patterns: ["typescript", "svelte-check", "@tsconfig/svelte"]
       frontend-compatible:
         update-types: [minor, patch]
   - package-ecosystem: github-actions
