@@ -22,7 +22,7 @@ jobs:
           node-version: 22
           package-manager-cache: false
       - run: npm audit --prefix app --audit-level=high
-      - uses: taiki-e/install-action@f3a5dec8ce3745cc672898b7480dc5425573cb87
+      - uses: taiki-e/install-action@fe39cc19c8f6b1bc171c48a13a5da942d7cdecbd
         with:
           tool: cargo-audit
       - run: cargo audit
